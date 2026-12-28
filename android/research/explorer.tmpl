@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>TMD · Miss explorer</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#0e3042;--muted:#526977;--line:#d5e2e9;--green:#006e61;--orange:#9b4c16}
+body{margin:0;background:#f1f6f8;color:var(--ink);font:15px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1040px;margin:auto;padding:clamp(12px,3vw,28px)}
+header{padding:clamp(19px,4vw,36px);background:linear-gradient(118deg,#082335,#124655);color:#f3fafc;border-radius:20px}
+mark{background:transparent;color:#79ead2;letter-spacing:2px;font-weight:700;font-size:12px}h1,h2,h3{margin:0;line-height:1.22}
+h1{margin-top:9px;font-size:clamp(25px,4vw,40px);letter-spacing:-1px}
+header p{max-width:670px;margin:12px 0 0;color:#cfe3ec}
+.box,details{background:#fff;border:1px solid var(--line);border-radius:15px;margin:12px 0;padding:16px}
+.grid,.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+label{font-size:13px;font-weight:600}
+select{color:var(--ink);background:#f5f9fa;width:100%;padding:11px 4px;border:1px solid #bccdd5;border-radius:9px;font:14px system-ui;margin-top:6px}
+.nums{margin-top:20px}.nums div{border-left:3px solid #1a9785;padding-left:11px;min-width:0}
+.nums b{font-size:clamp(21px,3vw,30px);display:block;line-height:1.15}small,.muted{color:var(--muted);font-size:13px}
+nav,summary,.nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+summary{list-style:none;cursor:pointer;font-size:15px;min-height:46px}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:22px} details[open] summary:after{content:'−'}
+summary span:first-child{flex:1;min-width:0}summary b{display:block}
+.pill{background:#e7f6f2;color:var(--green);border-radius:7px;padding:5px 9px;font-weight:600;font-size:12px}
+.warm{background:#fff1df;color:var(--orange)}
+button{cursor:pointer;font:600 14px system-ui;border:1px solid #bed1db;background:white;color:var(--ink);border-radius:8px;padding:9px 12px}
+button:disabled{opacity:.4;cursor:default}nav{margin:22px 1px 12px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;background:#eef6f8;border-radius:11px;padding:14px;margin:14px 0}
+.facts b{display:block}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:9px 5px;text-align:left;vertical-align:top;border-bottom:1px solid #dde8ed}
+th{font-size:13px;background:#f3f7f9}.hit{color:var(--green);font-weight:700}.lost{color:var(--orange);font-weight:600}.scroll{overflow-x:auto}
+p{margin:12px 0}h2{font-size:19px}a{color:#006884}footer{padding:8px 0 35px}
+@media(max-width:680px){.grid,.nums,.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.box,details{padding:13px}.nav{gap:5px}.nav button{padding:9px}.reason{display:none}summary small{display:block}.facts{padding:11px}.facts b{font-size:14px}th,td{font-size:12px;padding:8px 3px}td small{display:block;font-size:11px}summary{gap:6px}.pill{padding:5px 6px}.nums{gap:15px}}
+</style></head><body><main>
+<header><mark>TMD 2.5 &nbsp; / &nbsp; RAINFALL AUDIT</mark><h1>Where did the wet outlook miss?</h1>
+<p>Explore all 2,737 missed above-normal forecasts from TMD 2.4. Each card groups the eleven forecasts for one location and month. Open it to compare the two versions.</p></header>
+<section class="box"><div class="grid">
+<label>Location<select id="place"><option value="">All 18 points</option></select></label>
+<label>Period<select id="month"><option value="">All months</option><option value="M">Monsoon · Jun–Sep</option></select></label>
+<label>Year<select id="year"><option value="">All years</option></select></label>
+<label>Recovered by 2.5<select id="status"><option value="">Any result</option><option value="yes">At least one</option><option value="no">None</option></select></label>
+<div class="nums" id="summary" aria-live="polite"></div>
+<p class="muted">Only location-months with at least one 2.4 miss appear here. The count of new misses includes previously correct leads that 2.5 lost within these months. See Research.html for results across all 864 location-months, including dry and near-normal months and false alarms.</p>
+<button id="clear">Clear filters</button></section>
+<nav><h2 id="range">Cases</h2><div class="nav"><button id="prev">Previous</button><button id="next">Next</button></div></nav>
+<section id="cards"></section>
+<footer class="muted">Rainfall totals are ERA5 grid estimates for local calendar days in Pakistan. A wet day has at least 1 mm. System counts use nearby catalogue tracks. Proximity alone does not establish cause. GPCP blends satellite and gauge data for a broader 2.5° cell. CHIRPS is available here for Shadi Palli. Each product has its own 1981–2010 thresholds. These are retrospective development results.</footer>
+<noscript>Open this file in a browser with JavaScript enabled or use the CSV in the ZIP.</noscript>
+</main><script>
+const data=/*ROWS*/[], $=id=>document.getElementById(id),months='January February March April May June July August September October November December'.split(' ');
+const choose=(key,val,txt)=>$(key).add(new Option(txt,String(val)));
+[...new Set(data.map(x=>x.place))].sort().forEach(n=>choose('place',n,n));
+months.forEach((m,i)=>choose('month',i+1,m));
+[2021,2022,2023,2024].forEach(y=>choose('year',y,y));
+const num=x=>x.toLocaleString('en-US'),names=['Below','Near','Above'],percent=x=>(100*x).toFixed(1)+'%',mm=x=>Number(x.toFixed(1))+' mm';
+const stat=(n,s)=>'<div><b>'+num(n)+'</b><small>'+s+'</small></div>';
+const fact=(s,n)=>'<div><small>'+s+'</small><b>'+n+'</b></div>';
+const pred=(c,p)=>'<td>'+names[c]+' <small>'+percent(p)+'</small></td>';
+function row([l,init,old,p,q,t,why,external]){
+ let text=old!==2?(q===2?'Recovered':'Missed'):(q===2?'Kept':'Lost');
+ return '<tr><td>'+init+'<small> · '+l+' mo</small></td>'+pred(old,p)+pred(q,t)+'<td class="'+(q===2?'hit':'lost')+'">'+text+(external?' <small>+ NMME</small>':'')+'</td><td class="reason">'+why+'</td></tr>';
+}
+function view(x){
+ const [y,m]=x.target.split('-').map(Number);
+ const link=x.chirps_class===null?'':' · CHIRPS '+names[x.chirps_class].toLowerCase();
+ return '<details><summary><span><b>'+x.place+'</b><small>'+months[m-1]+' '+y+' · '+x.region+'</small></span><span class="pill '+(x.recovered?'':'warm')+'">'+x.recovered+' of '+x.old_miss+' recovered</span></summary>'+
+ '<div class="facts">'+fact('ERA5 total',mm(x.p_value))+fact('Above-normal cutoff',mm(x.p_high))+fact('Wet days / usual',x.wet_days+' / '+x.base_wet_days.toFixed(1))+fact('Largest day',mm(x.peak_mm)+' · '+x.peak_day.slice(-2))+fact('Longest wet spell',x.longest_wet+' days')+fact('Top 3 days',percent(x.top3_share))+'</div>'+
+ '<p><b>Satellite cross-check</b> · GPCP '+names[x.gpcp_class].toLowerCase()+link+'.</p>'+
+ '<p>Nearby systems included '+x.wd_tracks+' western disturbances, '+x.low_tracks+' monsoon lows and '+x.tc_tracks+' tropical tracks. WD and low proximity overlapped on '+x.overlap_days+' days. Most rain fell in the “'+x.context+'” group.</p>'+
+ '<div class="scroll"><table><thead><tr><th>Issued</th><th>2.4</th><th>2.5</th><th>Result</th><th class="reason">2.4 method</th></tr></thead><tbody>'+x.rows.map(row).join('')+'</tbody></table></div>'+
+ '<p class="muted">Both columns show the most likely category and the probability of <b>above-normal</b> rain. The observed grid class was above normal. NMME marks an external forecast used by 2.5. A lost call was correct in 2.4.</p></details>';
+}
+let page=0;
+function draw(){
+ const p=$('place').value,m=$('month').value,y=$('year').value,t=$('status').value;
+ const r=data.filter(x=>{const month=+x.target.slice(5);return (!p||x.place===p)&&(!y||x.target.startsWith(y))&&(!m||(m==='M'?month>=6&&month<=9:month===+m))&&(!t||(t==='yes')===(x.recovered>0))});
+ const sum=k=>r.reduce((s,x)=>s+x[k],0);
+ $('summary').innerHTML=stat(r.length,'Location-months')+stat(sum('old_miss'),'2.4 misses')+stat(sum('recovered'),'Recovered leads')+stat(sum('new_miss'),'2.5 misses here');
+ const i=page*10;
+ $('range').textContent=r.length?(i+1)+'–'+Math.min(r.length,i+10)+' of '+r.length:'No matching cases';
+ $('cards').innerHTML=r.slice(i,i+10).map(view).join('');
+ $('prev').disabled=page<=0;$('next').disabled=i+10>=r.length;
+}
+document.querySelectorAll('select').forEach(x=>x.onchange=()=>{page=0;draw()});
+$('clear').onclick=()=>{document.querySelectorAll('select').forEach(x=>x.value='');page=0;draw()};
+for(const [id,k] of [['next',1],['prev',-1]])$(id).onclick=()=>{page+=k;draw();$('range').scrollIntoView()};
+draw();
+</script></body></html>
