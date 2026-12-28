@@ -46,4 +46,12 @@ assert.equal(manifest.start_url,url.pathname);
 const expected=process.env.SWD_COMMIT||process.env.GITHUB_SHA;
 if(expected)assert.equal(release.commit,expected);
 
+const mobile=await (await get('/swd-android.json')).json();
+assert.equal(mobile.schema,1);
+assert.equal(mobile.version,release.version);
+assert.match(mobile.sha256,/^[a-f0-9]{64}$/);
+const content=await (await get('/swd-'+mobile.sha256+'.zip')).arrayBuffer();
+assert.equal(content.byteLength,mobile.bytes);
+assert.equal(createHash('sha256').update(new Uint8Array(content)).digest('hex'),mobile.sha256);
+console.log('SWD-MOBILE',mobile.version,mobile.bytes,'bytes checked on GitHub Pages');
 console.log('SWD-LIVE',release.version,'website, PWA, sharing, archived issues and signed APK verified.');

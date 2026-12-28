@@ -43,6 +43,7 @@ jobs:
         run: |
           npm ci --ignore-scripts --no-fund --no-audit
           npm run verify
+          python3 phone/pack.py
           node --test qa/collector.cjs qa/rollover.cjs
           node ops/replay.cjs
       - name: Open the independent archive
