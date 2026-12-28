@@ -98,9 +98,9 @@ public final class Forecast extends Activity {
                 String path=uri.getPath();
                 if(path==null) return Network.failure();
                 if(path.matches("/net/[a-z]+") && !r.isForMainFrame()) return Network.load(uri);
-                if(!path.matches("/[a-z]+[.](html|css|js|json|svg)")) return Network.failure();
+                if(!path.matches("/[a-z]+[.](html|css|js|json|svg|png)")) return Network.failure();
                 try{
-                    String type=path.endsWith(".js")?"application/javascript":path.endsWith(".css")?"text/css":path.endsWith(".json")?"application/json":path.endsWith(".svg")?"image/svg+xml":"text/html";
+                    String type=path.endsWith(".png")?"image/png":path.endsWith(".js")?"application/javascript":path.endsWith(".css")?"text/css":path.endsWith(".json")?"application/json":path.endsWith(".svg")?"image/svg+xml":"text/html";
                     return Network.reply(200,type,getAssets().open(path.substring(1)));
                 } catch (IOException e) {return Network.failure();}
             }
@@ -109,12 +109,19 @@ public final class Forecast extends Activity {
         view.loadUrl("https://tmd.invalid/index.html");
     }
     public final class Device {
+        @JavascriptInterface public void shareLink(){
+            runOnUiThread(()->{
+                Uri link=Uri.parse("https://wa.me/?text="+Uri.encode(Climate.SITE));
+                try {startActivity(new Intent(Intent.ACTION_VIEW,link));}
+                catch(android.content.ActivityNotFoundException ex){climate.note("No sharing app or browser is available.");}
+            });
+        }
         @JavascriptInterface public void regional(){runOnUiThread(()->openRegional());}
         @JavascriptInterface public void exportSeason(String png,boolean pdf,String name){runOnUiThread(()->climate.export(png,pdf,name));}
         @JavascriptInterface public void copySeason(String text){
             if(text!=null && text.length()<12000)runOnUiThread(()->{
                 android.content.ClipboardManager clip=(android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE);
-                clip.setPrimaryClip(android.content.ClipData.newPlainText("TMD Seasonal Forecast",text));
+                clip.setPrimaryClip(android.content.ClipData.newPlainText("SWD Seasonal Forecast",text));
                 climate.note("Outlook copied.");
             });
         }

@@ -4,10 +4,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0d2334">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://*.open-meteo.com https://view.eumetsat.int https://gibs.earthdata.nasa.gov https://api.rainviewer.com https://tilecache.rainviewer.com; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-<title>TMD Weather · Forecasts and regional rainfall</title>
+<title>SWD Weather · Forecasts and regional rainfall</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<meta name="description" content="Explore TMD weather forecasts, rainfall, satellite maps and regional monsoon outlooks. Use TMD in a browser or download the Android app.">
+<meta name="description" content="Explore SWD weather forecasts, rainfall, satellite maps and regional monsoon outlooks. Use SWD in a browser or download the Android app.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="style.css">
@@ -49,12 +49,12 @@
 <script defer src="main.js"></script>
 </head><body>
 <header><div class="bar">
-<button id="brand" aria-label="About TMD">TMD</button>
+<button id="brand" aria-label="About SWD">SWD</button>
 <button id="choose" aria-label="Search locations"></button>
-<div class="web-actions"><a href="/TMD-2.9.6.apk" download="TMD-2.9.6.apk" aria-label="Download TMD 2.9.6 for Android" title="Download TMD 2.9.6 for Android" class="apk"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>APK</span></a><button id="refresh" class="round" aria-label="Refresh"></button></div>
+<div class="web-actions"><a href="/TMD-2.9.6.apk" download="TMD-2.9.6.apk" aria-label="Download the signed TMD 2.9.6 legacy APK" title="Download the signed TMD 2.9.6 legacy APK" class="apk"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>APK</span></a><button id="refresh" class="round" aria-label="Refresh"></button></div>
 </div></header>
 <main id="content"><div id="info" role="status"></div>
-<section id="now"><div class="loading"><h2>Starting TMD…</h2><small>Loading weather tools…</small></div></section>
+<section id="now"><div class="loading"><h2>Starting SWD…</h2><small>Loading weather tools…</small></div></section>
 <section id="hours" hidden></section>
 <section id="storm" hidden></section>
 <section id="earth" hidden></section>
@@ -71,5 +71,5 @@
 <div class="row"><h2 id="sheettitle"></h2><button class="round" id="close" aria-label="Close"></button></div>
 <div id="sheetbody"></div>
 </section></div>
-<noscript>Please enable JavaScript to open TMD.</noscript>
+<noscript>Please enable JavaScript to open SWD.</noscript>
 </body></html>

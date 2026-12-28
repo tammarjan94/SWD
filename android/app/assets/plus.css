@@ -74,3 +74,16 @@ html.full,html.full body{overflow:hidden}
 .echoes>div{margin:10px 0;padding-top:9px;border-top:1px solid var(--line)}.echoes>div small{display:block;margin-top:4px}.echoes summary{font-size:14px}
 .light .movie #play{background:var(--accent);color:#fff}
 @media(orientation:portrait){.full .maphead{padding-top:5px;padding-bottom:5px}.full .switches{margin:8px 0}.full #fieldtabs{margin-bottom:8px}}
+
+.tmd-share{display:grid;grid-template-columns:1.6fr 1fr;gap:10px;margin:0 0 14px}
+.tmd-share>*{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:8px 6px;border-radius:14px;font-size:15px;font-weight:600;text-align:center}
+.tmd-share a{background:#08754f;color:white;text-decoration:none}
+.tmd-share button{background:var(--card);color:var(--accent);border:1px solid var(--line)}
+.tmd-share>*:hover,.tmd-qr-sheet .action:hover{filter:brightness(1.09)}
+.tmd-qr-sheet{display:flex;flex-direction:column;align-items:center;text-align:center}
+.tmd-qr-sheet p{color:var(--muted);font-size:16px;margin:3px 0 16px}
+.tmd-qr-sheet img{display:block;width:min(270px,100%,52dvh);height:auto;border-radius:14px;border:1px solid var(--line);image-rendering:pixelated}
+.tmd-qr-url{margin:13px 0 4px;max-width:100%;font-size:14px;color:var(--accent);text-decoration:none}
+.tmd-qr-sheet .action{max-width:320px;justify-content:center;text-decoration:none;font-weight:600;font-size:16px;margin-bottom:0}
+@media(max-width:379px){.tmd-share{gap:7px;grid-template-columns:1.72fr 1fr}.tmd-share>*{font-size:14px;gap:5px}}
+.tmd-share button[data-whatsapp]{background:#08754f;color:#fff}.tmd-qr-url{overflow-wrap:anywhere}

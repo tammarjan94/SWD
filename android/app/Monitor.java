@@ -82,7 +82,7 @@ final class Monitor {
         SharedPreferences p=pref(c);
         RemoteViews r=new RemoteViews(c.getPackageName(),storm?R.layout.storm:R.layout.weather);
         String place=p.getString("loc","Select location");
-        r.setTextViewText(R.id.location,(storm?"TMD STORM  ·  ":"TMD  ·  ")+place);
+        r.setTextViewText(R.id.location,(storm?"SWD STORM  ·  ":"SWD  ·  ")+place);
         String prefix=storm?"s":"w";long at=p.getLong(prefix+"at",0);
         if(at>0){
             boolean fresh=Scan.recent(System.currentTimeMillis(),at,storm?65:100);
@@ -107,7 +107,7 @@ final class Monitor {
             if(m.getNotificationChannel(channel)==null)channels(c);
             if(m.getNotificationChannel(channel).getImportance()==NotificationManager.IMPORTANCE_NONE)return;
             Notification n=new Notification.Builder(c,channel).setSmallIcon(R.drawable.notify)
-              .setContentTitle(p.getString("loc","TMD")+" · "+LABEL[kind]).setContentText(message)
+              .setContentTitle(p.getString("loc","SWD")+" · "+LABEL[kind]).setContentText(message)
               .setStyle(new Notification.BigTextStyle().bigText(message)).setTimeoutAfter((kind==1?25:75)*MIN)
               .setAutoCancel(true).setContentIntent(tap(c,kind<=1)).build();
             m.notify(400+kind,n);p.edit().putLong("alert"+kind,now).apply();
@@ -165,9 +165,9 @@ final class Monitor {
             if(Scan.recent(System.currentTimeMillis(),stamp,60)){
                 p.edit().putLong("forecastAt",stamp).putString("headline",data.optString("headline"))
                     .putString("zone",data.optString("zone","UTC")).apply();
-                if(data.optBoolean("dust"))alert(c,3,"TMD 5.6 flags dry, gusty conditions in this three-hour window. Airborne dust is unconfirmed.");
-                if(data.optBoolean("wind"))alert(c,2,"TMD 5.6 signals gusts of 60 km/h or more in this three-hour window.");
-                if(data.optBoolean("rain"))alert(c,0,"TMD 5.6 favours rain in this three-hour window. Timing can change.");
+                if(data.optBoolean("dust"))alert(c,3,"TJ Rain 5.6 flags dry, gusty conditions in this three-hour window. Airborne dust is unconfirmed.");
+                if(data.optBoolean("wind"))alert(c,2,"TJ Rain 5.6 signals gusts of 60 km/h or more in this three-hour window.");
+                if(data.optBoolean("rain"))alert(c,0,"TJ Rain 5.6 favours rain in this three-hour window. Timing can change.");
             }
             conditions(c,key,data.optJSONObject("wx"),data.optJSONObject("air"));
             observed(c,key,data.optJSONObject("scan"));

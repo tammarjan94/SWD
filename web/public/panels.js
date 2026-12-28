@@ -43,7 +43,7 @@ function Panels({esc,time,stamp,number,mm,speed,temp,bearing,line,location,tz}){
   return `<article class="card compare"><div class="row"><span class="tag">MODEL COMPARISON</span><small>24 hours</small></div>
   <h2>${msg}</h2><p>${vals.length>1?wet+' of '+vals.length+' available models reach 1 mm. '+(timing?'The strongest windows are at least six hours apart.':''):'Only one local model is available.'}</p>
   ${f.names.map((x,i)=>`<div class="comparison"><b>${x}</b><span><i style="width:${ok(f.totals[i])?100*f.totals[i]/Math.max(high,1):0}%"></i></span><b>${mm(f.totals[i])}</b></div>`).join('')}
-  <small>Amounts are model inputs. TMD 5.6 weighs more than the daily totals.</small></article>`;
+  <small>Amounts are model inputs. TJ Rain 5.6 weighs more than the daily totals.</small></article>`;
  }
  function extended(forecast,count){
   const x=forecast?.daily;
@@ -60,7 +60,7 @@ function Panels({esc,time,stamp,number,mm,speed,temp,bearing,line,location,tz}){
     <div class="dailybody"><h3>${info[0]}</h3>${line('Precipitation total',mm(x.precipitation_sum?.[i]))}${line('Peak wind',speed(x.wind_speed_10m_max?.[i]))}${line('Peak gust',speed(x.wind_gusts_10m_max?.[i]))}${line('Max UV',number(x.uv_index_max?.[i],'',1))}
     ${line('Sunrise / sunset',(ok(rise)?short(rise*1000):'—')+' / '+(ok(set)?short(set*1000):'—'))}${line('Moon at midday',m.name+' · '+m.lit)}</div></details>`;
   }).join('');
-  return `<div class="title"><h2>${count}-day outlook</h2><span>Local days</span></div><p class="disclaimer">Open-Meteo daily model. Percentages show the highest hourly precipitation chance. Longer leads are less certain. See 24 hours for TMD 5.6.</p><div class="blocklist">${list}</div><div class="foot">Daily model · ${esc(location().name)} · ${esc(tz())}</div>`;
+  return `<div class="title"><h2>${count}-day outlook</h2><span>Local days</span></div><p class="disclaimer">Open-Meteo daily model. Percentages show the highest hourly precipitation chance. Longer leads are less certain. See 24 hours for TJ Rain 5.6.</p><div class="blocklist">${list}</div><div class="foot">Daily model · ${esc(location().name)} · ${esc(tz())}</div>`;
  }
  function brief(s){
   if(s?.at&&Date.now()-s.at>60*minute)s=null;
@@ -87,9 +87,9 @@ function Panels({esc,time,stamp,number,mm,speed,temp,bearing,line,location,tz}){
   const status=window.Device?.status?.()||0;
   let mask=status&15;
   const choices=[['rain','Rain','Approaching or local signals'],['bolt','Lightning','Flash areas within about 30 km'],['wind','Strong wind','Gusts from 60 km/h or wind from 45 km/h'],['dust','Dust storm risk','Dry gusts or high dust with strong wind']];
-  return `<div class="title"><h2>More</h2><span>TMD 2.9.6</span></div>
-   <a class="getandroid" href="/TMD-2.9.6.apk" download="TMD-2.9.6.apk"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Download Android app<small>TMD 2.9.6 · APK · 4.5 MB</small></span></a>
-   <div class="tmd-share" role="group" aria-label="Share TMD Weather">
+  return `<div class="title"><h2>More</h2><span>SWD 2.9.7</span></div>
+   <a class="getandroid" href="/TMD-2.9.6.apk" download="TMD-2.9.6.apk"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Download Android app<small>Legacy TMD 2.9.6 · APK · 4.5 MB</small></span></a>
+   <div class="tmd-share" role="group" aria-label="Share SWD Weather">
     <a href="https://wa.me/?text=${encodeURIComponent(window.WebHost.appUrl)}" target="_blank" rel="noopener noreferrer">
      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <path d="M21.7 11.8a9.7 9.7 0 0 1-14.4 8.5l-5 1.4 1.35-4.95A9.7 9.7 0 1 1 21.7 11.8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
@@ -107,10 +107,10 @@ function Panels({esc,time,stamp,number,mm,speed,temp,bearing,line,location,tz}){
    <p>For ${esc(location().name)}. Alerts follow your selected place, without background GPS.</p>
    ${choices.map(([k,name,desc],i)=>`<label class="setting">${I(k,19)}<span>${name}<small>${desc}</small></span><input type="checkbox" data-bit="${i}" ${mask&(1<<i)?'checked':''}></label>`).join('')}
    <div class="settingnote">${mask?'Alerts enabled for this browser session.':status&16?'Alerts are off.':'Enable an alert to request notification access.'}</div>
-   <small>Web alerts work while TMD is open and active. The Android version also checks in the background. Data delays or coverage can cause missed notifications. These are not official warnings.</small>
+   <small>Web alerts work while SWD is open and active. The Android version also checks in the background. Data delays or coverage can cause missed notifications. These are not official warnings.</small>
    <button class="source" data-settings>Browser notification settings ${I('external',15)}</button></article>
    <article class="card pref"><h3>Home screen shortcuts</h3>
-   <p>Choose a starting tab. Save TMD to your home screen from your browser. Android widgets are available in the APK.</p>
+   <p>Choose a starting tab. Save SWD to your home screen from your browser. Android widgets are available in the APK.</p>
    <button class="widgetdemo" data-pin="weather">${I('now',24)}<span>Weather<small>Temperature, wind &amp; outlook</small></span>${I('plus')}</button>
    <button class="widgetdemo" data-pin="storm">${I('storm',24)}<span>Storm tracker<small>Rain echoes &amp; flash areas</small></span>${I('plus')}</button>
    <small id="pinmsg" role="status"></small></article>

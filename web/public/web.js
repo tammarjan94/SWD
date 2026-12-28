@@ -35,7 +35,7 @@
   return new Blob(blocks,{type:'application/pdf'});
  }
  function exportSeason(b64,print,key){
-  const name='TMD-'+String(key).replace(/[^\d-]/g,'').slice(0,10);
+  const name='SWD-'+String(key).replace(/[^\d-]/g,'').slice(0,10);
   if(!print)return download(new Blob([decode(b64)],{type:'image/png'}),name+'.png');
   const img=new Image();
   img.onload=()=>{try{download(pdf(img),name+'.pdf')}catch{toast('Could not create the PDF. Try PNG instead.')}};
@@ -67,7 +67,7 @@
   if(!canNotify()||!((read('alerts')||0)&(1<<kind)))return;
   const key='sent.'+kind+'-'+selected?.lat+','+selected?.lon;
   if(recent(read(key),90))return;write(key,Date.now());
-  const title=`TMD · ${['Rain','Lightning','Wind','Dust'][kind]} · ${selected?.name||'Weather'}`;
+  const title=`SWD · ${['Rain','Lightning','Wind','Dust'][kind]} · ${selected?.name||'Weather'}`;
   const options={body,tag:'tmd-'+kind,icon:'/favicon.svg',data:{tab:kind<2?'storm':'now'}};
   try{const reg=await navigator.serviceWorker?.getRegistration();if(reg?.active)await reg.showNotification(title,options);else new Notification(title,options)}catch{toast(title+' · '+body)}
  }
@@ -90,7 +90,7 @@
  }
  const direct={wx:'https://api.open-meteo.com/v1/forecast',archive:'https://archive-api.open-meteo.com/v1/archive',search:'https://geocoding-api.open-meteo.com/v1/search',air:'https://air-quality-api.open-meteo.com/v1/air-quality',season:'https://seasonal-api.open-meteo.com/v1/seasonal',members:'https://ensemble-api.open-meteo.com/v1/ensemble',runs:'https://single-runs-api.open-meteo.com/v1/forecast',eu:'https://view.eumetsat.int/geoserver/ows',gibs:'https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi',radar:'https://api.rainviewer.com/public/weather-maps.json'};
  const nativeFetch=window.fetch.bind(window);
- // Prefer the visitor's direct Open-Meteo request. Use the same data provider via the TMD relay if cross-origin access is blocked.
+ // Prefer the visitor's direct Open-Meteo request. Use the same data provider via the SWD relay if cross-origin access is blocked.
  window.fetch=async(input,opts)=>{
   if(typeof input!=='string'||!input.startsWith('/net/'))return nativeFetch(input,opts);
   const u=new URL(input,location.href),name=u.pathname.slice(5),base=direct[name];
@@ -107,9 +107,9 @@
  window.WebHost={download,toast,appUrl};
  el('more').addEventListener('click',event=>{
   if(!event.target.closest('[data-tmd-qr]'))return;
-  window.webSheet.sheet('Share TMD Weather',`<div class="tmd-qr-sheet">
-   <p>Scan the QR code to open TMD in your browser.</p>
-   <img src="/TMD-QR.png" width="270" height="270" alt="QR code for TMD Weather">
+  window.webSheet.sheet('Share SWD Weather',`<div class="tmd-qr-sheet">
+   <p>Scan the QR code to open SWD in your browser.</p>
+   <img src="/TMD-QR.png" width="270" height="270" alt="QR code for SWD Weather">
    <a href="${appUrl}" class="tmd-qr-url">${appUrl}</a>
    <a href="/TMD-QR.png" download="TMD-QR.png" class="action">Save QR code</a>
   </div>`);
@@ -129,7 +129,7 @@
   theme(day){document.querySelector('meta[name=theme-color]').content=day?'#f4f8fb':'#0d2334'},
   select(json){selected=JSON.parse(json)},snapshot,alerts,
   status(){return canNotify()?16|(read('alerts')||0):0},
-  settings(){window.webSheet.sheet('Notification settings','<p>Open the site controls beside the address bar and choose Notifications to change permission. TMD checks for alerts while this tab is active.</p><p>For scheduled background alerts and widgets, install TMD on Android.</p><a class="getandroid" href="/TMD-2.9.6.apk" download>Download Android app</a>')},
+  settings(){window.webSheet.sheet('Notification settings','<p>Open the site controls beside the address bar and choose Notifications to change permission. SWD checks for alerts while this tab is active.</p><p>For scheduled background alerts and widgets, use the signed TMD Android release.</p><a class="getandroid" href="/TMD-2.9.6.apk" download>Download Android app</a>')},
   locate(ticket){
    const key=++gps;
    const reply=(a,e)=>{if(key===gps)window.gpsReply?.(ticket,a,e)};

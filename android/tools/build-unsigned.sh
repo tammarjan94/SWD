@@ -15,11 +15,11 @@ java -jar "$ecj" -proc:none -1.8 -encoding UTF-8 -classpath "$jar" -d "$tmp/bin"
 "$bt/d8" --lib "$jar" --min-api 26 --output "$tmp" "$tmp"/bin/pk/tmd/weather/*.class
 "$bt/aapt" package -f -M AndroidManifest.xml -S res -A assets -I "$jar" -F "$tmp/app.apk"
 (cd "$tmp" && zip -q app.apk classes.dex)
-"$bt/zipalign" -f 4 "$tmp/app.apk" "$tmp/TMD-2.9.6-unsigned.apk"
-"$bt/zipalign" -c 4 "$tmp/TMD-2.9.6-unsigned.apk"
-"$bt/aapt" dump badging "$tmp/TMD-2.9.6-unsigned.apk" > "$tmp/badging"
-grep -F "package: name='pk.tmd.weather' versionCode='15' versionName='2.9.6'" "$tmp/badging"
-"$bt/aapt" dump permissions "$tmp/TMD-2.9.6-unsigned.apk"
-for f in assets/*;do cmp "$f" <(unzip -p "$tmp/TMD-2.9.6-unsigned.apk" "$f");done
-cp "$tmp/TMD-2.9.6-unsigned.apk" "$root/out/TMD-2.9.6-unsigned.apk"
+"$bt/zipalign" -f 4 "$tmp/app.apk" "$tmp/SWD-2.9.7-unsigned.apk"
+"$bt/zipalign" -c 4 "$tmp/SWD-2.9.7-unsigned.apk"
+"$bt/aapt" dump badging "$tmp/SWD-2.9.7-unsigned.apk" > "$tmp/badging"
+grep -F "package: name='pk.tmd.weather' versionCode='16' versionName='2.9.7'" "$tmp/badging"
+"$bt/aapt" dump permissions "$tmp/SWD-2.9.7-unsigned.apk"
+for f in assets/*;do cmp "$f" <(unzip -p "$tmp/SWD-2.9.7-unsigned.apk" "$f");done
+cp "$tmp/SWD-2.9.7-unsigned.apk" "$root/out/SWD-2.9.7-unsigned.apk"
 echo "Unsigned APK in out/"

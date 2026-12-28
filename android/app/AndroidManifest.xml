@@ -1,4 +1,4 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pk.tmd.weather" android:versionCode="15" android:versionName="2.9.6">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pk.tmd.weather" android:versionCode="16" android:versionName="2.9.7">
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34"/>
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
@@ -8,7 +8,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
-    <application android:usesCleartextTraffic="false" android:allowBackup="false" android:icon="@drawable/icon" android:label="TMD" android:theme="@style/TMD">
+    <application android:usesCleartextTraffic="false" android:allowBackup="false" android:icon="@drawable/icon" android:label="SWD" android:theme="@style/TMD">
         <activity android:name=".Main" android:process=":regional" android:exported="true" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden">
             <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
         </activity>
@@ -16,11 +16,11 @@
         <activity android:name=".Regional" android:exported="false" android:process=":regional"/>
         <activity android:name=".Lightning" android:exported="false" android:label="Lightning" android:configChanges="orientation|screenSize|keyboardHidden"/>
         <service android:name=".WeatherJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true"/>
-        <receiver android:name=".WeatherWidget" android:label="TMD Weather" android:exported="false">
+        <receiver android:name=".WeatherWidget" android:label="SWD Weather" android:exported="false">
             <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/weather"/>
         </receiver>
-        <receiver android:name=".StormWidget" android:label="TMD Storm Tracker" android:exported="false">
+        <receiver android:name=".StormWidget" android:label="SWD Storm Tracker" android:exported="false">
             <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/storm"/>
         </receiver>

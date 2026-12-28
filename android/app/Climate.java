@@ -11,8 +11,10 @@ import android.widget.Toast;
 import java.io.OutputStream;
 
 final class Climate {
+    static final String SITE="https://tmd-rain-pk.workspace-296761.chatgpt.site";
     static String address(String route,Uri uri){
         switch(route){
+            case "bulletin": return SITE+"/bulletin.json";
             case "nino": return "https://psl.noaa.gov/data/correlation/nina34.anom.data";
             case "dmi": return "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data";
             case "ao": return "https://psl.noaa.gov/data/correlation/ao.data";
@@ -45,7 +47,7 @@ final class Climate {
             BitmapFactory.decodeByteArray(pending,0,pending.length,opt);
             if(opt.outWidth!=1080||opt.outHeight<800||opt.outHeight>3000||!"image/png".equals(opt.outMimeType))throw new IllegalArgumentException();
             Intent save=new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE)
-                .setType(pdf?"application/pdf":"image/png").putExtra(Intent.EXTRA_TITLE,"TMD-"+name+(pdf?".pdf":".png"));
+                .setType(pdf?"application/pdf":"image/png").putExtra(Intent.EXTRA_TITLE,"SWD-"+name+(pdf?".pdf":".png"));
             owner.startActivityForResult(save,406);
         }catch(Exception ex){pending=null;note("Cannot open the save dialog.");}
     }

@@ -29,7 +29,7 @@ public final class Main extends Regional {
         }else if(startup){
             // A failed attempt must not trigger another automatic launch.
             if(options().getBoolean("pendingWeather",false))recover();
-            else startForecast(options().getBoolean("weatherFirst",false)?"now":"points");
+            else startForecast(options().getBoolean("weatherFirst",true)?"now":"points");
         }
     }
     void startForecast(String page){
@@ -50,7 +50,7 @@ public final class Main extends Regional {
     private void recover(){
         opening=false;
         base.setVisibility(android.view.View.VISIBLE);
-        options().edit().remove("pendingWeather").putBoolean("weatherFirst",false).apply();
+        options().edit().remove("pendingWeather").putBoolean("weatherFirst",true).apply();
         if(active())dialog("Weather could not open",
                 "Check Android System WebView for updates and try again. Your regional forecasts and historical comparisons are available offline.");
     }

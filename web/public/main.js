@@ -80,7 +80,7 @@
   return ui.nav('period',[[1,'24 hours'],[7,'7 days'],[14,'14 days']],period)+(period===1?forecastPage():ui.extended(reports.long,period));
  }
  function renderHeader(){
-  const regional=tab==='seasons',label=regional?(satellite?.regionName?.()||'Southeastern Sindh'):place.name;
+  const regional=tab==='seasons',label=regional?(satellite?.regionName?.()||'Overall Sindh'):place.name;
   document.documentElement.classList.toggle('areaView',regional);
   id('choose').innerHTML=I('pin',17)+'<span>'+escape(label)+'</span>'+I('down',15);
   id('choose').setAttribute('aria-label',label+(regional?'. Change region':'. Change location'));
@@ -188,7 +188,7 @@
    ${line('Dew point',temp(r.dew))}
    ${line('Visibility',number(ok(r.vis)?r.vis/1000:null,' km',1))}
    ${line('UV index',number(r.uv,'',1))}
-   ${b?`<article class="card window"><div class="tag">TMD · ${timing()(b.i)}</div><div class="outhead">${glyph(b.kind,r.day,34)}<h2>${placeText(head56(b.kind))}</h2></div><p>${placeText(guide56[b.kind][1])}</p><small>Rain guidance covers the full three-hour window.</small></article>`:''}
+   ${b?`<article class="card window"><div class="tag">SWD · ${timing()(b.i)}</div><div class="outhead">${glyph(b.kind,r.day,34)}<h2>${placeText(head56(b.kind))}</h2></div><p>${placeText(guide56[b.kind][1])}</p><small>Rain guidance covers the full three-hour window.</small></article>`:''}
   </div>`);
  }
  function timing(){
@@ -196,11 +196,11 @@
   return (i,n=3)=>clk(i)+' – '+clk(i+n);
  }
  function outlook(){
-  if(!f)return `<article class="card"><div class="tag">TMD · 24-HOUR OUTLOOK</div><p>${busy?'Comparing local and nearby forecasts…':'Rain guidance is unavailable for this refresh.'}</p></article>`;
+  if(!f)return `<article class="card"><div class="tag">SWD · 24-HOUR OUTLOOK</div><p>${busy?'Comparing local and nearby forecasts…':'Rain guidance is unavailable for this refresh.'}</p></article>`;
   const q=f.q,x=q.scene56,k=x.kind,main=x.hazard?.i??x.turn?.i??(ok(q.peak)?q.peak:q.near54?.i);
   const span=timing(),primary=ok(main)?`<div class="focus">${I('time',16)} ${fmtTime(data.start+main*HO,zone(),{weekday:'short'})} · ${span(main)}</div>`:'';
   return `<button class="card outlook" data-next>
-  <div class="row"><div class="tag"><i></i> TMD · NEXT 24 HOURS</div><span class="more">Details ${I('right',15)}</span></div>
+  <div class="row"><div class="tag"><i></i> SWD · NEXT 24 HOURS</div><span class="more">Details ${I('right',15)}</span></div>
   <div class="outhead">${glyph(k,true,45)}<div><h2>${placeText(head56(k))}</h2>${primary}</div></div>
   ${k==='dust'?'<p class="callout">Based on dry air and gusts. Airborne dust is unconfirmed.</p>':''}
   <div class="trio"><div>Local rain<b>${escape(f.summary[0][1])}</b></div><div>Thunder<b>${escape(x.thunder)}</b></div><div>Peak gust<b>${speed(x.peakWind)}</b></div></div></button>`;
@@ -260,7 +260,7 @@
   ${line('Earlier cycles',f.runs.filter(z=>z.values.some(ok)).length+' of 3')}
   <p>Nearby points are about 20 km from the centre. A strong signal there can miss your location. Missing data can reduce confidence.</p></article>`;
   return `<article class="card intro">
-  <div class="tag">TMD · NEXT 24 HOURS</div><div class="outhead">${glyph(x.kind,true,48)}<h2>${placeText(head56(x.kind))}</h2></div>
+  <div class="tag">SWD · NEXT 24 HOURS</div><div class="outhead">${glyph(x.kind,true,48)}<h2>${placeText(head56(x.kind))}</h2></div>
   <p>${text}</p>${summary.map(([k,v])=>line(k==='Village rain'?'Local rain':placeText(k),placeText(v))).join('')}
   <details class="why"><summary>How to read this forecast ${I('down',16)}</summary>
   ${x.notes.map(v=>'<p>'+placeText(v)+'</p>').join('')}
@@ -294,14 +294,14 @@
   popup='';id('overlay').hidden=true;document.body.classList.remove('noscroll');id('sheetbody').innerHTML='';origin?.focus?.({preventScroll:true});
  }
  function about(){
-  sheet('TMD 2.9.6',`<div class="about"><div class="tag">LIVE WEATHER · ENGINE 5.6</div>
+  sheet('SWD 2.9.7',`<div class="about"><div class="tag">LIVE WEATHER · ENGINE 5.6</div>
   <p>The 24-hour rain forecast uses TJ Rain 5.6 at every location. The independent storm tracker compares up to eight recent precipitation images. Forecast paths describe movement of satellite or radar signals. The local map uses Natural Earth, GeoNames and © OpenStreetMap contributors (ODbL). The extended outlook is a separate daily model. The original forecast methods were developed for Shadi Palli. Skill in other regions has not been established. Snow and mixed precipitation can be reported as rain by the engine.</p>
-  <h3>Forecasts</h3><p><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> (CC BY 4.0) supplies current model estimates, temperatures and wind. TMD processes GFS, ECMWF IFS, ICON, GEFS and earlier model cycles. The selected place determines the local time. A location with no time zone uses UTC.</p>
+  <h3>Forecasts</h3><p><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> (CC BY 4.0) supplies current model estimates, temperatures and wind. SWD processes GFS, ECMWF IFS, ICON, GEFS and earlier model cycles. The selected place determines the local time. A location with no time zone uses UTC.</p>
   <h3>Satellite &amp; lightning</h3><p>© EUMETSAT, H SAF, NASA GIBS / EOSDIS and RainViewer (rainviewer.com). Air estimates use Copernicus CAMS via Open-Meteo. The moon phase uses SunCalc. Images are aligned to a map and tinted for readability. Satellite precipitation is an estimate. Flash areas are not precise strike points. Blitzortung.org provides a separate network map. Natural Earth supplies map outlines and cities. Place names also come from GeoNames via Open-Meteo.</p>
-  <h3>Weather systems</h3><p>Regional model tracks are experimental. TMD samples winds, pressure, geopotential height and precipitation from GFS or ECMWF IFS via Open-Meteo. When you open Weather systems, coordinates for the displayed grid, selected systems and sampled cities are sent to Open-Meteo. IMD and JTWC provide separate tropical bulletins where available. The PMD, IMD and JTWC source buttons open your browser. Weather systems never feed the 5.6 forecast or the local echo tracker.</p>
-  <h3>Earth</h3><p>Earth shows local boundaries and 10 m wind from GFS via Open-Meteo. Wind requests send the visible map sample locations to the provider. Open earth.nullschool.net in a separate tab for interactive live weather layers. The site can read the map centre in its link, rounded to 0.01°. TMD draws your pin, towns and Natural Earth boundaries on the device. Lines are approximate and disputed areas may vary by source. The site has no direct access to TMD’s location controls. Its weather layers are independent of the 5.6 forecast.</p>
+  <h3>Weather systems</h3><p>Regional model tracks are experimental. SWD samples winds, pressure, geopotential height and precipitation from GFS or ECMWF IFS via Open-Meteo. When you open Weather systems, coordinates for the displayed grid, selected systems and sampled cities are sent to Open-Meteo. IMD and JTWC provide separate tropical bulletins where available. The PMD, IMD and JTWC source buttons open your browser. Weather systems never feed the 5.6 forecast or the local echo tracker.</p>
+  <h3>Earth</h3><p>Earth shows local boundaries and 10 m wind from GFS via Open-Meteo. Wind requests send the visible map sample locations to the provider. Open earth.nullschool.net in a separate tab for interactive live weather layers. The site can read the map centre in its link, rounded to 0.01°. SWD draws your pin, towns and Natural Earth boundaries on the device. Lines are approximate and disputed areas may vary by source. The site has no direct access to SWD’s location controls. Its weather layers are independent of the 5.6 forecast.</p>
   <h3>Seasonal outlook</h3><p>The regional calendar uses NOAA NMME, GPCC rainfall and past Pacific conditions. Sindh monsoon replays use the fixed R5.3 method, with reference-specific amounts and a shared option. The two issues have different lead times. Maps use grouped districts from WFP Pakistan via HDX (CC BY 3.0 IGO). The optional local tools use historical ERA5 grids via Open-Meteo, NOAA climate indices, Australian Bureau of Meteorology RMM, GPCP and ERA5-derived system tracks by K. Hunt. The outlook stores issued estimates and verification locally. It requests forecasts and reference data for the displayed coordinates. NOAA and BoM index requests contain no GPS data. Seasonal can cache a NOAA rainfall grid for the current issue (about 3 MB). Reports are saved only when you export them.</p>
-  <h3>Location &amp; privacy</h3><p>Location permission is optional. TMD reads it once when requested. The selected location, saved places and latest forecast stay on this device. To load data, TMD sends coordinates to weather services, search words to Open-Meteo, and map bounds to the imagery provider. Opening the strike map loads Blitzortung.org at the selected area. Storm checks may send your map centre to RainViewer. This browser stores your preferences and forecasts locally. Weather requests send the selected coordinates to data providers, directly or through the TMD server. Browser alerts run while TMD is active. Android widgets and background checks use the Android app.</p>
+  <h3>Location &amp; privacy</h3><p>Location permission is optional. SWD reads it once when requested. The selected location, saved places and latest forecast stay on this device. To load data, SWD sends coordinates to weather services, search words to Open-Meteo, and map bounds to the imagery provider. Opening the strike map loads Blitzortung.org at the selected area. Storm checks may send your map centre to RainViewer. This browser stores your preferences and forecasts locally. Weather requests send the selected coordinates to data providers, directly or through the SWD server. Browser alerts run while SWD is active. Android widgets and background checks use the Android app.</p>
   <details class="why"><summary>SunCalc licence</summary><p>Copyright (c) 2014, Vladimir Agafonkin
 All rights reserved.
 
@@ -393,7 +393,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
   openSearch=()=>{serial++;clearTimeout(timer);cancelGps();ctl?.abort();window.gpsReply=()=>{}};
   listHome();q.focus();
  }
- id('brand').innerHTML=logo+'TMD';
+ id('brand').innerHTML=logo+'SWD';
  id('close').innerHTML=I('close');id('refresh').innerHTML=I('refresh',21);
  window.webSheet={sheet,dismiss,escape};by('brand',about);by('choose',()=>tab==='seasons'?satellite?.choose?.():locations());by('refresh',()=>['earth','map','systems','seasons'].includes(tab)?satellite?.refresh():tab==='storm'?track(true):refresh());by('close',dismiss);
  id('overlay').onclick=e=>{if(e.target===id('overlay'))dismiss()};

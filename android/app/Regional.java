@@ -95,12 +95,12 @@ public class Regional extends Activity {
     LinearLayout top=box(base,true);top.setBackgroundColor(NAVY);pad(top,15,7);
     month=-1;
     if(this instanceof Main){
-      grow(tx(top,"TMD",20,WHITE,true));
+      grow(tx(top,"SWD",20,WHITE,true));
       action(top,"Weather",WHITE,SEA,v->((Main)this).startForecast("now"));
       top.addView(new Space(this),lp(dp(8),1));
       action(top,"Seasonal",NAVY,MINT,v->((Main)this).startForecast("points"));
     }else{
-      action(top,"‹  TMD",WHITE,NAVY,v->finish());
+      action(top,"‹  SWD",WHITE,NAVY,v->finish());
       grow(tx(top,"  Seasonal",16,MINT,true));
       action(top,"Seasonal",NAVY,MINT,v->{setResult(RESULT_OK);finish();});
     }
@@ -141,7 +141,7 @@ public class Regional extends Activity {
       grow(b);b.setSelected(screen==k);
     }
     if(screen==0)outlook();else if(screen==1)archive();else tools();
-    note(body,"TMD 2.9.6    /    Regional rainfall archive\nWFP Pakistan via HDX · CC BY 3.0 IGO · Custom zones. Regional totals cannot identify local flooding.");
+    note(body,"SWD 2.9.7    /    Regional rainfall archive\nWFP Pakistan via HDX · CC BY 3.0 IGO · Custom zones. Regional totals cannot identify local flooding.");
     gap(body,14);scroll.scrollTo(0,0);
   }
   void chooseArea(int n){
@@ -287,7 +287,7 @@ public class Regional extends Activity {
       tx(l,LABEL[r.k]+" → "+LABEL[r.actual(ref)]+"    "+r.value(ref)+" mm    "+(r.k==r.actual(ref)?"Hit":"Miss"),13,r.k==r.actual(ref)?SEA:HUE[0],true);
     }
     if(visible.size()>limit)action(results,"Show more",SEA,PALE,v->{int y=scroll.getScrollY();limit+=12;show();scroll.post(()->scroll.scrollTo(0,y));});
-    action(body,"Save selected cases · CSV",WHITE,SEA,v->save("results","text/csv","TMD-"+REF[ref]+"-backtest.csv"));
+    action(body,"Save selected cases · CSV",WHITE,SEA,v->save("results","text/csv","SWD-"+REF[ref]+"-backtest.csv"));
     gap(body,12);
   }
   void detail(Archive.Row r){
@@ -305,7 +305,7 @@ public class Regional extends Activity {
       +"Balochistan   +140.2% → +94.4%   (131.2 mm)\n\n"
       +"CHIRPS / GPCC departures\nSindh   +61.6% / +76.9%\nPunjab   +45.2% / +33.9%\nKPK   −1.1% / −18.6%\nBalochistan   +99.4% / +100.6%\n\n"
       +"Umar Muhammad Tariq had the smallest mean absolute error over the four provinces, 12.59 percentage points. Umair Dero led the gauge category comparison with 25 of 45. Ghulam Murtaza matched CHIRPS at 41 of 64 locations.\n\n"
-      +"The panel considered southern rainfall, the tracks of Bay of Bengal systems and the north–south contrast. The outlook and gridded references use 1991–2020 normals. PMD uses 1961–2010. The panel’s five categories are separate from TMD’s three. A single season cannot establish long-term accuracy.";
+      +"The panel considered southern rainfall, the tracks of Bay of Bengal systems and the north–south contrast. The outlook and gridded references use 1991–2020 normals. PMD uses 1961–2010. The panel’s five categories are separate from SWD’s three. A single season cannot establish long-term accuracy.";
     dialog("Provincial review · 2024",msg);
   }
   void tools(){
@@ -325,18 +325,18 @@ public class Regional extends Activity {
     note(u,"The latest successful update is kept on this device. Seasonal totals and exports retain the original issue.");
     LinearLayout launch=tile(WHITE);title(launch,"Opening screen");
     SharedPreferences options=getSharedPreferences("regional",0);
-    selector(launch,"Open TMD on",new String[]{"Seasonal","Weather"},options.getBoolean("weatherFirst",false)?1:0,
+    selector(launch,"Open SWD on",new String[]{"Seasonal","Today"},options.getBoolean("weatherFirst",true)?1:0,
         n->options.edit().putBoolean("weatherFirst",n==1).apply());
-    note(launch,"Weather and Seasonal use Android System WebView. If it cannot start, TMD opens in the offline archive.");
+    note(launch,"Weather and Seasonal use Android System WebView. If it cannot start, SWD opens in the offline archive.");
     LinearLayout save=tile(WHITE);title(save,"Offline reports");
-    action(save,"Save 2027 outlook · HTML",SEA,PALE,v->save("annual.html","text/html","TMD-Outlook-2027.html"));gap(save,8);
-    action(save,"Save all original forecasts · CSV",SEA,PALE,v->save("annual.csv","text/csv","TMD-Outlook-2027.csv"));
+    action(save,"Save 2027 outlook · HTML",SEA,PALE,v->save("annual.html","text/html","SWD-Outlook-2027.html"));gap(save,8);
+    action(save,"Save all original forecasts · CSV",SEA,PALE,v->save("annual.csv","text/csv","SWD-Outlook-2027.csv"));
     LinearLayout about=tile(WHITE);title(about,"Forecast method");
     para(about,"Below, near and above normal use three separate scores. Regional rainfall receives 80% of the standardised model signal and the provincial field receives 20%.");
     para(about,"The December 2026 issue combines Pacific analogues with NMME through August. September–December use historical estimates. Full-year and monsoon totals combine these sources.");
     para(about,"Winter is grouped by western disturbance activity. March is displayed under pre-monsoon although westerly systems can still occur. Seasonal groupings are reporting conventions.");
     para(about,"GPCC is a gauge analysis. CHIRPS and GPCP combine satellite and gauge information. Each has its own thresholds. The 2.5° GPCP grid is coarse for small zones.");
-    note(about,"Based on NOAA CPC and PSL, DWD, CHC and WFP data. Inspired by the Grand Weather Alliance 2024 panel format. These are TMD estimates. A 90% accuracy target has not been demonstrated.");
+    note(about,"Based on NOAA CPC and PSL, DWD, CHC and WFP data. Inspired by the Grand Weather Alliance 2024 panel format. These are SWD estimates. A 90% accuracy target has not been demonstrated.");
   }
   JSONObject[] restore(JSONArray data,int m){
     try{

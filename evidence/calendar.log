@@ -1,0 +1,5 @@
+Eastern Sindh ['Matiari', 'Tando Allahyar', 'Sanghar'] JJAS 2027, mm 215.24139866674975
+[{'method': 'History only', 'n': 7, 'hits': 2, 'mae': 54.41129427409523}, {'method': 'December calendar', 'n': 8, 'hits': 4, 'mae': 133.6954915331699}]
+Central Sindh ['Naushahro Feroze', 'Shaheed Benazir Abad'] JJAS 2027, mm 140.3827262530406
+[{'method': 'History only', 'n': 7, 'hits': 2, 'mae': 45.92603983114285}, {'method': 'December calendar', 'n': 8, 'hits': 4, 'mae': 214.41409638247916}]
+PASS 34 new calendar estimates, 30 independent area-year rows. Overall Sindh is unchanged.

@@ -43,7 +43,7 @@ function Panels({esc,time,stamp,number,mm,speed,temp,bearing,line,location,tz}){
   return `<article class="card compare"><div class="row"><span class="tag">MODEL COMPARISON</span><small>24 hours</small></div>
   <h2>${msg}</h2><p>${vals.length>1?wet+' of '+vals.length+' available models reach 1 mm. '+(timing?'The strongest windows are at least six hours apart.':''):'Only one local model is available.'}</p>
   ${f.names.map((x,i)=>`<div class="comparison"><b>${x}</b><span><i style="width:${ok(f.totals[i])?100*f.totals[i]/Math.max(high,1):0}%"></i></span><b>${mm(f.totals[i])}</b></div>`).join('')}
-  <small>Amounts are model inputs. TMD 5.6 weighs more than the daily totals.</small></article>`;
+  <small>Amounts are model inputs. TJ Rain 5.6 weighs more than the daily totals.</small></article>`;
  }
  function extended(forecast,count){
   const x=forecast?.daily;
@@ -60,7 +60,7 @@ function Panels({esc,time,stamp,number,mm,speed,temp,bearing,line,location,tz}){
     <div class="dailybody"><h3>${info[0]}</h3>${line('Precipitation total',mm(x.precipitation_sum?.[i]))}${line('Peak wind',speed(x.wind_speed_10m_max?.[i]))}${line('Peak gust',speed(x.wind_gusts_10m_max?.[i]))}${line('Max UV',number(x.uv_index_max?.[i],'',1))}
     ${line('Sunrise / sunset',(ok(rise)?short(rise*1000):'—')+' / '+(ok(set)?short(set*1000):'—'))}${line('Moon at midday',m.name+' · '+m.lit)}</div></details>`;
   }).join('');
-  return `<div class="title"><h2>${count}-day outlook</h2><span>Local days</span></div><p class="disclaimer">Open-Meteo daily model. Percentages show the highest hourly precipitation chance. Longer leads are less certain. See 24 hours for TMD 5.6.</p><div class="blocklist">${list}</div><div class="foot">Daily model · ${esc(location().name)} · ${esc(tz())}</div>`;
+  return `<div class="title"><h2>${count}-day outlook</h2><span>Local days</span></div><p class="disclaimer">Open-Meteo daily model. Percentages show the highest hourly precipitation chance. Longer leads are less certain. See 24 hours for TJ Rain 5.6.</p><div class="blocklist">${list}</div><div class="foot">Daily model · ${esc(location().name)} · ${esc(tz())}</div>`;
  }
  function brief(s){
   if(s?.at&&Date.now()-s.at>60*minute)s=null;
@@ -87,7 +87,19 @@ function Panels({esc,time,stamp,number,mm,speed,temp,bearing,line,location,tz}){
   const status=window.Device?.status?.()||0;
   let mask=status&15;
   const choices=[['rain','Rain','Approaching or local signals'],['bolt','Lightning','Flash areas within about 30 km'],['wind','Strong wind','Gusts from 60 km/h or wind from 45 km/h'],['dust','Dust storm risk','Dry gusts or high dust with strong wind']];
-  return `<div class="title"><h2>More</h2><span>TMD 2.9.6</span></div>
+  return `<div class="title"><h2>More</h2><span>SWD 2.9.7</span></div>
+   <div class="tmd-share" role="group" aria-label="Share SWD Weather">
+    <button type="button" data-whatsapp>
+     <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M21.7 11.8a9.7 9.7 0 0 1-14.4 8.5l-5 1.4 1.35-4.95A9.7 9.7 0 1 1 21.7 11.8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path fill="currentColor" d="M8.45 6.8c-.5 0-1.65 1.13-1.65 2.66 0 2.96 4.3 7.65 8.03 7.65 1.22 0 2.54-.91 2.54-2.38 0-.26-.07-.39-.39-.54l-2.15-1.04c-.3-.14-.48-.08-.66.17l-.9 1.05c-.14.16-.3.18-.55.07a8.08 8.08 0 0 1-3.18-2.84c-.15-.23-.14-.39.06-.6l.72-.9c.16-.23.18-.39.08-.65l-.92-2.22c-.17-.38-.4-.43-1.03-.43Z"/>
+     </svg>Share on WhatsApp</button>
+    <button type="button" data-tmd-qr aria-haspopup="dialog" aria-controls="sheet">
+     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 13v4h3v4m4-8v4m-1 4h2M13 21h1"/>
+      <path stroke-width="2.5" d="M5.4 6.5h2.2m8.8 0h2.2m-13.2 11h2.2"/>
+     </svg>QR code</button>
+   </div>
    <article class="card pref"><h3>Appearance</h3>${nav('theme',[['auto','Device'],['dark','Dark'],['light','Light']],theme)}
    <label class="setting"><span>Animated skies</span><input type="checkbox" id="animate" ${motion?'checked':''}></label><small>Follows the device motion preference.</small></article>
    <article class="card pref"><div class="row"><h3>Weather alerts</h3>${I('bell')}</div>

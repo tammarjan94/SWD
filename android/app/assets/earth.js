@@ -47,7 +47,7 @@ const Earth=(()=>{
    else if(mode==='offline'){message=(error||'Borders only')+' · Retry';action='retry'}
    else if(unsupported){message='Borders paused · Reset globe';action='reset'}
    else if(menu){message='Earth menu open';action='guide'}
-   else if(original){message='Show TMD layers';action='original'}
+   else if(original){message='Show SWD layers';action='original'}
    else if(!atlas.borders||!atlas.world){message='Preparing map labels…';action='guide'}
    else if(busy())message='Aligning boundaries…';
    else if(view&&layers.states&&c.s*stage.clientWidth/view[0]<570){message='Zoom in for provinces';action='in'}
@@ -117,9 +117,9 @@ const Earth=(()=>{
     <p>Tap the place name at the top to search or use your location. The teal pin stays on your selected place. Tap the target to return to it.</p>
     <p>Drag to move. Pinch or use + and − to zoom. In the live view, open the <b>earth</b> menu on the map to change weather layers or time. Tap a point to see the site’s reading.</p>
     <div class="ekey"><span data-key="countries">Country</span><span data-key="states">State or province</span><span data-key="disputed">Disputed</span></div>
-    <p>Boundaries and cities come from Natural Earth. Lines are approximate. Amber dashes also mark uncertain frontiers. Use the orthographic globe for TMD layers. Borders return when movement stops. Zoom in to see provincial lines.</p>
+    <p>Boundaries and cities come from Natural Earth. Lines are approximate. Amber dashes also mark uncertain frontiers. Use the orthographic globe for SWD layers. Borders return when movement stops. Zoom in to see provincial lines.</p>
     <button class="action" data-cmd="${live?'reset':'retry'}">${I('refresh',17)} ${live?'Reset globe':'Reconnect to Earth'}</button>
-    ${live?`<button data-cmd="original">${I('layers',18)} ${original?'Show TMD layers':'Show original map only'}</button><button data-cmd="offline">${I('map',18)} Use offline boundaries</button>`:''}
+    ${live?`<button data-cmd="original">${I('layers',18)} ${original?'Show SWD layers':'Show original map only'}</button><button data-cmd="offline">${I('map',18)} Use offline boundaries</button>`:''}
     <button data-cmd="external">${I('external',17)} Open earth.nullschool.net in browser</button>
     <small>Earth is a separate site. It receives the rounded map centre. Its weather layers need internet and are separate from the 5.6 rain forecast. External browsers show the original site.</small></div>`);
    document.querySelector('.eguide').onclick=e=>{
