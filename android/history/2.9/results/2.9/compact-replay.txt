@@ -1,0 +1,154 @@
+TMD-2.9-Lab.apk: OK
+app/assets/engine.js: OK
+app/assets/weather.js: OK
+app/assets/rainfall.js: OK
+app/assets/outlook.js: OK
+app/classes.dex: OK
+app/assets/weekly.json: OK
+Predicted 432 point-months. Includes 144 newer point-months.
+app/assets/summer.js: OK
+app/assets/rainfall.js: OK
+app/assets/outlook.js: OK
+app/assets/forest.json: OK
+research/predict-frozen.js.txt: OK
+research/fields.json: OK
+results/predictions.json: OK
+PASS 576 current-issue local rainfall anomalies vs archive, baseline 129 and trial 148.
+{'set': 'Development', 'group': 'Overall', 'key': 'JJAS', 'n': 288, 'hits_for_90': 260, 'hits27': 129, 'rate_pct27': 44.791666666666664, 'mae27': 41.27573722222222, 'brier27': 0.647758282803855, 'wet_calls27': 100, 'false_alarms27': 47, 'wet_misses27': 64, 'opposite27': 40, 'ch_hits27': 126, 'gpcp_hits27': 128, 'hits28': 148, 'rate_pct28': 51.388888888888886, 'mae28': 38.91959413419991, 'brier28': 0.6112103552239854, 'wet_calls28': 105, 'false_alarms28': 45, 'wet_misses28': 57, 'opposite28': 33, 'ch_hits28': 134, 'gpcp_hits28': 132, 'gains': 40, 'losses': 21, 'ch_era5': 166, 'gpcp_era5': 177}
+Sindh 64 35 36
+Punjab 64 18 29
+KP 80 33 40
+Balochistan 80 43 43
+2021 72 30 48
+2022 72 30 28
+2023 72 37 37
+2024 72 32 35
+1 87 47 36
+0 84 29 52
+2 117 53 60
+{'set': 'Held out', 'group': 'Overall', 'key': 'JJAS', 'n': 144, 'hits_for_90': 130, 'hits27': 76, 'rate_pct27': 52.77777777777778, 'mae27': 29.6955656374092, 'brier27': 0.5996402855126958, 'wet_calls27': 36, 'false_alarms27': 18, 'wet_misses27': 28, 'opposite27': 13, 'ch_hits27': 54, 'gpcp_hits27': 49, 'hits28': 69, 'rate_pct28': 47.916666666666664, 'mae28': 26.53229676645218, 'brier28': 0.5869614136745351, 'wet_calls28': 31, 'false_alarms28': 15, 'wet_misses28': 30, 'opposite28': 23, 'ch_hits28': 50, 'gpcp_hits28': 39, 'gains': 9, 'losses': 16, 'ch_era5': 75, 'gpcp_era5': 62}
+Sindh 32 17 16
+Punjab 32 16 15
+KP 40 18 16
+Balochistan 40 25 22
+2025 72 33 29
+2026 72 43 40
+2 46 18 16
+1 53 26 16
+0 45 32 37
+Development net hits 19 range omitting each target in turn 8 23
+Held out net hits -7 range omitting each target in turn -8 -3
+PASS 432 cases and 13176 daily grid totals
+lambda,guard,blend,hits,below,near,above,extremes,brier,protected,hits2021,hits2022,hits2023,hits2024
+6,false,0,129,29,47,53,40,0.647758,0,30,30,37,32
+6,false,0.25,128,34,38,56,45,0.639958,0,33,30,34,31
+6,false,0.5,128,37,31,60,45,0.638027,0,36,29,32,31
+6,false,0.75,129,40,27,62,46,0.641967,0,39,29,30,31
+6,false,1,137,49,25,63,49,0.651777,0,46,28,31,32
+6,true,0.25,123,31,41,51,45,0.641683,34,29,31,35,28
+6,true,0.5,118,30,41,47,41,0.644228,69,28,28,34,28
+6,true,0.75,118,30,39,49,41,0.648142,79,27,29,34,28
+6,true,1,120,30,41,49,43,0.654402,102,29,29,34,28
+24,false,0.25,128,32,39,57,44,0.639244,0,32,33,33,30
+24,false,0.5,131,36,30,65,45,0.634888,0,36,32,32,31
+24,false,0.75,132,45,25,62,49,0.63469,0,43,28,30,31
+24,false,1,136,52,20,64,51,0.63865,0,42,30,33,31
+24,true,0.25,124,31,41,52,45,0.640483,26,29,32,35,28
+24,true,0.5,122,30,40,52,44,0.641099,64,29,31,34,28
+24,true,0.75,119,30,38,51,45,0.643691,87,28,29,34,28
+24,true,1,120,30,37,53,43,0.646938,114,25,33,34,28
+96,false,0.25,124,30,39,55,42,0.64138,0,29,33,35,27
+96,false,0.5,131,36,35,60,45,0.637326,0,35,31,33,32
+96,false,0.75,135,46,25,64,46,0.635598,0,43,30,31,31
+96,false,1,136,51,22,63,54,0.636196,0,42,30,33,31
+96,true,0.25,123,31,40,52,43,0.64181,16,28,32,35,28
+96,true,0.5,123,30,41,52,45,0.642417,51,28,32,35,28
+96,true,0.75,121,30,38,53,44,0.645947,81,28,31,34,28
+96,true,1,121,30,39,52,45,0.646727,113,26,33,34,28
+
+180 development configurations {
+  stage: 'regional',
+  basis: 'plains',
+  guard: 'local',
+  gain: 0.8,
+  cal: 0.35,
+  cutoff: '',
+  selected: true,
+  hits: 149,
+  below: 40,
+  near: 42,
+  above: 67,
+  opposite: 29,
+  brier: 0.6044835,
+  lost: 8,
+  y2021: 40,
+  y2022: 31,
+  y2023: 39,
+  y2024: 39
+}
+PASS 432 forecasts including 144 from a common fit ending December 2024.
+Development JJAS 288 129 148 149 150 145
+Development 2021 72 30 48 40 35 35
+Development 2022 72 30 28 31 38 35
+Development 2023 72 37 37 39 36 38
+Development 2024 72 32 35 39 41 37
+Development Sindh 64 35 36 37 36 43
+Development Punjab 64 18 29 23 27 28
+Development KP 80 33 40 44 36 36
+Development Balochistan 80 43 43 45 51 38
+Development 6 72 31 41 32 40 31
+Development 7 72 26 23 26 28 25
+Development 8 72 33 54 58 57 61
+Development 9 72 39 30 33 25 28
+Replay JJAS 144 76 69 74 55 48
+Replay 2025 72 33 29 33 32 31
+Replay 2026 72 43 40 41 23 17
+Replay Sindh 32 17 16 18 14 15
+Replay Punjab 32 16 15 15 10 7
+Replay KP 40 18 16 18 6 10
+Replay Balochistan 40 25 22 23 25 16
+Replay 6 36 22 21 21 22 18
+Replay 7 36 17 14 15 10 7
+Replay 8 36 20 17 21 14 13
+Replay 9 36 17 17 17 9 10
+Transfer 2021–24 288 [123, 139, 140]
+Transfer 2025–26 144 [70, 73, 76]
+Exact nearby results 288 [122, 139, 139]
+Exact nearby results 144 [70, 73, 76]
+All changed labels [{'group': 'Offset', 'target': '2021-06', 'site': 1, 'total': '1.1', 'frozen_low': '0.5', 'frozen_high': '1.0999999999999996', 'exact_low': '1/2', 'exact_high': '11/10', 'frozen': '2', 'exact': 1}]
+Development JJAS 288 129 148 149 150 145
+Development 2021 72 30 48 40 35 35
+Development 2022 72 30 28 31 38 35
+Development 2023 72 37 37 39 36 38
+Development 2024 72 32 35 39 41 37
+Development Sindh 64 35 36 37 36 43
+Development Punjab 64 18 29 23 27 28
+Development KP 80 33 40 44 36 36
+Development Balochistan 80 43 43 45 51 38
+Development 6 72 31 41 32 40 31
+Development 7 72 26 23 26 28 25
+Development 8 72 33 54 58 57 61
+Development 9 72 39 30 33 25 28
+Replay JJAS 144 76 69 74 55 48
+Replay 2025 72 33 29 33 32 31
+Replay 2026 72 43 40 41 23 17
+Replay Sindh 32 17 16 18 14 15
+Replay Punjab 32 16 15 15 10 7
+Replay KP 40 18 16 18 6 10
+Replay Balochistan 40 25 22 23 25 16
+Replay 6 36 22 21 21 22 18
+Replay 7 36 17 14 15 10 7
+Replay 8 36 20 17 21 14 13
+Replay 9 36 17 17 17 9 10
+PASS 144 pairs vs frozen forecasts. Post-issue index mutations, missing fields, incomplete and late runs.
+PASS 8964 unchanged results outside eligible forecasts.
+PASS missing, unordered and complete verification dates.
+PASS five fits unchanged when observations and forecast fields after each cutoff are removed.
+PASS all 432 issue dates, three class fits, probabilities, amounts and normalized curves.
+PASS 198 unchanged under disagreement, 34 near calls protected, 60 zero priors retained.
+PASS invalid field, date, site, season, fit cutoff, model and probability input rejected.
+PASS signed APK agrees byte-for-byte with all 60 assets, compiled classes and resources, excluding versioned manifest.
+PASS 104 original project files retained at original paths or in history/2.8, excluding the former APK.
+PASS 432 complete cases, 13,176 daily values, both satellite categories, probabilities, class calls and error exports.
+PASS independent recalculation of 122 score rows including both sets of 16 province and month combinations.
+PASS compact replay. See REPLAY.md for the separate browser, source data and Android checks.

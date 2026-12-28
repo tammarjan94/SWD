@@ -1,0 +1,42 @@
+    group                         key   n  old  new      rate  net  recovered  lost
+      All                        JJAS 288  120  129 44.791667    9         28    19
+   region                 Balochistan  80   37   43 53.750000    6          6     0
+   region                          KP  80   33   33 41.250000    0          8     8
+   region                      Punjab  64   24   18 28.125000   -6          4    10
+   region                       Sindh  64   26   35 54.687500    9         10     1
+    month                           6  72   29   31 43.055556    2          6     4
+    month                           7  72   22   26 36.111111    4         11     7
+    month                           8  72   36   33 45.833333   -3          2     5
+    month                           9  72   33   39 54.166667    6          9     3
+     year                        2021  72   28   30 41.666667    2          7     5
+     year                        2022  72   28   30 41.666667    2          8     6
+     year                        2023  72   31   37 51.388889    6          8     2
+     year                        2024  72   33   32 44.444444   -1          5     6
+ observed                           0  84   44   29 34.523810  -15          2    17
+ observed                           1  87   38   47 54.022989    9         10     1
+ observed                           2 117   38   53 45.299145   15         16     1
+sat_match                  All differ  22    8    5 22.727273   -3          1     4
+sat_match                  Both agree 126   50   63 50.000000   13         16     3
+sat_match                 Both differ  49   23   19 38.775510   -4          4     8
+sat_match                  One agrees  91   39   42 46.153846    3          7     4
+ Contrast                One day ≥50%  78   22   27 34.615385    5          7     2
+ Contrast                 Within 1 mm  52   26   28 53.846154    2          3     1
+ Contrast              Added wet days 127   43   60 47.244094   17         18     1
+ Contrast                   25 mm day  78   30   33 42.307692    3          8     5
+ Contrast                 WD with low   2    0    0  0.000000    0          0     0
+ Contrast                  Nearby low  70   28   36 51.428571    8          9     1
+ Contrast                   Nearby WD 201   81   84 41.791045    3         18    15
+ Contrast                   Nearby TC  25   14   17 68.000000    3          3     0
+ Contrast NMME and CFS signs disagree 154   59   66 42.857143    7         15     8
+ Contrast            Earlier gap <5pp 152   58   66 43.421053    8         24    16
+ Contrast                New gap <5pp 108   37   49 45.370370   12         23    11
+ Contrast               New gap ≥10pp 108   55   52 48.148148   -3          0     3
+ Contrast      CHIRPS differs locally  27   18   18 66.666667    0          1     1
+Resampling range [-0.34722222  6.94444444] no gain 0.03515625
+Agreement 166 177 CMORPH r 0.7451286350146056
+Above misses versus detected
+0 79 NMME negative 34 NMME positive 45 peak 36 extra days 62 both 54 low+wd 0
+1 38 NMME negative 8 NMME positive 30 peak 7 extra days 31 both 25 low+wd 0
+Secondary agreement 2.6 → 2.7 [('ch_class', np.int64(99), np.int64(126)), ('gpcp_class', np.int64(112), np.int64(128))]
+IMERG point+ring 1433.0 1000 EU frames 133 133 132 134
+Daily 8784 1072 265

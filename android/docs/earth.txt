@@ -1,0 +1,5 @@
+PASS Earth deep links, height preservation and unsupported projection handling
+PASS browser reference 781 468 offset 0.031 CSS pixels
+PASS browser reference 781 538 offset 0.120 CSS pixels
+PASS country, province and disputed lines 7674 / 42410 / 532 chunks, 7349 place label candidates
+PASS 3200 projection round trips including poles and date line, visible bounds and hidden hemisphere

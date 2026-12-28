@@ -1,0 +1,6 @@
+PASS 48 CPC rainfall grids and 24 lagged ERSST months vs independent extraction. Missing, stale and malformed grid tests.
+PASS 144 pairs vs frozen forecasts. Post-issue index mutations, missing fields, incomplete and late runs.
+PASS 8964 unchanged results outside eligible forecasts.
+PASS missing, unordered and complete verification dates.
+PASS byte identical engine, loader, operational seasonal rain, outlook and weekly data.
+PASS 96 synthetic TJ Rain 5.6 packets against supplied baseline, 768 three-hour windows, 5 output types. Zero differences.

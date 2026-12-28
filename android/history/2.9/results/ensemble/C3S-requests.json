@@ -1,0 +1,9040 @@
+[
+ {
+  "file": "ecmwf-51_05_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_05_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_05_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_05_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_05_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_05_2013_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_06_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_06_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_06_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_06_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_06_2013_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_07_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_07_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_07_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_07_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_07_2013_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_08_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_08_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_08_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_08_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_08_2013_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_2013_2017_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_2018_2022_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_2023_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_05_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_05_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_05_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_05_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_05_2013_2020_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2020"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_05_2021_2025_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_05_2026_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_06_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_06_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_06_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_06_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_06_2013_2020_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2020"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_06_2021_2025_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_06_2026_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_07_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_07_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_07_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_07_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_07_2013_2020_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2020"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_07_2021_2025_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_07_2026_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_08_1993_1997_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_08_1998_2002_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_08_2003_2007_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_08_2008_2012_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_08_2013_2020_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2020"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_08_2021_2025_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ncep-2_08_2026_2026_single.nc",
+  "dataset": "seasonal-monthly-single-levels",
+  "request": {
+   "originating_centre": "ncep",
+   "system": "2",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "total_precipitation"
+   ],
+   "year": [
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_05_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_06_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_07_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ecmwf-51_08_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ecmwf",
+   "system": "51",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_05_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_06_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_07_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "meteo_france-9_08_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "meteo_france",
+   "system": "9",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_05_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_05_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_05_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_05_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_05_2013_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_06_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_06_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_06_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_06_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_06_2013_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_07_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_07_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_07_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_07_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_07_2013_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_08_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_08_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_08_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_08_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "ukmo-610_08_2013_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "ukmo",
+   "system": "610",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_05_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_06_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_07_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "dwd-22_08_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "dwd",
+   "system": "22",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_05_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "05",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_06_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "06",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_07_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "07",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_1993_1997_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_1998_2002_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_2003_2007_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_2008_2012_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_2013_2017_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_2018_2022_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ },
+ {
+  "file": "cmcc-4_08_2023_2026_pressure.nc",
+  "dataset": "seasonal-monthly-pressure-levels",
+  "request": {
+   "originating_centre": "cmcc",
+   "system": "4",
+   "month": "08",
+   "leadtime_month": "2",
+   "product_type": "monthly_mean",
+   "variable": [
+    "specific_humidity",
+    "u_component_of_wind",
+    "v_component_of_wind"
+   ],
+   "pressure_level": [
+    "925",
+    "850",
+    "700"
+   ],
+   "year": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "data_format": "netcdf",
+   "area": [
+    38,
+    59,
+    23,
+    80
+   ]
+  }
+ }
+]

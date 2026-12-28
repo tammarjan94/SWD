@@ -1,0 +1,24 @@
+GPCC Previous month Provinces 60 / 128 46.88 % above-only 67
+GPCC Previous month Zones 277 / 640 43.28 % above-only 309
+GPCC Previous month Overall Sindh 15 / 32 46.88 % above-only 20
+GPCC Previous month Sindh zones 77 / 160 48.12 % above-only 94
+GPCC Dec to monsoon Provinces 9 / 32 28.12 % above-only 18
+GPCC Dec to monsoon Zones 60 / 160 37.5 % above-only 84
+GPCC Dec to monsoon Overall Sindh 3 / 8 37.5 % above-only 6
+GPCC Dec to monsoon Sindh zones 20 / 40 50.0 % above-only 27
+CHIRPS Previous month Provinces 63 / 128 49.22 % above-only 68
+CHIRPS Previous month Zones 286 / 640 44.69 % above-only 323
+CHIRPS Previous month Overall Sindh 17 / 32 53.12 % above-only 17
+CHIRPS Previous month Sindh zones 73 / 160 45.62 % above-only 85
+CHIRPS Dec to monsoon Provinces 13 / 32 40.62 % above-only 22
+CHIRPS Dec to monsoon Zones 64 / 160 40.0 % above-only 98
+CHIRPS Dec to monsoon Overall Sindh 3 / 8 37.5 % above-only 6
+CHIRPS Dec to monsoon Sindh zones 17 / 40 42.5 % above-only 29
+GPCP Previous month Provinces 56 / 128 43.75 % above-only 68
+GPCP Previous month Zones 268 / 640 41.88 % above-only 343
+GPCP Previous month Overall Sindh 15 / 32 46.88 % above-only 20
+GPCP Previous month Sindh zones 73 / 160 45.62 % above-only 101
+GPCP Dec to monsoon Provinces 12 / 32 37.5 % above-only 20
+GPCP Dec to monsoon Zones 66 / 160 41.25 % above-only 99
+GPCP Dec to monsoon Overall Sindh 3 / 8 37.5 % above-only 7
+GPCP Dec to monsoon Sindh zones 19 / 40 47.5 % above-only 34

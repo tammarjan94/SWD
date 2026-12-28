@@ -1,0 +1,2 @@
+PASS both seasonal integration ['sea', 'grid']
+PASS offline seasonal integration ['sea']

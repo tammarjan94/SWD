@@ -1,0 +1,4 @@
+PASS five fits unchanged when observations and forecast fields after each cutoff are removed.
+PASS all 432 issue dates, three class fits, probabilities, amounts and normalized curves.
+PASS 198 unchanged under disagreement, 34 near calls protected, 60 zero priors retained.
+PASS invalid field, date, site, season, fit cutoff, model and probability input rejected.

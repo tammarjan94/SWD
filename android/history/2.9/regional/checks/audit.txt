@@ -1,0 +1,14 @@
+GPCC maximum difference using rounded zone areas in mm 0.000894
+CHIRPS maximum difference using rounded zone areas in mm 0.001626
+GPCP maximum difference using rounded zone areas in mm 0.000779
+5616 reference checks complete. Unique areas, issue dates, thresholds, totals and hits verified.
+Monthly groups, full interval
+GPCC zone Counter({('Above', 'Above'): 198, ('Above', 'Near'): 109, ('Above', 'Below'): 47, ('Near', 'Above'): 33, ('Near', 'Below'): 31, ('Below', 'Below'): 20, ('Below', 'Near'): 16, ('Below', 'Above'): 14, ('Near', 'Near'): 12})
+GPCC province Counter({('Above', 'Above'): 46, ('Above', 'Near'): 16, ('Above', 'Below'): 10, ('Near', 'Above'): 7, ('Near', 'Below'): 6, ('Below', 'Below'): 4, ('Below', 'Near'): 4, ('Below', 'Above'): 2, ('Near', 'Near'): 1})
+Monthly groups, full interval
+CHIRPS zone Counter({('Above', 'Above'): 209, ('Above', 'Near'): 105, ('Above', 'Below'): 40, ('Near', 'Above'): 33, ('Near', 'Below'): 30, ('Below', 'Near'): 21, ('Below', 'Below'): 17, ('Near', 'Near'): 13, ('Below', 'Above'): 12})
+CHIRPS province Counter({('Above', 'Above'): 45, ('Above', 'Near'): 19, ('Above', 'Below'): 8, ('Near', 'Above'): 7, ('Below', 'Near'): 6, ('Near', 'Below'): 5, ('Near', 'Near'): 2, ('Below', 'Below'): 2, ('Below', 'Above'): 2})
+Monthly groups, full interval
+GPCP zone Counter({('Above', 'Above'): 231, ('Above', 'Near'): 93, ('Near', 'Above'): 32, ('Near', 'Below'): 32, ('Above', 'Below'): 30, ('Below', 'Near'): 28, ('Below', 'Above'): 14, ('Near', 'Near'): 12, ('Below', 'Below'): 8})
+GPCP province Counter({('Above', 'Above'): 48, ('Above', 'Near'): 19, ('Near', 'Above'): 7, ('Below', 'Near'): 7, ('Above', 'Below'): 5, ('Near', 'Below'): 5, ('Near', 'Near'): 2, ('Below', 'Above'): 2, ('Below', 'Below'): 1})
+All score rows verified.

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TMD · Regional rainfall outlook 2027</title>
+<style>
+:root{--ink:#102f42;--teal:#006c67;--rule:#d7e4e5;--muted:#486270;--paper:white;--bg:#edf3f3;font:15px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}body{margin:0}main,header>div{max-width:1080px;margin:auto;padding:22px}header{background:#102e3d;color:white;border-bottom:4px solid #4fc3aa}
+header>div{display:flex;align-items:center;gap:14px}header b{font-size:24px;letter-spacing:-.04em;padding-right:17px;border-right:1px solid #64858d}
+header small{font-weight:700;color:#a9ebd6;letter-spacing:.11em;font-size:11px}header button{margin-left:auto;color:white;background:#244a59;border:0}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3vw,33px);line-height:1.1;letter-spacing:-.035em;margin:5px 0 10px}h2{font-size:18px;margin-bottom:10px;letter-spacing:-.02em}
+h3,label{font-size:11px;text-transform:uppercase;letter-spacing:.09em;font-weight:750;color:var(--teal)}p+p{margin-top:10px}small,footer{font-size:12px;color:var(--muted)}
+.controls,.areas{display:grid;grid-template-columns:1fr 1.6fr 1.35fr;gap:10px;align-items:end}label{display:grid;gap:4px}select,button{font:inherit;font-size:14px;font-weight:650;cursor:pointer;min-height:44px;border:1px solid var(--rule);border-radius:9px;color:inherit;background:white;padding:8px 11px;max-width:100%;min-width:0}select{width:100%;color:var(--ink)}
+nav{display:grid;grid-template-columns:repeat(5,1fr);margin:12px 0;gap:5px}button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}button:hover,select:hover{outline:2px solid #489f91}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;align-items:start}section{background:white;border:1px solid var(--rule);padding:20px;border-radius:15px;margin-bottom:13px;overflow-wrap:anywhere}
+.hero{color:white;background:#102e3d;border:none}.hero h3,.hero small{color:#abe6d9}.hero p{font-size:13px}
+.chip{font-weight:700;display:inline-block;border-radius:7px;padding:5px 11px;margin-bottom:11px;font-size:19px}
+.c0{color:#884015;background:#fce6c9}.c1{color:#314f4b;background:#dcece7}.c2{color:#124f80;background:#d4eafe}
+.weights{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:13px 0 8px}
+.weights div{font-size:13px;color:#d3ebe9}.weights b{font-size:20px;display:block;color:white}.bar{margin-top:5px;height:5px;border-radius:6px;background:#365565}.bar i{display:block;height:100%;border-radius:6px}
+#months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin-bottom:14px}#months button{padding:7px 0;font-size:13px;line-height:1.35;border-color:transparent}#months b{display:block;font-size:15px}#months button[aria-pressed=true]{box-shadow:inset 0 0 0 2px #102e3d}
+#zones button,.pair{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;width:100%;text-align:left;padding:10px 2px;background:none;color:var(--ink);border:none;border-radius:0;border-top:1px solid var(--rule);font-size:14px}
+#zones button[aria-pressed=true]{color:var(--teal);font-weight:750}.pair b{white-space:nowrap}.badge{padding:4px 7px;border-radius:6px;font-size:12px}
+#map{width:100%;height:220px;margin-bottom:10px}.path{cursor:pointer;stroke:white;stroke-width:1.5;vector-effect:non-scaling-stroke}.path:hover,.path.selected{stroke:#102e3d;stroke-width:2.4}svg text{pointer-events:none;font-weight:700;fill:#102e3d}
+hr{border:0;border-top:1px solid var(--rule);margin:13px 0}.lines{white-space:pre-line;font-size:14px}summary{cursor:pointer;color:var(--teal);font-weight:700;line-height:2.4}footer{padding-top:5px}
+@media(max-width:740px){.grid{grid-template-columns:minmax(0,1fr);gap:0}.controls{grid-template-columns:1fr 1fr}.controls label:nth-child(2){grid-area:2/1/3/3}nav{grid-template-columns:1fr 1fr}nav button:first-child{grid-column:span 2}nav button{font-size:13px;padding:7px 2px}main,header>div{padding:13px}header>div{gap:9px}header small{font-size:10px}header b{font-size:20px;padding-right:10px}section{padding:15px}#months{grid-template-columns:repeat(4,1fr)}.pair{font-size:13px}}
+@media(max-width:390px){#months{grid-template-columns:repeat(3,1fr)}select{padding:6px;font-size:13px}}
+@media print{body,main,header,section{background:white;color:#102e3d}header button,nav,.controls,summary{display:none}header>div,main,section{padding:7px}.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:10px}*{print-color-adjust:exact}section,details{break-inside:avoid}header small{color:var(--teal)}#months{grid-template-columns:repeat(6,1fr)}}
+</style></head>
+<body>
+<header><div><b>TMD</b><small>REGIONAL RAINFALL<br>OUTLOOK 2027</small><button onclick="print()">Print</button></div></header>
+<main>
+<div class="controls"><label>Province<select id="province"></select></label><label>Forecast area<select id="area"></select></label><label>Period<select id="period"></select></label></div>
+<nav id="seasons" aria-label="Season"></nav>
+<div class="grid"><div>
+<section class="hero" id="lead" aria-live="polite"></section>
+<section><h2>Monthly outlook</h2><div id="months"></div><small>January and February share a winter total. December is shown separately. March can still see western disturbances.</small></section>
+<section><h2>Rainfall assessment</h2><p id="brief"></p><hr><h3>What to watch</h3><p id="watch"></p><hr>
+<details id="more"><summary>Climate drivers &amp; model evidence</summary><div class="lines" id="evidence"></div></details></section>
+</div><aside><section><h2 id="mapTitle">Regional pattern</h2><svg id="map" role="img" aria-label="Regional forecast map"></svg><div id="zones"></div><hr><small id="districts"></small></section>
+<section><h2>Rainfall reference</h2><div id="rain"></div><small>GPCC · 1981–2010. The weighted mean can differ from the leading category.</small></section>
+</aside></div>
+<section><h2>How to read the outlook</h2>
+<p>The December 2026 NMME issue covers January–August. September–December use historical estimates. The annual and June–September monsoon totals combine these sources. Each total has its own rainfall thresholds.</p>
+<p>The three categories use separate scores. Forecast anomalies combine local and provincial rainfall. The historical component uses the Pacific temperature level and its recent change. Ocean and upper-air forecasts provide context. Exact storm tracks and local flood risk require shorter-range guidance.</p>
+<p>Each reference product has separate thresholds. Use the TMD Backtest tab to compare GPCC, CHIRPS and GPCP. A 90% hit rate has not been demonstrated.</p></section>
+<footer>TMD 2.9.5 · Original December issue · NOAA CPC and PSL, DWD GPCC · Boundaries adapted from WFP Pakistan / HDX, CC BY 3.0 IGO. Areas are TMD groupings.</footer>
+</main>
+<script>
+'use strict';
+const book=__FORECASTS__;
+const $=id=>document.getElementById(id),names=['Calendar year','January','February','March','April','May','June','July','August','September','October','November','December','Jan–Feb · WD','Pre-monsoon','Monsoon','Post-monsoon'],cats=['Below','Near','Above'],labels=['Full year','WD · Winter','Pre-monsoon','Monsoon','Post-monsoon'],index=[0,13,14,15,16],parts=[0,1,1,2,2,2,3,3,3,3,4,4,1,1,2,3,4],palette=['#efb278','#a6cabe','#76b4de'];
+let i=0,m=0;
+const pc=x=>(100*x).toFixed(1)+'%',mm=x=>x.toFixed(1)+' mm';
+function options(list){return list.map((x,j)=>'<option value="'+j+'">'+x+'</option>').join('')}
+$('province').innerHTML=options([0,6,12,18].map(j=>book[j].province));
+$('period').innerHTML=options(names);
+$('province').onchange=e=>select(6*e.target.value,m);
+$('area').onchange=e=>select(i-i%6+Number(e.target.value),m);
+$('period').onchange=e=>select(i,Number(e.target.value));
+function draw(base){
+ const shapes=book.slice(base+1,base+6),pts=shapes.flatMap(r=>r.map.flat()),xs=pts.map(q=>q[0]*.86),ys=pts.map(q=>-q[1]);
+ const x=Math.min(...xs),y=Math.min(...ys),w=Math.max(...xs)-x,h=Math.max(...ys)-y;
+ $('map').setAttribute('viewBox',[x-.15,y-.15,w+.3,h+.3].join(' '));
+ $('map').innerHTML=shapes.map(r=>'<path class="path '+(r.id===i?'selected':'')+'" onclick="select('+r.id+',m)" fill="'+palette[r.periods[m].k]+'" d="'+r.map.map(a=>'M'+a.map(q=>(q[0]*.86)+','+(-q[1])).join('L')+'Z').join(' ')+'"><title>'+r.name+'</title></path>').join('')+shapes.map((r,j)=>'<text text-anchor="middle" dominant-baseline="central" font-size="'+Math.max(h,w*.72)*.057+'" x="'+r.centre[0]*.86+'" y="'+(-r.centre[1])+'">'+(j+1)+'</text>').join('');
+}
+function select(area,month){
+ i=area;m=month;
+ const r=book[i],f=r.periods[m],base=i-i%6,zone=book.slice(base,base+6);
+ $('area').innerHTML=options(zone.map(r=>r.name));
+ $('province').value=base/6;$('area').value=i%6;$('period').value=m;
+ $('seasons').innerHTML=labels.map((l,j)=>'<button onclick="select(i,'+index[j]+')" aria-pressed="'+(parts[m]===j)+'">'+l+'</button>').join('');
+ $('lead').innerHTML='<h3>'+names[m]+' 2027 · '+f.strength+'</h3><h1>'+r.name+'</h1><span class="chip c'+f.k+'">'+cats[f.k]+' normal</span><p>'+f.source+' · '+f.issue+'<br>'+f.data+'</p><div class="weights">'+f.p.map((w,j)=>'<div>'+cats[j]+'<b>'+pc(w)+'</b><div class="bar"><i class="c'+j+'" style="width:'+pc(w)+'"></i></div></div>').join('')+'</div><small>Experimental weights · See Backtest in TMD for measured accuracy.</small>';
+ $('months').innerHTML=r.periods.slice(1,13).map((v,j)=>'<button onclick="select(i,'+(j+1)+')" class="c'+v.k+'" aria-pressed="'+(m===j+1)+'"><b>'+names[j+1].slice(0,3)+'</b>'+cats[v.k]+'</button>').join('');
+ $('brief').textContent=f.brief+f.qualifier;$('watch').textContent=f.watch;
+ $('evidence').textContent=f.evidence+'\n\n'+f.context+(f.models.length?'\n\nModel rainfall anomalies\n'+f.models.map(([s,x])=>s.replaceAll('_',' ')+'   '+(x>=0?'+':'')+mm(x)).join('\n')+'\n\nFive related model means across three families.':'' )+'\n\nMJO timing and storm tracks remain uncertain.';
+ $('mapTitle').textContent=r.province+' · '+names[m];
+ $('zones').innerHTML=zone.map((t,j)=>'<button onclick="select('+t.id+',m)" aria-pressed="'+(t.id===i)+'">'+(j?j+'   ':'')+t.name+'<span class="badge c'+t.periods[m].k+'">'+cats[t.periods[m].k]+'</span></button>').join('');
+ $('districts').textContent=Math.round(r.km2).toLocaleString('en-US')+' km² · '+(r.districts?r.districts.join(', '):r.size+' districts');
+ $('rain').innerHTML=[['Weighted estimate',mm(f.mm)],['Historical mean',mm(f.normal)],['Near normal',f.lo.toFixed(2)+'–'+f.hi.toFixed(2)+' mm']].map(([k,v])=>'<div class="pair">'+k+'<b>'+v+'</b></div>').join('');
+ draw(base);
+}
+window.onbeforeprint=()=>{$('more').open=true};
+select(0,0)
+</script></body></html>

@@ -1,0 +1,2 @@
+PASS 72 four-month grids, 1991–2026. 2024 matches both prior checks.
+Largest difference vs sum of four monthly CHIRPS tiles across all 384 site-seasons (mm) 4.387623380353034e-05

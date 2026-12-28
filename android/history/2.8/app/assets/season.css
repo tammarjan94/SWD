@@ -1,0 +1,415 @@
+#seasons {
+  --sky: #85c4ff;
+  --rose: #ffa49b;
+  --solid: #143247;
+  font-variant-numeric: tabular-nums;
+  padding-top: 16px;
+}
+.light #seasons {
+  --sky: #1c66a7;
+  --rose: #ae4036;
+  --solid: #e0ecf4;
+}
+nav button {
+  font-size: clamp(9px, 2.62vw, 12px);
+}
+@media (max-width: 380px) {
+  nav .bar {
+    padding: 0;
+  }
+  nav button[data-tab='seasons'],
+  nav button[data-tab='hours'] {
+    flex: 1.15;
+  }
+}
+#seasons .sh {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+#seasons h1 {
+  font-size: 23px;
+}
+#seasons .ey {
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 6px;
+}
+#seasons .sub {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+#seasons :is(select, input) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  height: 44px;
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font: 600 14px/1.3 inherit;
+  padding: 0 11px;
+}
+#seasons select {
+  font-size: 14px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+}
+#seasons .strip {
+  display: flex;
+  overflow: auto;
+  gap: 7px;
+  padding: 9px 0;
+  scrollbar-width: none;
+}
+#seasons .strip::-webkit-scrollbar {
+  display: none;
+}
+#seasons .strip button,
+#seasons .btn {
+  min-height: 39px;
+  background: var(--solid);
+  border-radius: 11px;
+  border: 1px solid var(--line);
+  padding: 8px 12px;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 13px;
+  flex: none;
+}
+#seasons .strip button[aria-pressed='true'],
+#seasons .btn.strong {
+  background: var(--accent);
+  color: var(--bg);
+}
+#seasons .strip.months {
+  border-top: 1px solid var(--line);
+  padding: 8px 0 7px;
+}
+#seasons .months button {
+  flex-direction: column;
+  gap: 3px;
+  min-width: 54px;
+  padding: 5px 9px;
+  background: transparent;
+}
+#seasons .months span {
+  font-size: 10px;
+  font-weight: 500;
+}
+#seasons .sc {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  margin: 10px 0 13px;
+  background: var(--card);
+  overflow: hidden;
+}
+#seasons .heroS {
+  background:
+    radial-gradient(ellipse at 98% 0%, #2193a43d, transparent 78%),
+    linear-gradient(155deg, var(--solid), var(--card));
+  margin-top: 3px;
+}
+#seasons .heroS h2 {
+  font-size: 22px;
+  letter-spacing: -0.75px;
+}
+#seasons .smeter {
+  display: flex;
+  gap: 10px;
+  margin: 14px 0;
+}
+#seasons .smeter > div {
+  flex: 1;
+  min-width: 0;
+}
+#seasons .smeter > div + div {
+  border-left: 1px solid var(--line);
+  padding-left: 14px;
+}
+#seasons .smeter b {
+  font-size: clamp(20px, 5.8vw, 30px);
+  display: block;
+  letter-spacing: -0.8px;
+}
+#seasons .blue {
+  color: var(--sky);
+}
+#seasons .gold {
+  color: var(--sand);
+}
+#seasons .green {
+  color: var(--accent);
+}
+#seasons .track {
+  height: 9px;
+  display: flex;
+  border-radius: 6px;
+  gap: 2px;
+  overflow: hidden;
+  margin: 7px 0;
+}
+#seasons .cap,
+#seasons .lr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+#seasons .cap {
+  color: var(--muted);
+  font-size: 11px;
+}
+#seasons .cap b {
+  font-size: 13px;
+  color: var(--ink);
+}
+#seasons .lr {
+  font-size: 13px;
+  min-height: 41px;
+  border-bottom: 1px solid var(--line);
+  padding: 8px 0;
+}
+#seasons .lr b {
+  text-align: right;
+}
+#seasons .lr:last-child {
+  border: 0;
+}
+#seasons .pill {
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 11px;
+  padding: 5px 9px;
+  background: var(--deep);
+  color: var(--sand);
+  font-weight: 600;
+}
+#seasons .sactions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 12px 0 3px;
+}
+#seasons .sactions .btn {
+  flex: 1;
+  padding: 8px 10px;
+  color: var(--ink);
+}
+#seasons .sactions .strong {
+  color: var(--bg);
+}
+#seasons .caption {
+  display: block;
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+#seasons .plot {
+  width: 100%;
+  display: block;
+  margin: 9px auto 3px;
+}
+#seasons p {
+  color: var(--ink);
+  font-size: 14px;
+}
+#seasons h3 {
+  margin-top: 12px;
+}
+#seasons .sc > h3:first-child {
+  margin-top: 0;
+}
+#seasons .key {
+  display: inline-block;
+  height: 9px;
+  width: 9px;
+  border-radius: 3px;
+  margin-right: 4px;
+}
+#seasons details {
+  border-top: 1px solid var(--line);
+  margin-top: 12px;
+}
+#seasons summary {
+  font-weight: 600;
+  font-size: 14px;
+  padding: 13px 0 4px;
+  color: var(--accent);
+  cursor: pointer;
+}
+#seasons .mini {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 0.85fr 1.1fr 1fr 1.3fr;
+  align-items: center;
+  gap: 4px;
+  text-align: right;
+  font-size: 12px;
+  color: var(--muted);
+  padding: 10px 2px;
+  border-bottom: 1px solid var(--line);
+}
+#seasons button.mini {
+  min-height: 46px;
+  color: var(--ink);
+  font-weight: 500;
+}
+#seasons .mini > :first-child {
+  text-align: left;
+}
+#seasons .mini[aria-pressed='true'] {
+  color: var(--accent);
+  background: var(--deep);
+}
+#seasons .tool {
+  background: none;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 13px;
+  min-height: 34px;
+}
+#seasons .mini :is(b, span) {
+  min-width: 0;
+}
+#seasons .bigmap {
+  border-radius: 14px;
+  background: var(--deep);
+}
+#seasons .story {
+  border-left: 3px solid var(--accent);
+  padding-left: 11px;
+}
+#seasons .sc input {
+  background: var(--deep);
+  margin-top: 10px;
+  font-size: 15px;
+}
+#seasons .reportnote {
+  margin-top: 7px;
+  font-size: 12px;
+  color: var(--sand);
+}
+#seasons .dual {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 7px;
+}
+#seasons .tile {
+  background: var(--deep);
+  padding: 11px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+#seasons .tile b {
+  display: block;
+  font-size: 19px;
+  margin-bottom: 4px;
+}
+#seasons .sm {
+  font-size: 11px;
+}
+#seasons .legend {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 8px 0;
+}
+#seasons .mapscale {
+  height: 7px;
+  background: linear-gradient(90deg, #bd7438, #f6cf95, #89a4ad, #6ac7ce, #339efa);
+  border-radius: 5px;
+  margin-top: 9px;
+}
+#seasons .notice {
+  padding: 9px 11px;
+  color: var(--muted);
+  font-size: 12px;
+  background: var(--deep);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+@media (max-width: 360px) {
+  #seasons .sc {
+    padding: 12px;
+  }
+  #seasons .cap {
+    font-size: 10px;
+  }
+  #seasons .mini {
+    font-size: 11px;
+  }
+  #seasons .sh h1 {
+    font-size: 20px;
+  }
+}
+#seasons .panes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  padding: 3px 0 8px;
+}
+#seasons .panes button {
+  min-height: 33px;
+  padding: 5px 3px;
+  font-size: 12px;
+  border-radius: 9px;
+}
+#seasons .mode button {
+  font-size: clamp(11px, 3.2vw, 13px);
+  padding: 8px;
+  flex-grow: 1;
+}
+#seasons .sh {
+  margin-bottom: 8px;
+}
+#seasons .smeter b {
+  line-height: 1.45;
+}
+#seasons .smeter small {
+  overflow-wrap: normal;
+}
+#seasons .strip.mode {
+  padding: 7px 0;
+}
+#seasons .months {
+  padding-top: 6px;
+}
+#seasons .strip.months button {
+  min-width: 48px;
+  gap: 1px;
+}
+#seasons .sc .pill {
+  white-space: normal;
+}
+#seasons .lr {
+  overflow-wrap: normal;
+}
+#seasons .sc .mini span {
+  font-size: 12px;
+}
+#seasons .sc .plot {
+  background: var(--deep);
+}
+#seasons .sc .lr small {
+  font-size: 11px;
+}
+
+#seasons .labmeter{position:relative;height:8px;border-radius:8px;background:var(--line);margin:15px 0}
+#seasons .labmeter i{display:block;height:100%;border-radius:8px;background:var(--accent)}
+#seasons .labmeter b{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--sand);left:90%}
+#seasons .mini span{overflow-wrap:anywhere;min-width:0}
+#seasons .sc .btn{max-width:100%;white-space:normal}

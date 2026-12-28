@@ -1,0 +1,4 @@
+PASS all 432 comparisons for each model, including missing-grid fallbacks and unchanged baseline calls.
+PASS no 2025–26 labels required, both NOAA models. Strict CFS member-only fit reports insufficient training.
+PASS fixtures only. Lead, month, units, rainfall, unordered pressure layers, quadrature and absent archive rejection.
+PASS generated complete 1993–2026 member inputs, feature parity with supplied TMD3, 2014 first fit, 2448 rows retained. No real C3S skill estimated.

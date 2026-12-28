@@ -1,0 +1,12 @@
+viewport 320 640 [320, 367, 320, 0, 0, []]
+viewport 360 720 [360, 447, 360, 0, 0, []]
+viewport 393 851 [393, 578, 393, 0, 0, []]
+viewport 412 897 [412, 624, 412, 0, 0, []]
+viewport 690 360 [690, 168, 690, 0, 0, []]
+viewport 832 412 [832, 220, 832, 0, 0, []]
+viewport 480 320 [480, 128, 480, 0, 0, []]
+viewport 1000 800 [1000, 519, 1000, 0, 0, []]
+PASS offline Earth, layers, light theme, 8 sizes, full screen, navigation
+View 3 current/wind/surface/level/orthographic=69.23,25.52,2279
+PASS bridge simulation, drag, layers and zoom, open menu, unsupported projection and reset
+PASS browser link, search and simulated GPS, stale event rejection, offline recovery, back and cleanup

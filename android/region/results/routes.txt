@@ -1,0 +1,4 @@
+PASS now opens now via simulated native bridge
+PASS points opens seasons via simulated native bridge
+PASS storm opens storm via simulated native bridge
+PASS default opens now via simulated native bridge

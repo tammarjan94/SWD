@@ -1,0 +1,14 @@
+PASS offline Earth, layers, light theme, 8 sizes, full screen, saved forecast intact
+PASS bridge simulation, drag, layers and zoom, open menu, unsupported projection and reset
+PASS browser link, search and simulated GPS, stale event rejection, offline recovery, back and cleanup
+PASS 2.2 to 2.3 same-origin storage, two saved places, selected city and cached forecast offline
+PASS offline different place and tracker failure
+PASS India and Sydney, additional echoes and missing lightning coverage
+PASS simulated GPS
+PASS alerts and widget bridge calls, theme and animation persistence
+PASS model comparison, 8 windows, 7 and 14 local days
+PASS layout, 6 tabs at 5 viewport sizes
+PASS synthetic approaching echo, optical flash distance, map handoff and unchanged 5.6 forecast
+PASS Western disturbance at base with finer GFS centre
+PASS refined ECMWF comparison
+PASS local refinement outage, retained regional pin and retry

@@ -1,0 +1,172 @@
+period,region,model,n,gauges,hits,full,mm_MAE,chirp,chirps,gpcc
+2021,All,Model median,64,0,,,,7,15,
+2021,AJK,Model median,3,0,,,,0,0,
+2021,Balochistan,Model median,15,0,,,,2,1,
+2021,GB,Model median,6,0,,,,3,1,
+2021,KP,Model median,13,0,,,,0,3,
+2021,Punjab,Model median,16,0,,,,0,6,
+2021,Sindh,Model median,11,0,,,,2,4,
+2021,All,NMME May,64,0,,,,8,18,
+2021,AJK,NMME May,3,0,,,,0,0,
+2021,Balochistan,NMME May,15,0,,,,2,4,
+2021,GB,NMME May,6,0,,,,3,2,
+2021,KP,NMME May,13,0,,,,0,3,
+2021,Punjab,NMME May,16,0,,,,1,5,
+2021,Sindh,NMME May,11,0,,,,2,4,
+2021,All,Normal,64,0,,,,14,12,
+2021,AJK,Normal,3,0,,,,0,0,
+2021,Balochistan,Normal,15,0,,,,3,2,
+2021,GB,Normal,6,0,,,,2,1,
+2021,KP,Normal,13,0,,,,0,4,
+2021,Punjab,Normal,16,0,,,,7,1,
+2021,Sindh,Normal,11,0,,,,2,4,
+2022,All,Model median,64,0,,,,41,36,
+2022,AJK,Model median,3,0,,,,3,1,
+2022,Balochistan,Model median,15,0,,,,13,13,
+2022,GB,Model median,6,0,,,,1,1,
+2022,KP,Model median,13,0,,,,4,6,
+2022,Punjab,Model median,16,0,,,,11,7,
+2022,Sindh,Model median,11,0,,,,9,8,
+2022,All,NMME May,64,0,,,,40,33,
+2022,AJK,NMME May,3,0,,,,3,1,
+2022,Balochistan,NMME May,15,0,,,,13,13,
+2022,GB,NMME May,6,0,,,,1,1,
+2022,KP,NMME May,13,0,,,,5,5,
+2022,Punjab,NMME May,16,0,,,,11,7,
+2022,Sindh,NMME May,11,0,,,,7,6,
+2022,All,Normal,64,0,,,,12,12,
+2022,AJK,Normal,3,0,,,,0,2,
+2022,Balochistan,Normal,15,0,,,,0,0,
+2022,GB,Normal,6,0,,,,4,3,
+2022,KP,Normal,13,0,,,,6,2,
+2022,Punjab,Normal,16,0,,,,2,5,
+2022,Sindh,Normal,11,0,,,,0,0,
+2023,All,Model median,64,0,,,,21,12,
+2023,AJK,Model median,3,0,,,,1,1,
+2023,Balochistan,Model median,15,0,,,,8,4,
+2023,GB,Model median,6,0,,,,5,0,
+2023,KP,Model median,13,0,,,,2,3,
+2023,Punjab,Model median,16,0,,,,3,3,
+2023,Sindh,Model median,11,0,,,,2,1,
+2023,All,NMME May,64,0,,,,12,13,
+2023,AJK,NMME May,3,0,,,,1,1,
+2023,Balochistan,NMME May,15,0,,,,2,3,
+2023,GB,NMME May,6,0,,,,2,2,
+2023,KP,NMME May,13,0,,,,2,3,
+2023,Punjab,NMME May,16,0,,,,3,3,
+2023,Sindh,NMME May,11,0,,,,2,1,
+2023,All,Normal,64,0,,,,13,13,
+2023,AJK,Normal,3,0,,,,1,1,
+2023,Balochistan,Normal,15,0,,,,2,1,
+2023,GB,Normal,6,0,,,,1,3,
+2023,KP,Normal,13,0,,,,2,3,
+2023,Punjab,Normal,16,0,,,,3,3,
+2023,Sindh,Normal,11,0,,,,4,2,
+2024,All,Ghulam Murtaza,64,45,20,13,129.7343611,30,41,27
+2024,AJK,Ghulam Murtaza,3,3,0,0,329.937,2,2,2
+2024,Balochistan,Ghulam Murtaza,15,14,6,5,47.12743846,10,10,8
+2024,GB,Ghulam Murtaza,6,0,,,,2,4,0
+2024,KP,Ghulam Murtaza,13,7,1,1,84.43946666,9,9,3
+2024,Punjab,Ghulam Murtaza,16,10,5,3,194.1845625,5,9,6
+2024,Sindh,Ghulam Murtaza,11,11,8,4,191.1132857,2,7,8
+2024,All,Median of 36,64,45,17,12,83.15313055,33,33,27
+2024,AJK,Median of 36,3,3,0,0,298.793,2,2,2
+2024,Balochistan,Median of 36,15,14,6,5,35.91180385,8,7,7
+2024,GB,Median of 36,6,0,,,,1,3,0
+2024,KP,Median of 36,13,7,1,1,79.04746667,8,7,2
+2024,Punjab,Median of 36,16,10,2,2,112.8656875,12,7,8
+2024,Sindh,Median of 36,11,11,8,4,78.83756428,2,7,8
+2024,All,Median of three,64,45,24,17,79.2844,32,39,36
+2024,AJK,Median of three,3,3,1,0,230.046,1,1,2
+2024,Balochistan,Median of three,15,14,7,6,43.67486923,9,8,8
+2024,GB,Median of three,6,0,,,,2,2,0
+2024,KP,Median of three,13,7,3,3,70.18061667,9,9,7
+2024,Punjab,Median of three,16,10,5,4,97.815525,9,12,11
+2024,Sindh,Median of three,11,11,8,4,88.96645714,2,7,8
+2024,All,Model median,64,45,13,12,95.43360352,24,20,12
+2024,AJK,Model median,3,3,0,0,370.6367901,0,0,0
+2024,Balochistan,Model median,15,14,6,5,36.27247355,8,9,7
+2024,GB,Model median,6,0,,,,3,1,0
+2024,KP,Model median,13,7,1,1,129.4289311,4,3,0
+2024,Punjab,Model median,16,10,3,3,122.5874871,5,3,2
+2024,Sindh,Model median,11,11,3,3,66.50292961,4,4,3
+2024,All,NMME May,64,45,19,14,88.95944429,19,21,18
+2024,AJK,NMME May,3,3,0,0,323.7313765,0,0,0
+2024,Balochistan,NMME May,15,14,7,6,49.99739713,9,8,8
+2024,GB,NMME May,6,0,,,,2,2,0
+2024,KP,NMME May,13,7,1,1,102.5211558,2,1,0
+2024,Punjab,NMME May,16,10,3,3,121.835818,5,3,2
+2024,Sindh,NMME May,11,11,8,4,45.0425143,1,7,8
+2024,All,Normal,64,45,3,3,93.19694444,23,19,13
+2024,AJK,Normal,3,3,0,0,244.745,2,2,3
+2024,Balochistan,Normal,15,14,1,1,42.93076923,1,3,2
+2024,GB,Normal,6,0,,,,1,3,0
+2024,KP,Normal,13,7,2,2,68.72166667,8,7,3
+2024,Punjab,Normal,16,10,0,0,144.14,6,4,5
+2024,Sindh,Normal,11,11,0,0,106.0071429,5,0,0
+2024,All,Published mean,64,45,21,15,84.14326944,33,37,31
+2024,AJK,Published mean,3,3,0,0,296.03625,2,2,3
+2024,Balochistan,Published mean,15,14,7,6,43.76934615,9,8,8
+2024,GB,Published mean,6,0,,,,1,3,0
+2024,KP,Published mean,13,7,1,1,77.84316667,8,7,2
+2024,Punjab,Published mean,16,10,5,4,104.9063125,11,10,10
+2024,Sindh,Published mean,11,11,8,4,80.25345714,2,7,8
+2024,All,Umair Dero,64,45,25,18,78.21315,22,29,30
+2024,AJK,Umair Dero,3,3,3,2,149.97275,1,1,0
+2024,Balochistan,Umair Dero,15,14,8,7,54.68372308,10,9,9
+2024,GB,Umair Dero,6,0,,,,2,2,0
+2024,KP,Umair Dero,13,7,3,3,65.70690001,4,6,9
+2024,Punjab,Umair Dero,16,10,4,3,113.38555,3,5,5
+2024,Sindh,Umair Dero,11,11,7,3,71.93052857,2,6,7
+2024,All,Umar Muhammad Tariq,64,45,22,15,79.58946111,33,35,35
+2024,AJK,Umar Muhammad Tariq,3,3,1,0,230.046,1,1,2
+2024,Balochistan,Umar Muhammad Tariq,15,14,6,5,43.4134,9,7,7
+2024,GB,Umar Muhammad Tariq,6,0,,,,3,1,0
+2024,KP,Umar Muhammad Tariq,13,7,3,3,72.67071667,8,8,8
+2024,Punjab,Umar Muhammad Tariq,16,10,4,3,106.4943125,10,11,10
+2024,Sindh,Umar Muhammad Tariq,11,11,8,4,78.96794286,2,7,8
+2025,All,Model median,64,0,,,,22,28,
+2025,AJK,Model median,3,0,,,,1,0,
+2025,Balochistan,Model median,15,0,,,,5,5,
+2025,GB,Model median,6,0,,,,3,3,
+2025,KP,Model median,13,0,,,,6,7,
+2025,Punjab,Model median,16,0,,,,6,8,
+2025,Sindh,Model median,11,0,,,,1,5,
+2025,All,NMME May,64,0,,,,22,25,
+2025,AJK,NMME May,3,0,,,,1,0,
+2025,Balochistan,NMME May,15,0,,,,6,6,
+2025,GB,NMME May,6,0,,,,2,2,
+2025,KP,NMME May,13,0,,,,7,8,
+2025,Punjab,NMME May,16,0,,,,5,4,
+2025,Sindh,NMME May,11,0,,,,1,5,
+2025,All,Normal,64,0,,,,13,11,
+2025,AJK,Normal,3,0,,,,0,0,
+2025,Balochistan,Normal,15,0,,,,4,2,
+2025,GB,Normal,6,0,,,,3,2,
+2025,KP,Normal,13,0,,,,1,5,
+2025,Punjab,Normal,16,0,,,,0,0,
+2025,Sindh,Normal,11,0,,,,5,2,
+2026,All,Model median,64,0,,,,16,15,
+2026,AJK,Model median,3,0,,,,1,0,
+2026,Balochistan,Model median,15,0,,,,4,2,
+2026,GB,Model median,6,0,,,,2,1,
+2026,KP,Model median,13,0,,,,1,4,
+2026,Punjab,Model median,16,0,,,,6,7,
+2026,Sindh,Model median,11,0,,,,2,1,
+2026,All,NMME May,64,0,,,,37,27,
+2026,AJK,NMME May,3,0,,,,0,0,
+2026,Balochistan,NMME May,15,0,,,,13,12,
+2026,GB,NMME May,6,0,,,,1,0,
+2026,KP,NMME May,13,0,,,,2,3,
+2026,Punjab,NMME May,16,0,,,,11,3,
+2026,Sindh,NMME May,11,0,,,,10,9,
+2026,All,Normal,64,0,,,,8,12,
+2026,AJK,Normal,3,0,,,,1,0,
+2026,Balochistan,Normal,15,0,,,,1,1,
+2026,GB,Normal,6,0,,,,1,1,
+2026,KP,Normal,13,0,,,,2,4,
+2026,Punjab,Normal,16,0,,,,3,6,
+2026,Sindh,Normal,11,0,,,,0,0,
+2021-26,All,Model median,384,,,,,131,126,
+2021-26,All,NMME May,384,,,,,138,137,
+2021-26,All,Normal,384,,,,,83,79,

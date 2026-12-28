@@ -1,0 +1,53 @@
+TMD · EXPERIMENTAL
+Seasonal forecast
+Skill
+Shadi Palli · SE Sindh · Nearest
+Karachi · Coast
+Hyderabad · Lower Sindh
+Sukkur · Upper Sindh
+Rawalpindi · Potohar
+Lahore · Eastern Punjab
+Faisalabad · Central Punjab
+Multan · South Punjab
+Peshawar · KP
+Swat · Upper KP
+Chitral · Hindu Kush
+D. I. Khan · South KP
+Abbottabad · Hazara
+Quetta · North Balochistan
+Panjgur · SW Balochistan
+Gwadar · Makran Coast
+Dalbandin · West Balochistan
+Khuzdar · Central Balochistan
+25.52°N · 69.23°E · Pakistan research point
+12 months
+3-month seasons
+30 days
+Dec
+2026
+Jan
+2027
+Feb
+2027
+Mar
+2027
+Apr
+2027
+May
+2027
+Jun
+2027
+Jul
+2027
+Aug
+2027
+Sep
+2027
+Oct
+2027
+Nov
+2027
+Outloo
+Chart selector checked
+PASS month, season, week, chart, report, views, widths, local Q&A
+PASS point selection, light theme, world reference, no JS failures

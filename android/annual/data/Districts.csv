@@ -1,0 +1,139 @@
+WFP code,District in source,TMD region,Province
+PAK.005.005.001,Mirpur Khas,Southeast Sindh,Sindh
+PAK.005.005.002,Tharparkar,Southeast Sindh,Sindh
+PAK.005.005.003,Umer Kot,Southeast Sindh,Sindh
+PAK.005.002.004,Matiari,East Sindh,Sindh
+PAK.005.002.005,Tando Allahyar,East Sindh,Sindh
+PAK.005.006.001,Naushahro Feroze,East Sindh,Sindh
+PAK.005.006.002,Sanghar,East Sindh,Sindh
+PAK.005.006.003,Shaheed Benazir Abad,East Sindh,Sindh
+PAK.005.001.001,Badin,Lower Sindh,Sindh
+PAK.005.001.002,Sujawal,Lower Sindh,Sindh
+PAK.005.001.003,Thatta,Lower Sindh,Sindh
+PAK.005.002.002,Hyderabad,Lower Sindh,Sindh
+PAK.005.002.006,Tando Muhammad Khan,Lower Sindh,Sindh
+PAK.005.003.001,Central Karachi,Lower Sindh,Sindh
+PAK.005.003.002,East Karachi,Lower Sindh,Sindh
+PAK.005.003.003,Korangi Karachi,Lower Sindh,Sindh
+PAK.005.003.004,Malir Karachi,Lower Sindh,Sindh
+PAK.005.003.005,South Karachi,Lower Sindh,Sindh
+PAK.005.003.006,West Karachi,Lower Sindh,Sindh
+PAK.005.004.001,Jacobabad,Upper Sindh,Sindh
+PAK.005.004.003,Kashmore,Upper Sindh,Sindh
+PAK.005.004.005,Shikarpur,Upper Sindh,Sindh
+PAK.005.007.001,Ghotki,Upper Sindh,Sindh
+PAK.005.007.002,Khairpur,Upper Sindh,Sindh
+PAK.005.007.003,Sukkur,Upper Sindh,Sindh
+PAK.005.002.001,Dadu,Western Sindh,Sindh
+PAK.005.002.003,Jamshoro,Western Sindh,Sindh
+PAK.005.004.002,Kambar Shahdad Kot,Western Sindh,Sindh
+PAK.005.004.004,Larkana,Western Sindh,Sindh
+PAK.004.007.001,Attock,North Punjab · Potohar,Punjab
+PAK.004.007.002,Chakwal,North Punjab · Potohar,Punjab
+PAK.004.007.003,Jhelum,North Punjab · Potohar,Punjab
+PAK.004.007.004,Rawalpindi,North Punjab · Potohar,Punjab
+PAK.004.007.005,Murree,North Punjab · Potohar,Punjab
+PAK.004.004.001,Gujranwala,Northeast Punjab,Punjab
+PAK.004.004.002,Gujrat,Northeast Punjab,Punjab
+PAK.004.004.003,Hafizabad,Northeast Punjab,Punjab
+PAK.004.004.004,Mandi Bahauddin,Northeast Punjab,Punjab
+PAK.004.004.005,Narowal,Northeast Punjab,Punjab
+PAK.004.004.006,Sialkot,Northeast Punjab,Punjab
+PAK.004.003.001,Chiniot,Central & East Punjab,Punjab
+PAK.004.003.002,Faisalabad,Central & East Punjab,Punjab
+PAK.004.003.003,Jhang,Central & East Punjab,Punjab
+PAK.004.003.004,Toba Tek Singh,Central & East Punjab,Punjab
+PAK.004.005.001,Kasur,Central & East Punjab,Punjab
+PAK.004.005.002,Lahore,Central & East Punjab,Punjab
+PAK.004.005.003,Nankana Sahib,Central & East Punjab,Punjab
+PAK.004.005.004,Sheikhupura,Central & East Punjab,Punjab
+PAK.004.008.001,Okara,Central & East Punjab,Punjab
+PAK.004.008.002,Pakpattan,Central & East Punjab,Punjab
+PAK.004.008.003,Sahiwal,Central & East Punjab,Punjab
+PAK.004.001.001,Bahawalnagar,South Punjab,Punjab
+PAK.004.001.002,Bahawalpur,South Punjab,Punjab
+PAK.004.001.003,Rahim Yar Khan,South Punjab,Punjab
+PAK.004.006.001,Khanewal,South Punjab,Punjab
+PAK.004.006.002,Lodhran,South Punjab,Punjab
+PAK.004.006.003,Multan,South Punjab,Punjab
+PAK.004.006.004,Vehari,South Punjab,Punjab
+PAK.004.002.001,Dera Ghazi Khan,Western Punjab,Punjab
+PAK.004.002.002,Layyah,Western Punjab,Punjab
+PAK.004.002.003,Muzaffargarh,Western Punjab,Punjab
+PAK.004.002.004,Rajanpur,Western Punjab,Punjab
+PAK.004.009.001,Bhakkar,Western Punjab,Punjab
+PAK.004.009.002,Khushab,Western Punjab,Punjab
+PAK.004.009.003,Mianwali,Western Punjab,Punjab
+PAK.004.009.004,Sargodha,Western Punjab,Punjab
+PAK.003.005.001,Bajaur,Northern KPK · Malakand,KPK
+PAK.003.005.002,Buner,Northern KPK · Malakand,KPK
+PAK.003.005.003,Chitral Lower,Northern KPK · Malakand,KPK
+PAK.003.005.004,Chitral Upper,Northern KPK · Malakand,KPK
+PAK.003.005.005,Dir Lower,Northern KPK · Malakand,KPK
+PAK.003.005.006,Malakand,Northern KPK · Malakand,KPK
+PAK.003.005.007,Shangla,Northern KPK · Malakand,KPK
+PAK.003.005.008,Swat,Northern KPK · Malakand,KPK
+PAK.003.005.009,Dir Upper,Northern KPK · Malakand,KPK
+PAK.003.003.001,Abbottabad,Eastern KPK · Hazara,KPK
+PAK.003.003.002,Batagram,Eastern KPK · Hazara,KPK
+PAK.003.003.003,Haripur,Eastern KPK · Hazara,KPK
+PAK.003.003.004,Kohistan Lower,Eastern KPK · Hazara,KPK
+PAK.003.003.005,Kohistan Upper,Eastern KPK · Hazara,KPK
+PAK.003.003.006,Kolai Palas Kohistan,Eastern KPK · Hazara,KPK
+PAK.003.003.007,Mansehra,Eastern KPK · Hazara,KPK
+PAK.003.003.008,Tor Ghar,Eastern KPK · Hazara,KPK
+PAK.003.006.001,Mardan,Central KPK,KPK
+PAK.003.006.002,Swabi,Central KPK,KPK
+PAK.003.007.001,Charsadda,Central KPK,KPK
+PAK.003.007.002,Khyber,Central KPK,KPK
+PAK.003.007.003,Mohmand,Central KPK,KPK
+PAK.003.007.004,Nowshera,Central KPK,KPK
+PAK.003.007.005,Peshawar,Central KPK,KPK
+PAK.003.004.001,Hangu,Western KPK,KPK
+PAK.003.004.002,Karak,Western KPK,KPK
+PAK.003.004.003,Kohat,Western KPK,KPK
+PAK.003.004.004,Kurram,Western KPK,KPK
+PAK.003.004.005,Orakzai,Western KPK,KPK
+PAK.003.001.003,North Waziristan,Western KPK,KPK
+PAK.003.002.002,South Waziristan Lower,Western KPK,KPK
+PAK.003.002.004,South Waziristan Upper,Western KPK,KPK
+PAK.003.001.001,Bannu,Southern KPK,KPK
+PAK.003.001.002,Lakki Marwat,Southern KPK,KPK
+PAK.003.002.001,D. I. Khan,Southern KPK,KPK
+PAK.003.002.003,Tank,Southern KPK,KPK
+PAK.001.004.001,Killa Abdullah,North Balochistan,Balochistan
+PAK.001.004.002,Pishin,North Balochistan,Balochistan
+PAK.001.004.003,Quetta,North Balochistan,Balochistan
+PAK.001.004.004,Chaman,North Balochistan,Balochistan
+PAK.001.006.002,Harnai,North Balochistan,Balochistan
+PAK.001.006.005,Ziarat,North Balochistan,Balochistan
+PAK.001.007.001,Killa Saifullah,North Balochistan,Balochistan
+PAK.001.007.002,Sherani,North Balochistan,Balochistan
+PAK.001.007.003,Zhob,North Balochistan,Balochistan
+PAK.001.008.002,Loralai,North Balochistan,Balochistan
+PAK.001.008.003,Musakhel,North Balochistan,Balochistan
+PAK.001.008.004,Duki,North Balochistan,Balochistan
+PAK.001.003.001,Jaffarabad,East Balochistan,Balochistan
+PAK.001.003.002,Jhal Magsi,East Balochistan,Balochistan
+PAK.001.003.003,Kachhi,East Balochistan,Balochistan
+PAK.001.003.004,Nasirabad,East Balochistan,Balochistan
+PAK.001.003.005,Sohbatpur,East Balochistan,Balochistan
+PAK.001.003.006,Usta Mohammad,East Balochistan,Balochistan
+PAK.001.006.001,Dera Bugti,East Balochistan,Balochistan
+PAK.001.006.003,Kohlu,East Balochistan,Balochistan
+PAK.001.006.004,Sibi,East Balochistan,Balochistan
+PAK.001.008.001,Barkhan,East Balochistan,Balochistan
+PAK.001.001.002,Kalat,Central Balochistan,Balochistan
+PAK.001.001.003,Khuzdar,Central Balochistan,Balochistan
+PAK.001.001.006,Mastung,Central Balochistan,Balochistan
+PAK.001.001.007,Surab,Central Balochistan,Balochistan
+PAK.001.005.001,Chagai,Western Balochistan,Balochistan
+PAK.001.005.002,Kharan,Western Balochistan,Balochistan
+PAK.001.005.003,Nushki,Western Balochistan,Balochistan
+PAK.001.005.004,Washuk,Western Balochistan,Balochistan
+PAK.001.001.001,Awaran,Makran & southern coast,Balochistan
+PAK.001.001.004,Lasbela,Makran & southern coast,Balochistan
+PAK.001.001.005,Hub,Makran & southern coast,Balochistan
+PAK.001.002.001,Gwadar,Makran & southern coast,Balochistan
+PAK.001.002.002,Kech,Makran & southern coast,Balochistan
+PAK.001.002.003,Panjgur,Makran & southern coast,Balochistan

@@ -1,0 +1,1 @@
+PASS simulated ERA5 leap month, missing input stays unscored, no current-month or future verification

@@ -1,0 +1,56 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+ <head>
+  <title>Index of /NMME/realtime_anom/ENSMEAN/2022060800</title>
+ </head>
+ <body>
+<h1>Index of /NMME/realtime_anom/ENSMEAN/2022060800</h1>
+  <table>
+   <tr><th><a href="?C=N;O=D">Name</a></th><th><a href="?C=M;O=A">Last modified</a></th><th><a href="?C=S;O=A">Size</a></th></tr>
+   <tr><th colspan="3"><hr></th></tr>
+<tr><td><a href="/NMME/realtime_anom/ENSMEAN/">Parent Directory</a></td><td>&nbsp;</td><td align="right">  - </td></tr>
+<tr><td><a href="CanCM4i.prate.202206.ENSMEAN.anom.nc">CanCM4i.prate.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:17  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CanCM4i.prate.202206.ENSMEAN.fcst.nc">CanCM4i.prate.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:17  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CanCM4i.tmp2m.202206.ENSMEAN.anom.nc">CanCM4i.tmp2m.202206.ENSMEAN.anom.nc</a></td><td align="right">08-Jun-2022 15:30  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CanCM4i.tmp2m.202206.ENSMEAN.fcst.nc">CanCM4i.tmp2m.202206.ENSMEAN.fcst.nc</a></td><td align="right">08-Jun-2022 15:30  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CanCM4i.tmpsfc.202206.ENSMEAN.anom.nc">CanCM4i.tmpsfc.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:20  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CanCM4i.tmpsfc.202206.ENSMEAN.fcst.nc">CanCM4i.tmpsfc.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:20  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CFSv2.prate.202206.ENSMEAN.anom.nc">CFSv2.prate.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:16  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CFSv2.prate.202206.ENSMEAN.fcst.nc">CFSv2.prate.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:16  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CFSv2.tmp2m.202206.ENSMEAN.anom.nc">CFSv2.tmp2m.202206.ENSMEAN.anom.nc</a></td><td align="right">08-Jun-2022 15:30  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CFSv2.tmp2m.202206.ENSMEAN.fcst.nc">CFSv2.tmp2m.202206.ENSMEAN.fcst.nc</a></td><td align="right">08-Jun-2022 15:30  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CFSv2.tmpsfc.202206.ENSMEAN.anom.nc">CFSv2.tmpsfc.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:20  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="CFSv2.tmpsfc.202206.ENSMEAN.fcst.nc">CFSv2.tmpsfc.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:20  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GEM5_NEMO.prate.202206.ENSMEAN.anom.nc">GEM5_NEMO.prate.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:18  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GEM5_NEMO.prate.202206.ENSMEAN.fcst.nc">GEM5_NEMO.prate.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:18  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GEM5_NEMO.tmp2m.202206.ENSMEAN.anom.nc">GEM5_NEMO.tmp2m.202206.ENSMEAN.anom.nc</a></td><td align="right">08-Jun-2022 15:30  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GEM5_NEMO.tmp2m.202206.ENSMEAN.fcst.nc">GEM5_NEMO.tmp2m.202206.ENSMEAN.fcst.nc</a></td><td align="right">08-Jun-2022 15:30  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GEM5_NEMO.tmpsfc.202206.ENSMEAN.anom.nc">GEM5_NEMO.tmpsfc.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:21  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GEM5_NEMO.tmpsfc.202206.ENSMEAN.fcst.nc">GEM5_NEMO.tmpsfc.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:21  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GFDL_SPEAR.prate.202206.ENSMEAN.anom.nc">GFDL_SPEAR.prate.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:18  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GFDL_SPEAR.prate.202206.ENSMEAN.fcst.nc">GFDL_SPEAR.prate.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:18  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GFDL_SPEAR.tmp2m.202206.ENSMEAN.anom.nc">GFDL_SPEAR.tmp2m.202206.ENSMEAN.anom.nc</a></td><td align="right">08-Jun-2022 15:31  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GFDL_SPEAR.tmp2m.202206.ENSMEAN.fcst.nc">GFDL_SPEAR.tmp2m.202206.ENSMEAN.fcst.nc</a></td><td align="right">08-Jun-2022 15:31  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GFDL_SPEAR.tmpsfc.202206.ENSMEAN.anom.nc">GFDL_SPEAR.tmpsfc.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:21  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="GFDL_SPEAR.tmpsfc.202206.ENSMEAN.fcst.nc">GFDL_SPEAR.tmpsfc.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:21  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NASA_GEOS5v2.prate.202206.ENSMEAN.anom.nc">NASA_GEOS5v2.prate.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:18  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NASA_GEOS5v2.prate.202206.ENSMEAN.fcst.nc">NASA_GEOS5v2.prate.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:18  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NASA_GEOS5v2.tmp2m.202206.ENSMEAN.anom.nc">NASA_GEOS5v2.tmp2m.202206.ENSMEAN.anom.nc</a></td><td align="right">08-Jun-2022 15:31  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NASA_GEOS5v2.tmp2m.202206.ENSMEAN.fcst.nc">NASA_GEOS5v2.tmp2m.202206.ENSMEAN.fcst.nc</a></td><td align="right">08-Jun-2022 15:31  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NASA_GEOS5v2.tmpsfc.202206.ENSMEAN.anom.nc">NASA_GEOS5v2.tmpsfc.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:22  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NASA_GEOS5v2.tmpsfc.202206.ENSMEAN.fcst.nc">NASA_GEOS5v2.tmpsfc.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:22  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NCAR_CCSM4.prate.202206.ENSMEAN.anom.nc">NCAR_CCSM4.prate.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:19  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NCAR_CCSM4.prate.202206.ENSMEAN.fcst.nc">NCAR_CCSM4.prate.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:19  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NCAR_CCSM4.tmp2m.202206.ENSMEAN.anom.nc">NCAR_CCSM4.tmp2m.202206.ENSMEAN.anom.nc</a></td><td align="right">08-Jun-2022 15:31  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NCAR_CCSM4.tmp2m.202206.ENSMEAN.fcst.nc">NCAR_CCSM4.tmp2m.202206.ENSMEAN.fcst.nc</a></td><td align="right">08-Jun-2022 15:31  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NCAR_CCSM4.tmpsfc.202206.ENSMEAN.anom.nc">NCAR_CCSM4.tmpsfc.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:22  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NCAR_CCSM4.tmpsfc.202206.ENSMEAN.fcst.nc">NCAR_CCSM4.tmpsfc.202206.ENSMEAN.fcst.nc</a></td><td align="right">06-Jun-2022 15:22  </td><td align="right">2.2M</td></tr>
+<tr><td><a href="NMME.prate.202206.ENSMEAN.anom.nc">NMME.prate.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:19  </td><td align="right">3.0M</td></tr>
+<tr><td><a href="NMME.tmax.202206.ENSMEAN.anom.nc">NMME.tmax.202206.ENSMEAN.anom.nc</a></td><td align="right">08-Jun-2022 15:35  </td><td align="right">3.0M</td></tr>
+<tr><td><a href="NMME.tmin.202206.ENSMEAN.anom.nc">NMME.tmin.202206.ENSMEAN.anom.nc</a></td><td align="right">08-Jun-2022 15:37  </td><td align="right">3.0M</td></tr>
+<tr><td><a href="NMME.tmp2m.202206.ENSMEAN.anom.nc">NMME.tmp2m.202206.ENSMEAN.anom.nc</a></td><td align="right">08-Jun-2022 15:31  </td><td align="right">3.0M</td></tr>
+<tr><td><a href="NMME.tmpsfc.202206.ENSMEAN.anom.nc">NMME.tmpsfc.202206.ENSMEAN.anom.nc</a></td><td align="right">06-Jun-2022 15:23  </td><td align="right">3.0M</td></tr>
+<tr><td><a href="NMME.z200.202206.ENSMEAN.anom.nc">NMME.z200.202206.ENSMEAN.anom.nc</a></td><td align="right">08-Jun-2022 15:38  </td><td align="right">3.0M</td></tr>
+   <tr><th colspan="3"><hr></th></tr>
+</table>
+</body></html>

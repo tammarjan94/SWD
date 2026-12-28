@@ -1,0 +1,16 @@
+----------
+1. WARNING in app/Forecast.java (at line 85)
+	android.os.ResultReceiver ready=getIntent().getParcelableExtra("ready");
+	                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method getParcelableExtra(String) from the type Intent is deprecated
+----------
+1 problem (1 warning)
+package: name='pk.tmd.weather' versionCode='14' versionName='2.9.5' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+package: pk.tmd.weather
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_COARSE_LOCATION'
+uses-permission: name='android.permission.ACCESS_FINE_LOCATION'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+Unsigned APK in out/

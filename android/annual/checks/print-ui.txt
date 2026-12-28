@@ -1,0 +1,4 @@
+PASS 320 px 408 views
+PASS 390 px 408 views
+PASS 1000 px 408 views
+PASS all navigation, regional keys, map paths, class values, evidence and horizontal overflow checks.

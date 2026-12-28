@@ -1,0 +1,6 @@
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Xmx768m
+Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2 -XX:TieredStopAtLevel=1 -Xmx768m
+CPC January 2027 anomaly, Sindh 0.8661207356373213
+PASS wrong month, bad signature, empty grid, truncated input and wrong issue rejected
+PASS 24 area anomalies match Python. All 288 monthly score updates normalise. All 7248 packaged cases match region, time and route filters.
+PASS all 2232 historical previous-month categories and weights match Python.

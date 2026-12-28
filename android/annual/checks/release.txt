@@ -1,0 +1,11 @@
+PASS 2.7 code 9 pk.tmd.weather.Main signer SHA-256 f1280960e7c9f0c27beebb91fe2ce7eb91364e65668eb9461a382e760aaae856
+PASS 2.9.5 code 14 pk.tmd.weather.Main signer SHA-256 f1280960e7c9f0c27beebb91fe2ce7eb91364e65668eb9461a382e760aaae856
+PASS same launcher, permissions, SDK levels and signing identity. Zip alignment verified.
+PASS retained 52 existing APK assets and resources. Only the following existing assets changed. assets/main.js, assets/panels.js, assets/season.js
+UNCHANGED engine.js 39e0a3267a7bfa299d6541f758b3c4f543a8c6fbdaafc64e79cd15ce27b20b3a
+UNCHANGED weather.js 5ed99a81b90f6572502aec8cdf3253ef998041032c4c30952399ba3ebbfede48
+UNCHANGED rainfall.js ad6bb060d5aaeb80d931a0a565249fdbc375aeae43efd2a50090b8cf841ea573
+UNCHANGED outlook.js 5233ffa1c57c7ff47c183292233a515e109b7da0febe0b47ce84b919467b5239
+UNCHANGED seasondata.js 70bc17339517fb2e8cac2dfd56139afaa722706278ecd2fe40fcf06ed460a8e1
+PASS packaged assets match project, 408 outlooks, 7248 separate historical cases.
+APK SHA-256 5be15c932a7691211ac636c9e25b6272e380778ef74c8bf360ea7fe2f9c12a2d

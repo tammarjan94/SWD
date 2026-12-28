@@ -1,0 +1,5 @@
+PASS research screens at 320, 390, 765 and 1,100 px
+PASS region and model changes, dates, gauges, both satellite scores, missing-site handling, paging and export
+PASS embedded original 2.9 Seasonal and Review
+PASS replay separated, simulated May 2025 first issue, duplicate protection and receipt export
+PASS offline defaults and no uncaught JS errors

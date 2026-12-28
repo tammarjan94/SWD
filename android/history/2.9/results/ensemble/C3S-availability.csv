@@ -1,0 +1,13 @@
+system,level,eligible,possible,unavailable
+ecmwf-51,single,136,136,0
+meteo_france-9,single,136,136,0
+ukmo-610,single,100,136,36
+dwd-22,single,132,136,4
+cmcc-4,single,133,136,3
+ncep-2,single,124,136,12
+ecmwf-51,pressure,136,136,0
+meteo_france-9,pressure,136,136,0
+ukmo-610,pressure,100,136,36
+dwd-22,pressure,132,136,4
+cmcc-4,pressure,133,136,3
+ncep-2,pressure,0,136,136

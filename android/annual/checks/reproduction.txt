@@ -1,0 +1,16 @@
+7248 unique combinations 5130 summary groups
+PASS 408 forecasts, geography, availability masks, thresholds, analogue years and class weights.
+PASS all 408 December 2022 projections unchanged after replacing future issues and indices, target rainfall and preceding-year rainfall.
+PASS separate below, near and above scoring responses.
+PASS 6000 history-only comparisons, 2012–September 2026.
+PASS matched on area, year, month, product class and issue window. Gains and regressions retained.
+Verification document complete.
+annual/History-only.csv byte match
+annual/Matched-windows.csv byte match
+annual/Replay.csv byte match
+annual/Scores.csv byte match
+annual/VERIFICATION.md byte match
+app/assets/annual.csv byte match
+app/assets/cases.tsv byte match
+PASS all fields compared, maximum absolute numeric difference 1.1368683772161603e-13
+PASS identical HTML template and corresponding data on both builds.

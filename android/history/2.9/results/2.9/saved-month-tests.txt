@@ -1,0 +1,2 @@
+PASS all three versions, 144 forecasts and both secondary comparisons, using simulated CSV exports and archived grids.
+PASS legacy pair, pending ERA5, invalid issue, non-finite rain and incomplete or duplicate batch.

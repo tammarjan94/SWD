@@ -1,0 +1,24 @@
+Overall Sindh 141259 {'chirps': 5298, 'gpcc': 245, 'gpcp': 9, 'noaa': 23}
+Southeast Sindh 28695 {'chirps': 1111, 'gpcc': 63, 'gpcp': 4, 'noaa': 9}
+East Sindh 20802 {'chirps': 849, 'gpcc': 49, 'gpcp': 2, 'noaa': 8}
+Lower Sindh 29442 {'chirps': 1173, 'gpcc': 65, 'gpcp': 4, 'noaa': 8}
+Upper Sindh 35500 {'chirps': 1399, 'gpcc': 74, 'gpcp': 4, 'noaa': 8}
+Western Sindh 26820 {'chirps': 1069, 'gpcc': 57, 'gpcp': 5, 'noaa': 8}
+Overall Punjab 205472 {'chirps': 8014, 'gpcc': 369, 'gpcp': 9, 'noaa': 33}
+North Punjab · Potohar 22209 {'chirps': 942, 'gpcc': 56, 'gpcp': 3, 'noaa': 7}
+Northeast Punjab 17244 {'chirps': 737, 'gpcc': 41, 'gpcp': 3, 'noaa': 6}
+Central & East Punjab 40007 {'chirps': 1631, 'gpcc': 89, 'gpcp': 3, 'noaa': 11}
+South Punjab 60602 {'chirps': 2405, 'gpcc': 124, 'gpcp': 5, 'noaa': 13}
+Western Punjab 65410 {'chirps': 2663, 'gpcc': 138, 'gpcp': 7, 'noaa': 17}
+Overall KPK 100816 {'chirps': 4194, 'gpcc': 215, 'gpcp': 7, 'noaa': 25}
+Northern KPK · Malakand 30770 {'chirps': 1342, 'gpcc': 78, 'gpcp': 4, 'noaa': 11}
+Eastern KPK · Hazara 17108 {'chirps': 753, 'gpcc': 47, 'gpcp': 2, 'noaa': 6}
+Central KPK 12077 {'chirps': 548, 'gpcc': 36, 'gpcp': 2, 'noaa': 6}
+Western KPK 23644 {'chirps': 1032, 'gpcc': 65, 'gpcp': 4, 'noaa': 9}
+Southern KPK 17217 {'chirps': 729, 'gpcc': 41, 'gpcp': 3, 'noaa': 6}
+Overall Balochistan 346519 {'chirps': 13139, 'gpcc': 596, 'gpcp': 11, 'noaa': 53}
+North Balochistan 62160 {'chirps': 2493, 'gpcc': 127, 'gpcp': 5, 'noaa': 13}
+East Balochistan 44796 {'chirps': 1784, 'gpcc': 96, 'gpcp': 5, 'noaa': 11}
+Central Balochistan 49625 {'chirps': 1945, 'gpcc': 100, 'gpcp': 3, 'noaa': 10}
+Western Balochistan 97607 {'chirps': 3762, 'gpcc': 182, 'gpcp': 5, 'noaa': 20}
+Makran & southern coast 92331 {'chirps': 3545, 'gpcc': 178, 'gpcp': 4, 'noaa': 18}

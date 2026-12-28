@@ -1,0 +1,31 @@
+TMD 2.8 Lab • 26 December 2026
+
+Android package
+The Android SDK tools verified v2 and v3 signatures and 4-byte alignment.
+The signed build uses version code 10, minimum API 26 and target API 34.
+See android.txt for manifest details and the signing certificate fingerprint.
+
+The supplied TMD 2.7 package and this Lab build installed side by side on
+a disposable Android 13 x86_64 AOSP emulator. The package list included
+pk.tmd.weather and pk.tmd.monsoonlab. Neither package was installed on a
+user device. The original signing key was unavailable.
+
+The first software-emulated configuration had a System UI timeout and
+Android WebView 101.0.4951.61 renderer crashes. Both 2.7 and 2.8 showed a
+SIGTRAP in libwebviewchromium.so at the same renderer offset 0x17b026d.
+An attempted WebView update was rejected by the emulator due to a different
+signing certificate. WebView 101 remained installed.
+
+A second software-emulated configuration using a different virtual CPU and
+the same Android 13 image installed Lab successfully. System UI again
+became unresponsive. The WebView renderer crashed with signal 5 during
+launch. The Android interface remains unverified. Do not rely on this
+test APK for daily use. Keep the original app installed.
+
+Chromium
+The browser tests use the JavaScript, data and styles from the signed APK
+and intercept requests on a local test origin. All 144 historical pairs
+matched the frozen forecasts using archived inputs and simulated dates.
+The separate report ran directly from local storage. See the test logs
+and REPLAY.md. The tests do not verify the Android network bridge, sensors,
+notifications, widgets, live data availability or a physical device.

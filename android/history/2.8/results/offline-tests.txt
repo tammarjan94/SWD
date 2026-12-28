@@ -1,0 +1,2 @@
+PASS held-out review, 320/360/393/760 px, location and detail controls
+PASS all eight Seasonal pages and all three modes. No uncaught JS errors.

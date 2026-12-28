@@ -1,0 +1,7 @@
+     period  block  rows  coverage20_80  mean_width  mae_mean  mae_median  mae_fixed_mean  mae_fixed_median  bias_mean  bias_median
+        All review  9504          0.592      46.030    26.714      25.314          27.211            25.925      2.537       -4.758
+    Monsoon review  3168          0.499      62.923    41.377      40.497          41.474            40.645     -4.403      -16.074
+         WD review  3168          0.629      45.428    22.709      20.368          24.149            21.939      9.666        4.630
+        Pre review  1584          0.609      36.064    21.321      19.654          21.540            19.984      3.633       -0.925
+       Post review  1584          0.686      23.414    10.790      10.497          10.484            10.397      1.067       -4.731
+Shadi Palli review   528          0.729      26.797    20.942      20.419          20.665            20.733     -6.914      -16.148

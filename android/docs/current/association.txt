@@ -1,0 +1,28 @@
+stability
+weak or unstable    369
+insufficient         80
+same direction       31
+Name: count, dtype: int64
+lag2_input
+Arabian                    3
+ArabianEast                1
+BaySST                     1
+HeatLow                    2
+Moisture                   1
+MonsoonPressureGradient    1
+NorthFlow                  1
+OLR                        1
+RMM_amp                    5
+RMM_x                      1
+RMM_y                      1
+Soil                       2
+SomaliVector               1
+Trough                     1
+WNP500                     1
+ao                         1
+dmi                        1
+nino                       1
+northward                  1
+seaContrast                4
+dtype: int64
+BSISO full months 381 2013-05-01 00:00:00

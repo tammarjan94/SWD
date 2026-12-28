@@ -1,0 +1,2 @@
+PASS 49 individual model files / 8 issues / 144 matching raw and paired forecasts. Maximum probability error 1.1102230246251565e-16
+PASS wrong dates, malformed grids, too few groups, duplicate files, verified rows and missing or duplicate sites rejected.

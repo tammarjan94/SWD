@@ -1,0 +1,2 @@
+PASS 3960 point / issue / lead / variable projections, probability sums and input cutoffs
+PASS future input mutation, withheld signals, missing indices, malformed grids, MJO tables and distant location

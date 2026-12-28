@@ -1,0 +1,35 @@
+List of devices attached
+emulator-5554	device
+
+Current WebView Update Service state
+  Fallback logic enabled: true
+  Multiprocess enabled: true
+  Current WebView package (name, version): (com.android.webview, 66.0.3359.158)
+  Minimum WebView version code: 336015815
+  Number of relros started: 1
+  Number of relros finished: 1
+  WebView package dirty: false
+  Any WebView package installed: true
+  Preferred WebView package (name, version): (com.android.webview, 66.0.3359.158)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=pk.tmd.weather/.Main }
+    userId=10067
+    versionCode=6 minSdk=26 targetSdk=34
+    firstInstallTime=2026-12-25 23:34:13
+ready
+Performing Streamed Install
+Success
+    userId=10067
+    versionCode=7 minSdk=26 targetSdk=34
+    firstInstallTime=2026-12-25 23:34:13
+Starting: Intent { cmp=pk.tmd.weather/.Main }
+12-25 23:39:48.114  3295  3295 I chromium: [INFO:CONSOLE(44)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/globe.js (44)
+12-25 23:39:48.571  3295  3295 I chromium: [INFO:CONSOLE(66)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/earth.js (66)
+12-25 23:39:48.573  3295  3295 I chromium: [INFO:CONSOLE(99)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/outlook.js (99)
+12-25 23:39:48.713  3295  3295 I chromium: [INFO:CONSOLE(194)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/rainfall.js (194)
+12-25 23:39:49.157  3295  3295 I chromium: [INFO:CONSOLE(28)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/seasondata.js (28)
+12-25 23:39:49.596  3295  3295 I chromium: [INFO:CONSOLE(107)] "Uncaught TypeError: Object.entries(...).flatMap is not a function", source: https://tmd.invalid/analyst.js (107)
+12-25 23:39:59.083  3295  3295 I chromium: [INFO:CONSOLE(224)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/season.js (224)
+12-25 23:39:59.087  3295  3295 I chromium: [INFO:CONSOLE(4)] "Uncaught SyntaxError: Unexpected token ?", source: https://tmd.invalid/main.js (4)
+OK: killing emulator, bye bye

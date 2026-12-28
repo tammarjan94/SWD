@@ -1,0 +1,9 @@
+PASS 2025-05 to 2025-06 18 three-model forecasts. Prior batches unchanged.
+PASS 2025-06 to 2025-07 18 three-model forecasts. Prior batches unchanged.
+PASS 2025-07 to 2025-08 18 three-model forecasts. Prior batches unchanged.
+PASS 2025-08 to 2025-09 18 three-model forecasts. Prior batches unchanged.
+PASS 2026-05 to 2026-06 18 three-model forecasts. Prior batches unchanged.
+PASS 2026-06 to 2026-07 18 three-model forecasts. Prior batches unchanged.
+PASS 2026-07 to 2026-08 18 three-model forecasts. Prior batches unchanged.
+PASS 2026-08 to 2026-09 18 three-model forecasts. Prior batches unchanged.
+PASS 144 three-model forecasts from APK, matching cutoffs, probabilities and amounts to 1e-8. Simulated dates in Chromium.

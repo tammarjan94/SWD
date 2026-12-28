@@ -1,0 +1,5 @@
+PASS 408 forecasts, geography, availability masks, thresholds, analogue years and class weights.
+PASS all 408 December 2022 projections unchanged after replacing future issues and indices, target rainfall and preceding-year rainfall.
+PASS separate below, near and above scoring responses.
+PASS 6000 history-only comparisons, 2012–September 2026.
+PASS matched on area, year, month, product class and issue window. Gains and regressions retained.

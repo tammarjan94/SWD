@@ -1,0 +1,11 @@
+RMM two complete 7-day periods ending on the 7th of the issue month: 180 of 180
+Reproduced all 1872 submitted class forecasts. Both recent seasons selected C=0.003. Submitted export C=0.02 changes 28 calls.
+2001-10 Submitted 3-class 257 720 0.666114  
+2001-10 3-class with MJO 252 720 0.665943  
+2011-20 Submitted 3-class 253 720 0.656308  
+2011-20 3-class with MJO 268 720 0.658475  
+Development Submitted 3-class 107 288 0.665261 114 103
+Development 3-class with MJO 104 288 0.659622 111 95
+Replay Submitted 3-class 67 144 0.63485 57 53
+Replay 3-class with MJO 65 144 0.648935 51 53
+Replay Submitted weights 63 144 0.628009 49 50
