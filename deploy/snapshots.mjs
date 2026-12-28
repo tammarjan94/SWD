@@ -14,10 +14,28 @@ async function fetchProduct(route,query={}) {
   return r;
 }
 async function index(key){
-  const text=await (await fetchProduct(key)).text();
-  const rows=text.split(/\r?\n/).filter(s=>/^\s*(?:19|20)\d\d[\s\d.+Ee-]+$/.test(s));
+  // BOM appends a method label after the seven RMM values. Only numeric columns enter the cache.
+  const rmm=key==='rmm', n=rmm?7:13;
+  let text;
+  try{ text=await (await fetchProduct(key)).text(); }
+  catch(e){
+    if(!rmm)throw e;
+    const r=await fetch('https://www.bom.gov.au/climate/mjo/graphics/rmm.74toRealtime.txt',{
+      redirect:'error',signal:AbortSignal.timeout(18000)});
+    assert.ok(r.ok&&Number(r.headers.get('content-length')||0)<4000000);
+    const parts=[];let size=0;
+    for await(const chunk of r.body){size+=chunk.length;assert.ok(size<4000000);parts.push(chunk)}
+    text=Buffer.concat(parts).toString();
+  }
+  const rows=text.split(/\r?\n/).map(line=>line.trim().split(/\s+/).slice(0,n))
+    .filter(cols=>cols.length===n&&/^(19|20)\d\d$/.test(cols[0])&&cols.every(x=>/^[\d.eE+-]+$/.test(x)&&Number.isFinite(Number(x))));
   assert.ok(rows.length>30);
-  save(out+key+'.txt',rows.join('\n')+'\n');
+  if(rmm){
+    const [y,m,d]=rows.at(-1).map(Number);
+    const age=now-Date.UTC(y,m-1,d);
+    assert.ok(age>=-86400000 && age<14*86400000);
+  }
+  save(out+key+'.txt',rows.map(row=>row.join(' ')).join('\n')+'\n');
 }
 async function cyclone(){
   const list=await (await fetchProduct('india')).json();

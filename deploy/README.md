@@ -1,28 +1,31 @@
-# SWD owner hosting
+# SWD Weather on GitHub Pages
 
-This deployment reuses the existing web client and the hosted SWD 2.9.7 collector. It has no runtime dependency on the former hosting account. Adding this configuration to GitHub does not create a hosting account or complete a deployment.
+SWD uses the [main branch](https://github.com/tammarjan94/SWD/tree/main) for code and the [swd-data branch](https://github.com/tammarjan94/SWD/tree/swd-data) for the checked rainfall archive. GitHub Actions builds a static website and an installable web app from the same source. The project URL is https://tammarjan94.github.io/SWD/. Confirm that the **publish** job and its public URL check pass before distributing it.
 
-## First connection
+## First publication
 
-In the owner's Netlify account use **Add new project → Import an existing project → GitHub**, then select **tammarjan94/SWD**. Grant access to this repository only. Keep the source private. Use the repository root and production branch **main**. The root netlify.toml runs npm run verify and publishes only .swd-build/site with the functions in netlify/functions. Use the normal Git connection so a push triggers deployment. No access key belongs in this repository.
+1. Review visibility and the [publication scan](https://github.com/tammarjan94/SWD/actions/workflows/review.yml). Making the repository public exposes its previous commits, author email metadata, history, research, logs and archived files. The scan checks specific file and credential patterns. Keep signing material and personal data out of Git.
+2. On GitHub Free, use a public repository. On a plan with private Pages support the repository can remain private. In [Settings → Pages](https://github.com/tammarjan94/SWD/settings/pages), set **Build and deployment → Source** to **GitHub Actions**. No separate hosting provider, login for visitors or personal access token is needed.
+3. Run [SWD Weather on GitHub Pages](https://github.com/tammarjan94/SWD/actions/workflows/pages.yml) on **main** after enabling Pages. A main push and a change to public visibility also trigger the workflow. The build may run without a deployment while the Pages source is unset. A successful release includes a green **publish** job and an **SWD-LIVE** line with the deployed version.
+4. Open the final address and check Today, the Seasonal area picker, QR and WhatsApp. Install SWD from the new address once on each phone. The old browser storage stays on the old domain. Keep the working original site available until the owner completes the cutover.
 
-Choose the permanent production URL before users install. Netlify provides URL during builds. Rebuild if the domain changes so the QR code and WhatsApp use that address. Connect the Git integration before making the final check. A manual file upload would omit the scheduled job or disconnect future updates.
+## What updates
 
-## Verification and cutover
+Edit web/shell.html and web/public on main. The workflow adds the scoped manifest, icons, installation controls, share links and service worker. Only the built site directory is uploaded. GitHub hosts the files, forecasts and automation. Live weather, maps and search come directly from the existing weather providers. Missing or delayed sources may cause gaps.
 
-1. Compare /bulletin.json from the working host with the new host before directing visitors to it. At preparation time the only shared monthly record was the January 2027 rainfall update based on the 7 December 2026 NOAA grid. The December outlook is a separate bundled issue. If more records have been issued, reconcile all of those records and any qualifying March source grid before switching.
-2. Run node deploy/check-live.mjs with the new HTTPS origin and, optionally, the previous bulletin file. Check the same release from a phone, the region picker, QR code, WhatsApp URL and shared forecast update. A nonzero exit needs investigation. Verify the public production address, not a preview.
-3. Check that the project belongs to the owner and the production deploy reports the Git commit. Push an approved change to main. Confirm a new successful deployment and matching swd-release.json on the website and installed web app. Do not move traffic until these checks pass.
-4. Keep the former public address and schedule available for continuity until the archive checks pass. The previous domain, browser storage and Android configuration do not move between accounts automatically. Do not discard older saved forecasts.
+Online reopening gets current code. The installed app checks for a new version when returning from the background and waits when a sheet or input is active. Offline startup uses cached code and regional tables. Fresh weather needs a connection. The **More** tab retains the signed legacy TMD 2.9.6 APK. Updating an existing native package still requires a compatible signed Android build. Its original configuration remains in the native source until the new URL is verified.
 
-## Updates
+## Forecast operations
 
-Use web/shell.html for the existing shell and web/public for the existing client. deploy/build.mjs adds the installation controls, generates icons from the original logo and generates the QR code. A build failure stops a bad release before it replaces the last good one. Do not edit build output. Production uses the private site-scoped Netlify Blobs store. The daily function runs at 02:00 UTC, which is 07:00 in Pakistan. A failed provider check preserves earlier issues. Preview builds cannot write to the production archive. Review the daily function logs if a provider or review is missing.
+The morning schedule targets 02:00 UTC, 07:00 in Pakistan. Public repositories also retry at 08:17, 14:17 and 20:17 UTC to collect delayed sources and refresh agency products. GitHub may delay jobs. Review Actions if a run is missed. Run the same workflow manually to retry. A push by the archive job updates only swd-data. It never forces a push or rewrites main.
 
-Only reviewed input exports can enable the 1 May R5.3 final and later December calendar. Use the checked schemas in ops/OPERATIONS.md, and stage an approved YYYY-may.json or YYYY-december.json under ops/hosted/web/worker/reviewed before the relevant release day. The 1 April outlook requires a valid previously stored March grid. Build tests never issue forecasts.
+- The daily collector uses the original issue validation, district geometry and R5.3 checks. Every grid has a digest and every dated issue has an immutable record. Old records must still be present before another release can proceed.
+- Review bulletin-status.json on the deployed site for the Pakistan check time, latest verified source and outstanding notices. Each monthly record must have 27 finite values. A failed NOAA request preserves saved issues. An optional index or cyclone product may be unavailable independently.
+- The 2027 initial calendar and the January update are separate. On 1 April the revision requires an eligible March grid archived before April. The 1 May final requires the reviewed April R5.3 packet. Future December releases need reviewed analogues for the next calendar year. Follow [the input specification](../ops/OPERATIONS.md). Use only release-approved, non-sensitive data in ops/hosted/web/worker/reviewed. The workflow cannot supply the scientific reviews.
+- If a run reports a damaged archive or a conflicting issue, stop publication and compare the swd-data history with the last verified issue. Preserve earlier versions. Never insert a simulated grid into the archive.
 
-The new domain requires a one-time home screen installation. The website and installed web app then use the same deployment on subsequent online launches. The signed legacy TMD Android APK has its own release process. Preserve its signature and keep any signing key outside this repository.
+## Checks
 
-## Local verification
+Use Node 24 and run `npm ci --ignore-scripts`, `npm run verify`, `node --test qa/collector.cjs qa/rollover.cjs` and `node ops/replay.cjs`. The browser test uses Python Playwright, Chrome and `bash qa/pages.sh`. Run `node deploy/check-live.mjs` after publishing to check the URL, release, app shell, bulletin, QR and signed download. The workflow uses GitHub's built-in repository token. No keys are required in source.
 
-With Node 24 run npm ci and npm run verify at the repository root. Tests use the December grid in the repository and disposable local storage. No hosting credentials are required. For a release rehearsal, set CONTEXT to production and URL to a test HTTPS origin before the build. Only a real production link and a subsequent Git-triggered deploy demonstrate a completed transfer.
+[GitHub Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) · [Scheduling](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) · [Visibility](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)

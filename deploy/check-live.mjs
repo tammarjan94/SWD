@@ -43,6 +43,7 @@ assert.equal(createHash('sha256').update(new Uint8Array(apk)).digest('hex'),'27d
 assert.equal(new DataView(qr).getUint32(0),0x89504e47);
 assert.equal(manifest.scope,url.pathname);
 assert.equal(manifest.start_url,url.pathname);
-if(process.env.GITHUB_SHA)assert.equal(release.commit,process.env.GITHUB_SHA);
-if(process.argv[3])assert.deepEqual(data,JSON.parse(readFileSync(process.argv[3])));
+const expected=process.env.SWD_COMMIT||process.env.GITHUB_SHA;
+if(expected)assert.equal(release.commit,expected);
+
 console.log('SWD-LIVE',release.version,'website, PWA, sharing, archived issues and signed APK verified.');

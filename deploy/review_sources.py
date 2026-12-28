@@ -16,7 +16,7 @@ def check(data,name,depth=0):
     if key.search(data):risks.add(('credential',name))
     if name.endswith(('.py','.js','.ts','.txt','.md','.sh','.properties','.yaml','.yml','.env','.json','.toml','.java')) and re.search(rb'(?mi)^\s*(?:export\s+)?(?:NETLIFY_AUTH_TOKEN|GITHUB_TOKEN|GITHUB_PAT|TOKEN|API_KEY|STORE_PASSWORD|KEY_PASSWORD|PASSWORD)\s*=\s*["\x27]?[a-zA-Z0-9_.+/=-]{12,}',data):
         risks.add(('assignment',name))
-    if b'@gmail.com' in data.lower():
+    if re.search(rb'[a-z0-9._%+-]+@gmail[.]com',data,re.I):
         counts['gmail-address-files']+=1
         print('SWD-PRIVACY email marker in',re.sub(r'[^A-Za-z0-9_/.!-]','_',name)[:150])
     if depth<4 and data[:4]==b'PK\x03\x04':

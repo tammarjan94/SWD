@@ -24,6 +24,7 @@ jobs:
       contents: write
       pages: read
     outputs:
+      commit: ${{ steps.revision.outputs.commit }}
       publish: ${{ steps.destination.outputs.ready }}
     steps:
       - uses: actions/checkout@v6
@@ -33,6 +34,11 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
+      - name: Identify the checked out release
+        id: revision
+        run: |
+          echo "SWD_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Build the site and test the web app and archive
         run: |
           npm ci --ignore-scripts --no-fund --no-audit
@@ -118,6 +124,7 @@ jobs:
           package-manager-cache: false
       - name: Verify the public release
         env:
+          SWD_COMMIT: ${{ needs.build.outputs.commit }}
           LIVE_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
           for i in 1 2 3 4 5; do

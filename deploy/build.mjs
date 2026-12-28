@@ -51,6 +51,7 @@ js=replace(js,"x==='now'?'/':'/#'+x","x==='now'?here:here+'#'+x");
 js=replace(js,"register('/tmdsw.js')","register('/tmdsw.js',{updateViaCache:'none'})");
 write(site+'/web.js',scoped(js));
 write(site+'/records.js',scoped(txt(site+'/records.js')));
+write(site+'/main.js',replace(txt(site+'/main.js'),'Weather requests send the selected coordinates to data providers, directly or through the SWD server.','This version contacts weather services directly. GitHub hosts the site and the shared rainfall archive.'));
 let panels=txt(site+'/panels.js');
 const install='<button type="button" data-install-swd class="getandroid install-swd"><span>Install SWD Weather<small>Home screen app · Automatic updates</small></span></button>';
 write(site+'/panels.js',scoped(replace(panels,'<a class="getandroid" href="/TMD-2.9.6.apk"',install+'<a class="getandroid" href="/TMD-2.9.6.apk"')));
@@ -66,7 +67,7 @@ const names=readdirSync(site).sort();
 const version=hash([html,sw,...names.map(n=>n+':'+hash(read(site+'/'+n)))].join('\n')).slice(0,24);
 const offline=[base,...names.filter(n=>/\.(js|css|svg|webmanifest)$/.test(n)||/^swd-\d+.png$/.test(n)||['issued.json','sindh.json','zones.json','annual.json','frozen.json','verification.json'].includes(n)).map(n=>base+n)];
 write(site+'/index.html',html.replace('__SWD_BUILD__',version));
-write(site+'/swd-release.json',JSON.stringify({version,commit:process.env.GITHUB_SHA||null})+'\n');
+write(site+'/swd-release.json',JSON.stringify({version,commit:process.env.SWD_COMMIT||process.env.GITHUB_SHA||null})+'\n');
 write(site+'/tmdsw.js',sw.replace('__SWD_BUILD__',version).replace('__SWD_FILES__',JSON.stringify(offline)));
 
 // Server-only output. Import the same region, geometry, validation and model functions as the live release.

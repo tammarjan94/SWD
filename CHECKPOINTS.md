@@ -26,3 +26,9 @@ The next step requires edit access to the original site and release approval. Ke
 The [original public link](https://tmd-rain-pk.workspace-296761.chatgpt.site) serves SWD Weather 2.9.7. The shared bulletin changed from HTTP 404 to HTTP 200 and matches the private January record byte for byte. The server retrieved the NOAA source and the live checks reproduced all 27 values. Older forecasts remain intact. The live browser opened Today, checked shared issues and displayed the saved January release.
 
 The [production source and runbook](ops/hosted/README.md) preserve the typed Worker, archive logic and exact build inputs separately from offline tests. See [verification](evidence/hosted-2026-12-29.log). The 07:00 Pakistan schedule was enabled and verified as active. The first timed run was still pending at this checkpoint. Preserve the legacy signed TMD 2.9.6 download until the owner signs and tests its successor. No live May R5.3 export exists yet.
+
+## 29 December 2026 PKT · GitHub Pages build and archive
+
+The owner chose GitHub hosting. The [first build](https://github.com/tammarjan94/SWD/actions/runs/52376333248) ran all 19 automated checks, reproduced the December outlook, verified all 27 January values against the live NOAA file and passed five Chrome layouts. The swd-data branch holds the first grid, issue and catalog. The previous release and signed legacy download remain unchanged. The first run could not retrieve the optional RMM series. The follow-up build handles BOM method labels and checks a real browser restart offline.
+
+GitHub skipped the first publish job because the Pages source was unset. See [activation and verification](deploy/README.md). Confirm the current Actions run before treating the new host as live. One personal email address appears in historical author metadata. The Android PEM is a matching public certificate. No signing key was found by the scan.
