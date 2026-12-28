@@ -9,14 +9,14 @@ Verified using v4 scheme (APK Signature Scheme v4): false
 Verified for SourceStamp: false
 Number of signers: 1
 Signer #1 certificate DN: CN=SWD Local Preview
-Signer #1 certificate SHA-256 digest: b48482f5883aafea9c512d31da01a384f115ae782c9077c02471c8249bba4859
-Signer #1 certificate SHA-1 digest: 80d3c0e14e9ea119c3bdce0cea4737eb9db81101
-Signer #1 certificate MD5 digest: e76c03f427b1fc46c49934ffa24cd7cb
+Signer #1 certificate SHA-256 digest: 4987a6880d789d96b68fd5ba479216c4159fa91ac9fc970b6a8f4cf01f7a05da
+Signer #1 certificate SHA-1 digest: 9b2509788f33b42f1a74bf1657d6edbc6e6c65cd
+Signer #1 certificate MD5 digest: d71e09d5629d53355df5916e038dbd54
 Signer #1 key algorithm: RSA
 Signer #1 key size (bits): 3072
-Signer #1 public key SHA-256 digest: ecba299a5b30c59815acf0a92143d0098addbdc7314a3b98baee8261a64bd1e0
-Signer #1 public key SHA-1 digest: 5b3b2933409ecfcdb2f6db5e09caff0e03fb502f
-Signer #1 public key MD5 digest: dfc1a94de55dedee34b786038eccb994
+Signer #1 public key SHA-256 digest: dbb3e5b6321329f18c3260504b3a841e4318cf8388594596ec5379ef7bbf53ab
+Signer #1 public key SHA-1 digest: ff0648ef6ba19dbff9a978afefd1abf38b55d1f2
+Signer #1 public key MD5 digest: 9045a4fc324d5856588ce3d74d1426cc
 package: name='pk.tmd.weather.swdpreview' versionCode='16' versionName='2.9.7' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
 application-label:'SWD Preview'
 launchable-activity: name='pk.tmd.weather.Main'  label='' icon=''

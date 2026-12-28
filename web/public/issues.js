@@ -29,13 +29,13 @@ const SWDIssues=(()=>{
  // The March cycle provides the four April-outlook leads, with separate total and monthly heads.
  function early(areas,id,p,fields,cycleMonth=3){
   const r=areas[id].periods[p],parent=areas[0].periods[p];
-  const known=(p===15?months:[p]).filter(m=>fields[m]);
-  check(known.length);
+  const targets=({0:[1,2,3,4,5,6,7,8,9,10,11,12],13:[1,2],14:[3,4,5],15:months,16:[10,11]})[p]||[p];
+  const known=targets.filter(m=>fields[m]);
   const depart=i=>sum(known.map(m=>fields[m][i]));
   const clip=(x,sd)=>Math.max(-2.5,Math.min(2.5,x/Math.max(5,sd)));
   const a=clip(depart(id),r.sd),b=clip(depart(0),parent.sd),x=.8*a+.2*b;
   const lead=sum(known.map(m=>(m-cycleMonth+12)%12))/known.length;
-  const scale=known.length/(p===15?4:1)/(1+.1*(lead-1));
+  const scale=known.length?known.length/targets.length/(1+.1*(lead-1)):0;
   const dry=Math.max(-x,0),wet=Math.max(x,0);
   const tilt=[.6*dry-.32*wet,.1-.32*Math.abs(x)-.1*Math.abs(a-b),.55*wet-.38*dry];
   const odds=r.base.map((v,i)=>{
@@ -75,10 +75,19 @@ const SWDIssues=(()=>{
  const validField=v=>vector(v,27,x=>Math.abs(x)<2500)&&ids.some(i=>Math.abs(v[i])>.001);
  function validate(rec,province,day=today()){
   const {kind,issued,cutoff,year,sha256}=rec;
-  check(year===2027&&dateOK(issued)&&dateOK(cutoff)&&cutoff<=issued&&issued<=day,'Issue date or cutoff');
+  check(Number.isInteger(year)&&year>=2027&&year<=2099&&dateOK(issued)&&dateOK(cutoff)&&cutoff<=issued&&issued<=day,'Issue date or cutoff');
   check(typeof sha256==='string'&&/^[0-9a-f]{64}$/.test(sha256),'Source fingerprint');
-  if(kind==='month'){
-   check(Number.isInteger(rec.m)&&rec.m>=1&&rec.m<=12&&rec.cycle===cycle(rec.m));
+  if(kind==='december'){
+   check(year>2027&&issued.startsWith((year-1)+'-12-')&&cutoff.startsWith((year-1)+'-12-'));
+   check(rec.cycle===cycle(1,year)&&rec.method==='December calendar');
+   check(vector(rec.years,10,x=>Number.isInteger(x)&&x>=1981&&x<=year-2)&&new Set(rec.years).size===10);
+   for(const i of ids){
+    const counts=rec.counts[i];
+    check(Array.isArray(counts)&&counts.length===17&&counts.every(c=>vector(c,3,v=>Number.isInteger(v)&&v>=0)&&sum(c)===10));
+   }
+   check(Object.keys(rec.fields).length===8&&Array.from({length:8},(_,j)=>validField(rec.fields[j+1])).every(Boolean));
+  }else if(kind==='month'){
+   check(Number.isInteger(rec.m)&&rec.m>=1&&rec.m<=12&&rec.cycle===cycle(rec.m,year));
    check(cutoff.replaceAll('-','').startsWith(rec.cycle)&&issued===cutoff&&validField(rec.values));
   }else if(kind==='april'){
    check(issued===year+'-04-01'&&cutoff.startsWith(year+'-03-')&&rec.cycle===year+'03');
@@ -99,16 +108,31 @@ const SWDIssues=(()=>{
   check(dateOK(date)&&date.replaceAll('-','').startsWith(key),'Wrong creation date');
   return date;
  }
- async function fromGrid(buffer,m,areas,grid,april=false){
-  const key=cycle(m),cutoff=vintage(buffer,key);
+ async function fromGrid(buffer,m,areas,grid,april=false,year=2027){
+  const key=cycle(m,year),cutoff=vintage(buffer,key);
   const sha256=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buffer)),x=>x.toString(16).padStart(2,'0')).join('');
-  const base={year:2027,cycle:key,cutoff,sha256};
+  const base={year,cycle:key,cutoff,sha256};
   if(april){
    check(m===4);
-   return {...base,kind:'april',issued:'2027-04-01',fields:Object.fromEntries(months.map(t=>[t,grid(buffer,m,areas,t)]))};
+   return {...base,kind:'april',issued:year+'-04-01',fields:Object.fromEntries(months.map(t=>[t,grid(buffer,m,areas,t,year)]))};
   }
-  return {...base,kind:'month',issued:cutoff,m,values:grid(buffer,m,areas)};
+  return {...base,kind:'month',issued:cutoff,m,values:grid(buffer,m,areas,m,year)};
  }
- return {ids,six,months,geometry,overall,early,validateMay,validate,uid,cycle,vintage,fromGrid,today};
+ function annual(base,rec){
+  const areas=base.slice();
+  for(const id of ids){
+   const periods=base[id].periods.map((f,k)=>({...f,counts:rec.counts[id][k]}));
+   areas[id]={...base[id],periods};
+  }
+  for(const id of ids){
+   areas[id].periods=areas[id].periods.map((v,p)=>{
+    const f=early(areas,id,p,rec.fields,12);
+    return {...f,issue:rec.issued,early:false,annualUpdate:true,cutoff:rec.cutoff,years:rec.years,
+     data:'NMME rainfall',source:'December calendar',brief:'Rainfall-only calendar.',context:'',evidence:''};
+   });
+  }
+  return areas;
+ }
+ return {ids,six,months,annual,geometry,overall,early,validateMay,validate,uid,cycle,vintage,fromGrid,today};
 })();
 if(typeof module!=='undefined')module.exports=SWDIssues;

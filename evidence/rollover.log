@@ -1,0 +1,1 @@
+PASS issue-date and cutoff guards, wrong grid, 64 monthly fields, 136 calendar reproductions, April leads, missing May inputs and year rollover. Synthetic future inputs used only in memory.

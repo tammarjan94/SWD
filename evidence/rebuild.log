@@ -1,0 +1,123 @@
+Building atmospheric fields from compact April forecast extracts
+Issuing forecasts before any new evaluation
+Verification and diagnostic analysis
+period reference   method  hits   mae  within25  gains  losses
+season     chirp       R5    78 45.64        33      0       0
+season     chirp      All    78 47.93        36      0       0
+season     chirp      R53    78 47.04        32      0       0
+season     chirp Dynamics    78 46.02        31      0       0
+season     chirp   R53One    50 56.11        24      1       0
+season     chirp   DynOne    49 57.73        23      0       0
+season    chirps       R5    82 53.48        34      0       0
+season    chirps      All    82 58.27        30      0       0
+season    chirps      R53    82 53.48        34      0       0
+season    chirps Dynamics    82 53.48        34      0       0
+season    chirps   R53One    69 79.94        23      0       4
+season    chirps   DynOne    69 82.57        22      0       4
+season    climat       R5    62 62.12        25      0       0
+season    climat      All    62 63.73        26      0       0
+season    climat      R53    62 64.07        28      0       0
+season    climat Dynamics    62 63.24        23      0       0
+season    climat   R53One    54 75.97        24      0       0
+season    climat   DynOne    55 76.93        25      2       1
+season       era       R5    87 40.84        45      0       0
+season       era      All    87 40.46        39      0       0
+season       era      R53    87 41.02        44      0       0
+season       era Dynamics    87 40.59        42      0       0
+season       era   R53One    87 46.53        41      0       0
+season       era   DynOne    87 46.28        41      0       0
+season      gpcc       R5    83 48.73        40      0       0
+season      gpcc      All    83 52.01        34      0       0
+season      gpcc      R53    83 51.51        35      0       0
+season      gpcc Dynamics    83 50.11        37      0       0
+season      gpcc   R53One    78 65.13        40      0       0
+season      gpcc   DynOne    77 68.01        34      0       1
+ month     chirp   Timing   156 27.82       214      0       0
+ month     chirp      All   158 28.12       219     19      17
+ month     chirp      R53   151 27.32       214     16      21
+ month     chirp Dynamics   154 27.10       215     13      15
+ month     chirp   R53One   168 31.35       201      2       3
+ month     chirp   DynOne   172 30.84       203      9       6
+ month    chirps   Timing   183 37.61       187      0       0
+ month    chirps      All   182 39.30       168     22      23
+ month    chirps      R53   184 38.17       184      1       0
+ month    chirps Dynamics   184 38.17       184      1       0
+ month    chirps   R53One   151 41.06       175      2       8
+ month    chirps   DynOne   157 40.42       181      7       7
+ month    climat   Timing   158 38.58       159      0       0
+ month    climat      All   151 37.83       162      8      15
+ month    climat      R53   158 39.60       157      9       9
+ month    climat Dynamics   159 38.15       161      8       7
+ month    climat   R53One   142 39.88       160      3       2
+ month    climat   DynOne   142 39.28       164      5       4
+ month       era   Timing   177 31.76       215      0       0
+ month       era      All   182 31.80       213     17      12
+ month       era      R53   174 33.02       205      1       4
+ month       era Dynamics   175 32.08       208      4       6
+ month       era   R53One   174 33.46       209      1       6
+ month       era   DynOne   177 32.63       212      5       7
+ month      gpcc   Timing   189 38.70       201      0       0
+ month      gpcc      All   191 37.70       199     16      14
+ month      gpcc      R53   188 39.90       196      9      10
+ month      gpcc Dynamics   192 39.19       196     11       8
+ month      gpcc   R53One   172 39.64       188      4       4
+ month      gpcc   DynOne   177 38.81       196     10       5
+period lock                      sources  cases  joint_possible  max_min_pct
+season none              era+chirps+gpcc     90            67.0        90.00
+season none        era+chirps+gpcc+chirp     90            53.0        87.78
+season none era+chirps+gpcc+chirp+climat     90             NaN        85.56
+season   R4              era+chirps+gpcc     90            67.0        86.67
+season   R4        era+chirps+gpcc+chirp     90            53.0        81.11
+season   R4 era+chirps+gpcc+chirp+climat     90             NaN        81.11
+ month none              era+chirps+gpcc    360           261.0        90.83
+ month none        era+chirps+gpcc+chirp    360           239.0        90.00
+ month none era+chirps+gpcc+chirp+climat    360             NaN        88.06
+PASS Rule, input and issued file hashes match the frozen experiment
+PASS 221 initializations precede issue. All 221 later archive stamps flagged. NMME issue proxies checked
+PASS 2,175 prior-window threshold pairs, counts and ties. One missing gauge month and season kept
+PASS All specified seasonal masses conserved and shared forecasts identical across panels
+PASS 84 of 84 R4 ERA5 successes preserved in primary, common and CFS experiments
+PASS Every summary row reconciled. Parent metrics reproduce the stored comparisons
+PASS Track counts, upper-air coverage and previous three-grid feasibility ceiling checked
+PASS future observation and later signal sentinel 2012
+PASS future observation and later signal sentinel 2013
+PASS future observation and later signal sentinel 2014
+PASS future observation and later signal sentinel 2015
+PASS future observation and later signal sentinel 2016
+PASS future observation and later signal sentinel 2017
+PASS future observation and later signal sentinel 2018
+PASS future observation and later signal sentinel 2019
+PASS future observation and later signal sentinel 2020
+PASS future observation and later signal sentinel 2021
+PASS future observation and later signal sentinel 2022
+PASS future observation and later signal sentinel 2023
+PASS future observation and later signal sentinel 2024
+PASS future observation and later signal sentinel 2025
+PASS future observation and later signal sentinel 2026
+PASS primary independent of new CFS inputs
+PASS 15 out of 15 future-observation and later-weather perturbations. Primary forecasts unchanged without CFS fields
+R53_VERIFIED
+All R5.3 offline results complete
+408 legacy amounts verified, 34 new outlooks [('Lower Sindh', 198.9), ('Coastal Sindh', 243.3)]
+Built 15 May issues, 435 source series
+PASS • 435 seasonal and 1,740 monthly forecasts in each of two modes. Maximum deviation (mm) 4.999947122996673e-10
+PASS • All 84 previously correct R4 ERA5 seasonal classifications preserved. No unissued year.
+Reference, seasonal hits, available, monthly hits, available
+chirp 78 90 151 360
+chirps 82 90 184 360
+climat 62 74 158 299
+era 87 90 174 360
+gpcc 83 90 188 360
+PASS 425 visible period records and 17 original combined-area records. Separate district groups, 26 verified January model fields, independent revisions, valid weights and model coverage.
+PASS wrong issue, truncated field, empty field and corrupt latitude rejected.
+PASS • 435 seasonal and 1,740 monthly forecasts in each of two modes. Maximum deviation (mm) 4.999947122996673e-10
+PASS • All 84 previously correct R4 ERA5 seasonal classifications preserved. No unissued year.
+Reference, seasonal hits, available, monthly hits, available
+chirp 78 90 151 360
+chirps 82 90 184 360
+climat 62 74 158 299
+era 87 90 174 360
+gpcc 83 90 188 360
+PASS 425 visible period records and 17 original combined-area records. Separate district groups, 26 verified January model fields, independent revisions, valid weights and model coverage.
+PASS wrong issue, truncated field, empty field and corrupt latitude rejected.
+PASS original research digest, regenerated issue database, independent measurements, QA fixture and regional files.

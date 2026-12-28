@@ -25,20 +25,20 @@ const RegionalSeason=(()=>{
   return a;
  }
  // Equal-area cell weights use the same indices and validation rules as AnnualGrid.
- function key(m){return m===1?'202612':'2027'+String(m-1).padStart(2,'0')}
- function grid(buffer,m,areas,target=m){
+ function key(m,y=2027){return m===1?(y-1)+'12':y+String(m-1).padStart(2,'0')}
+ function grid(buffer,m,areas,target=m,y=2027){
   const lead=target-m+1;
   if(!Number.isInteger(lead)||lead<1||lead>8||m<1||target>12)throw Error('Target month');
   const n=360*181,b=buffer.byteLength-4*n*12,V=new DataView(buffer),F=i=>V.getFloat32(i);
   if(b<2300||b>16000||V.getInt32(0)!==0x43444601)throw Error('Grid type');
   const h=new TextDecoder('latin1').decode(new Uint8Array(buffer,0,b-4*554));
-  if(!h.includes('NMME prate '+key(m)+' ensemble mean anomaly')||!h.includes('mm/s'))throw Error('Source');
-  const lat=b-4*194,ref=12*(2027-1960)+m-2;
+  if(!h.includes('NMME prate '+key(m,y)+' ensemble mean anomaly')||!h.includes('mm/s'))throw Error('Source');
+  const lat=b-4*194,ref=12*(y-1960)+m-2;
   for(let j=0;j<360;j++)if(F(lat-1440+j*4)!==j)throw Error('Longitude');
   for(let j=0;j<=180;j++)if(F(lat+j*4)!==90-j)throw Error('Latitude');
   if(F(b-4)!==ref)throw Error('Issue');
   for(let j=0;j<9;j++)if(F(b-4*(13-j))!==ref+j)throw Error('Lead');
-  const days=new Date(Date.UTC(2027,target,0)).getUTCDate();
+  const days=new Date(Date.UTC(y,target,0)).getUTCDate();
   const values=areas.map(r=>{
    const mass=sum(r.weights.map(x=>x[1]));
    if(Math.abs(mass-1)>1e-6)throw Error('Coverage');
@@ -90,16 +90,26 @@ const RegionalSeason=(()=>{
   let id=get('seasonRegion'),year=2027,period=15,source='era',shared=false,closed=false,controller;
   const valid=Ix.ids;
   if(!valid.includes(id))id=0;
-  let areas,temps,book,obs,province,originalEast,chosen=null,warning='',syncing=false,lastCheck=0;
+  let areas,baseAreas,temps,book,obs,province,originalEast,chosen=null,warning='',syncing=false,lastCheck=0;
   const records=[],canReview=()=>id!==26,past=()=>year<2027;
   const name=k=>names[k]||'Overall Sindh';
   const dateLabel=s=>Number(s.slice(8))+' '+short(Number(s.slice(5,7)))+' '+s.slice(0,4);
   const monsoon=m=>m===15||Ix.months.includes(m);
-  const titleOf=r=>!r?'Initial Monsoon Outlook':r.kind==='month'?M[r.m]+' rainfall update':r.kind==='april'?'Revised Monsoon Outlook':'Final Monsoon Forecast';
+  const titleOf=r=>!r?(splitIssue()?'Reconstructed outlook':'Initial Monsoon Outlook'):r.kind==='month'?M[r.m]+' rainfall update':r.kind==='april'?'Revised Monsoon Outlook':'Final Monsoon Forecast';
+  const available=()=>[2027,...records.filter(r=>r.kind==='december').map(r=>r.year)].sort((a,b)=>b-a);
+  const splitIssue=()=>year===2027&&(id===2||id===26);
+  const firstIssue=()=>splitIssue()?'2026-12-28':areas[0].periods[15].issue;
+  function setYear(y){
+   const packet=records.find(r=>r.year===y&&r.kind==='december');
+   areas=packet?Ix.annual(baseAreas,packet):baseAreas;
+   year=y;period=15;chosen=null;
+  }
   function record(r,persist=false){
    Ix.validate(r,province);
    const key=Ix.uid(r),old=records.find(a=>Ix.uid(a)===key);
    if(old){if(JSON.stringify(old)!==JSON.stringify(r))throw Error('Conflicting issue');return false}
+   if(r.kind!=='month'&&records.some(x=>x.year===r.year&&x.kind===r.kind))throw Error('Duplicate named issue');
+   if(r.kind==='may'&&Object.values(book).some(prev=>Ix.six.every(i=>JSON.stringify(prev.regions[i].X)===JSON.stringify(r.packet.regions[i].X))))throw Error('Reused historical fields');
    if(persist){
     const slot='swdIssue.'+key,prior=get(slot);
     if(prior&&JSON.stringify(prior)!==JSON.stringify(r))throw Error('Saved issue differs');
@@ -110,7 +120,7 @@ const RegionalSeason=(()=>{
    return true;
   }
   function choices(m){
-   return records.filter(r=>r.kind==='month'?m===r.m:monsoon(m)&&(r.kind!=='may'||id!==26));
+   return records.filter(r=>r.year===year&&r.kind!=='december'&&(r.kind==='month'?m===r.m:monsoon(m)&&(r.kind!=='may'||id!==26)));
   }
   function active(m){
    if(past())return null;
@@ -118,18 +128,19 @@ const RegionalSeason=(()=>{
    return chosen===null?options[options.length-1]:options.find(r=>Ix.uid(r)===chosen);
   }
   function missing(){
-   const day=Ix.today(),has=k=>records.some(r=>r.kind===k);
+   const day=Ix.today(),has=k=>records.some(r=>r.year===year&&r.kind===k);
    const gaps=[];
+   if(available()[0]===year&&day>=year+'-12-01')gaps.push('Next summer’s December calendar is unavailable. Showing '+year+'.');
    if(monsoon(period)){
-    if(day>='2027-04-01'&&!has('april')&&!has('may'))gaps.push('1 April revision unavailable. A verified March NMME rainfall grid is required.');
+    if(day>=year+'-04-01'&&!has('april')&&!has('may'))gaps.push('1 April revision unavailable. A verified March NMME rainfall grid is required.');
     if(id===26)gaps.push('Central Sindh has no frozen R5.3 sample. The calendar remains separate.');
-    else if(!has('may'))gaps.push(day<'2027-05-01'?'The 1 May final forecast needs April 2027 inputs.':'Final issue unavailable. A verified April R5.3 input packet is missing.');
+    else if(!has('may'))gaps.push(day<year+'-05-01'?'The 1 May final forecast needs April '+year+' inputs.':'Final issue unavailable. A verified April R5.3 input packet is missing.');
    }
-   if(isMonth(period)&&day.replaceAll('-','').slice(0,6)>=key(period)&&!hasMonth(period))
+   if(isMonth(period)&&day.replaceAll('-','').slice(0,6)>=key(period,year)&&!hasMonth(period))
     gaps.push('No validated '+short(period===1?12:period-1)+' NMME monthly update. Showing the saved issue.');
    return gaps.join(' ');
   }
-  const hasMonth=m=>records.some(r=>r.kind==='month'&&r.m===m);
+  const hasMonth=m=>records.some(r=>r.year===year&&r.kind==='month'&&r.m===m);
   const zone=()=>name(id),move=()=>window.scrollTo(0,0);
   const sheetRoot=()=>document.getElementById('sheetbody');
   function modal(title,html,onTap){
@@ -142,17 +153,17 @@ const RegionalSeason=(()=>{
      <small>This selection only changes Seasonal. Your saved city stays the same.</small>`,v=>{
     const next=Number(v.slice(4));if(!valid.includes(next))return;
     id=next;save('seasonRegion',id);chosen=null;
-    if(!canReview()&&past()){year=2027;period=15}
+    if(!canReview()&&past()){setYear(available()[0])}
     if(id===0)source='gpcc';
     else if(canReview()&&!book[past()?year:2026].regions[id].sources[source])source='era';
     dismiss();draw();move();
    });
   }
   function years(){
-   modal('Forecast year',sw('2027',!past(),'2027 · Regional outlook')+
+   modal('Forecast year',available().map(y=>sw(y,year===y,y+' · Regional outlook')).join('')+
     (canReview()?`<p>1 May monsoon forecasts · R5.3</p><div class="rg-years">${mk(15,i=>sw(2026-i,year===2026-i,2026-i)).join('')}</div>
       <p>These simulations reconstruct a 1 May forecast for each year. They use historical archives and were not issued live.</p>`:'<p>For 2012–2026 monsoon replays, select Overall Sindh or an original region. Central Sindh has a separate calendar test.</p>'+sw('areas',false,'Choose a region')),
-    v=>{dismiss();if(v==='areas')return choose(0);year=+v;period=15;chosen=null;draw();move()});
+    v=>{dismiss();if(v==='areas')return choose(0);setYear(+v);draw();move()});
   }
   function pickPeriod(monthly){
    const a=past()?[6,7,8,9]:mk(12,i=>i+1);
@@ -169,12 +180,13 @@ const RegionalSeason=(()=>{
     if(rec?.kind==='may'&&monsoon(m)){
      const set={[year]:rec.packet};
      const q=id===0?Ix.overall(set,year,province,true):Monsoon53.forecast(set,year,id,'gpcc',true);
+     const normal=id===2?originalEast.periods[m]:r;
      const j=m===15?0:m-5,v=q.values[j];
-     return {...r,mm:v,phase:q.phase,target:r.normal,cls:label(v,r.lo,r.hi),side:'Normal',final:true,record:rec,temp:null};
+     return {...normal,mm:v,phase:q.phase,target:normal.normal,cls:label(v,normal.lo,normal.hi),side:'Normal',final:true,record:rec,temp:null};
     }
     const f=rec?.kind==='april'&&monsoon(m)?Ix.early(areas,id,m,rec.fields):
      rec?.kind==='month'&&rec.m===m?revise(areas,id,m,rec.values):r;
-    const temp=f.known.length&&!f.revised&&!f.early?avg(f.known.map(k=>temps[id][k-1])):null;
+    const temp=f.known.length&&!f.revised&&!f.early&&!f.annualUpdate?avg(f.known.map(k=>temps[id][k-1])):null;
     return {...f,temp,target:f.normal,cls:labels[f.k],side:'Normal',record:f===r?null:rec};
    }
    const f=forecast(),j=m===15?0:m-5,mm=f.values[j],target=getActual()[j],lo=f.lo[j],hi=f.hi[j];
@@ -183,6 +195,8 @@ const RegionalSeason=(()=>{
   function stamp(f){
    if(past())return '1 May '+year+' replay · R5.3 · '+srcName(source)+(shared?' · Shared':' · Source-specific');
    const issued=dateLabel(f.record?.issued||f.issue);
+   if(splitIssue()&&!f.record)return '28 Dec 2026 · Reconstructed outlook';
+   if(splitIssue()&&f.revised&&f.record.m===1)return '28 Dec 2026 · January rainfall update';
    return issued+' · '+(f.record?titleOf(f.record):period===15?titleOf(null):'Regional outlook');
   }
   function basis(f){
@@ -191,7 +205,7 @@ const RegionalSeason=(()=>{
    if(f.early)return 'Calendar · March NMME through '+dateLabel(f.record.cutoff)+' · '+(period===15?'Jun–Sep':M[period]);
    if(f.revised)return 'NMME · Rainfall only · Through '+dateLabel(f.record.cutoff);
    const part=f.known.length&&f.known.length<monthListOrOne(period).length;
-   return 'Calendar · '+(!f.known.length?'GPCC history and Pacific analogues':part?(period===15?'Jun–Aug NMME, Sep history':'Jan–Aug NMME, Sep–Dec history'):'NMME and GPCC history')+' · Inputs to 7 Dec 2026';
+   return 'Calendar · '+(!f.known.length?'GPCC history and Pacific analogues':part?(period===15?'Jun–Aug NMME, Sep history':'Jan–Aug NMME, Sep–Dec history'):'NMME and GPCC history')+' · Inputs to '+dateLabel(f.cutoff||f.issue);
   }
   function intro(f){
    const h=past();
@@ -200,7 +214,7 @@ const RegionalSeason=(()=>{
    return `<div class="rg-title"><h1><button class="rg-areaname" data-r="area">${E(zone())} ${I('down',14)}</button>${h?'Monsoon review':'Seasonal forecast'}</h1>
     <button data-r="year" aria-label="Forecast year ${year}">${year} ${I('down',16)}</button></div>
     <div class="rg-tabs ${h?'rg-past':''}">${h?replay:seasons}</div>
-    ${h?`<div class="rg-controls"><button data-r="src" ${id===0?'disabled':''}>${srcName(source)} ${I('down',14)}</button><button data-r="basis">${shared?'Shared forecast':'Source-specific'} ${I('down',14)}</button></div>`:''}
+    ${h?`<div class="rg-controls"><button data-r="src" ${id===0?'disabled':''}>${srcName(source)} ${id===0?'':I('down',14)}</button><button data-r="basis">${shared?'Shared forecast':'Source-specific'} ${I('down',14)}</button></div>`:''}
     ${!h&&choices(period).length?`<button class="rg-versions" data-r="versions">${I('hours',15)} ${f.record?titleOf(f.record):'December outlook'} ${I('down',14)}</button>`:''}`;
   }
   function hero(f){
@@ -248,6 +262,7 @@ const RegionalSeason=(()=>{
   function explain(f){
    if(past()&&id===0)return `<div class="rg-card"><h2>Overall Sindh · GPCC</h2><p>The ${E(f.phase)} branch used the original six regional samples. Their district area shares sum to 100%. Central Sindh was part of the original Eastern group.</p><small>${shared?'One common forecast':'The GPCC-specific forecast'} is compared with GPCC district rainfall. The error is forecast minus observed.</small></div>`;
    if(f.final)return `<div class="rg-card"><h2>Forecast assessment</h2><p>Frozen R5.3 · ${E(f.phase)} branch. Ocean, rainfall and land inputs informed this estimate. A change in the track of monsoon lows can alter local totals.</p><small>Original sample geography. Eastern includes the present Central districts. The province counts them once.</small></div>`;
+   if(f.annualUpdate&&!f.early&&!f.revised)return `<div class="rg-card"><h2>Forecast assessment</h2><p>${f.known.length?'NMME rainfall departure · '+signed(f.raw)+' mm.':'Outside model coverage. Historical rainfall only.'} ${f.counts[f.k]} of 10 Pacific analogues favoured the leading category.</p><small>${E(f.watch)} Forecast weights do not measure historical accuracy.</small></div>`;
    if(f.early)return `<div class="rg-card"><h2>Forecast assessment</h2><p>March NMME rainfall departure · ${signed(f.raw)} mm. The revision retains the December Pacific analogues. Lead time reduces the influence of the model.</p><small>${E(f.watch)} This is an early calendar estimate.</small></div>`;
    if(past()){
     const order=['era','chirps','gpcc','chirp','climat'];
@@ -263,7 +278,7 @@ const RegionalSeason=(()=>{
      <small>ERA5 is a reanalysis. CHIRP is satellite-based. CHIRPS blends satellite and station data. GPCC uses gauges. Listed CLIMAT stations are individual checks, not area averages.</small></div>
      <div class="rg-card"><h2>Forecast basis</h2>
      <p>The ${year} issue used the ${E(f.phase)} branch. ${f.rule==='Parent'?'The original seasonal estimate was retained.':'A '+(f.rule==='Half'?'partial':'full')+' correction adjusted the amount within its original category.'} ${f.timing==='Timing'?'The original monthly rainfall shares were retained.':f.timing==='PeakMix'?'The peak-month blend set the monthly shares.':'Monthly shares were adjusted using earlier timing errors.'}</p>
-     <small>The R5.3 rainfall model uses pre-monsoon ocean, rainfall and land signals. Where corrections were fitted, only earlier summers were eligible. The boundaries shown on the map are illustrative. The replay uses the original regional sample points.</small></div>`;
+     <small>The R5.3 rainfall model uses pre-monsoon ocean, rainfall and land signals. Where corrections were fitted, only earlier summers were eligible. The map shows the original six groups. Eastern includes the present Central districts. The replay uses the original regional sample points.</small></div>`;
    }
    const models=f.models.map(([a,b])=>`<div class="rg-model"><span>${E(a.replace(/_/g,' '))}</span><b>${signed(b)} mm</b></div>`).join('');
    const known=f.known.length,count=f.revised?0:f.counts[f.k];
@@ -284,19 +299,19 @@ const RegionalSeason=(()=>{
    if(past())return '';
    const r=areas[id],scores=r.scores;
    const names=id===0?'29 districts across seven non-overlapping calendar regions.':r.districts.join(', ')+'.';
-   const audit=scores?`<p>December calendar · GPCC</p>${scores.map((t,i)=>`<small>${i?'2019–2026':'2012–2018'} · ${t.method} · ${t.hits}/${t.n} categories correct · Mean absolute error ${mm(t.mae)}.</small>`).join('')}<small>Small retrospective samples. The calendar test is independent of the May R5.3 benchmark.</small>`:'';
+   const audit=scores&&!f.final?`<p>December calendar · GPCC</p>${scores.map((t,i)=>`<small>${i?'2019–2026':'2012–2018'} · ${t.method} · ${t.hits}/${t.n} categories correct · Mean absolute error ${mm(t.mae)}.</small>`).join('')}<small>Small retrospective samples. The calendar test is independent of the May R5.3 benchmark.</small>`:'';
    const footprint=f.final?'Original six groups. Eastern includes Central for this issue.':names;
    return `<div class="rg-card rg-more">${detail('Area and data coverage','<p>'+E(footprint)+'</p>'+audit+(id===2?'<small>May replays use the original Eastern sample, which predates this calendar split.</small>':''))}</div>`;
   }
   function review(){
-   const schedule=past()?'':`<div class="rg-card"><div class="rg-row"><h2>Monsoon 2027</h2><button data-r="versions" class="rg-link">Issues ${I('right',15)}</button></div>
-    ${[[null,'7 Dec 2026','Initial outlook'],['april','1 Apr 2027','Revision'],['may','1 May 2027','Final · R5.3']].map(([k,d,t])=>`<div class="rg-model"><span>${d} · ${t}</span><b>${!k||records.some(r=>r.kind===k)&&(k!=='may'||id!==26)?'Saved':k==='may'&&id===26?'No sample':'Pending'}</b></div>`).join('')}
+   const schedule=past()?'':`<div class="rg-card"><div class="rg-row"><h2>Monsoon ${year}</h2><button data-r="versions" class="rg-link">Issues ${I('right',15)}</button></div>
+    ${[[null,dateLabel(firstIssue()),splitIssue()?'Reconstruction':'Initial outlook'],['april','1 Apr '+year,'Revision'],['may','1 May '+year,'Final · R5.3']].map(([k,d,t])=>`<div class="rg-model"><span>${d} · ${t}</span><b>${!k||records.some(r=>r.year===year&&r.kind===k)&&(k!=='may'||id!==26)?'Saved':k==='may'&&id===26?'No sample':'Pending'}</b></div>`).join('')}
     <small>${E(missing())}</small><small role="status" id="rgNotice">${E(warning)}</small></div>`;
    if(!canReview())return schedule;
    return schedule+`<div class="rg-card"><div class="rg-row"><h2>Monsoon record</h2><span>R5.3</span></div>
-    <p>${past()?'Compare the 1 May forecast with measured and gridded rainfall.':'The original six-region benchmark is preserved separately from the new calendar boundaries.'}</p>
+    <p>${past()?'Compare the 1 May forecast with measured and gridded rainfall.':'Review the original six-region benchmark and the province as a whole.'}</p>
     <button class="rg-main" data-r="year">${past()?'Change forecast year':'Review 2012–2026 forecasts'} ${I('right',16)}</button>
-    ${past()?'<button class="rg-link" data-r="current">Return to 2027 outlook '+I('arrow',16)+'</button>':''}
+    ${past()?'<button class="rg-link" data-r="current">Return to '+available()[0]+' outlook '+I('arrow',16)+'</button>':''}
     <details class="rg-fold" id="rgSkill"><summary>Historical accuracy ${I('down',17)}</summary><div></div></details>
     </div>`;
   }
@@ -353,7 +368,7 @@ const RegionalSeason=(()=>{
   function versions(){
    const m=monsoon(period)||isMonth(period)&&hasMonth(period)?period:15;
    const list=choices(m).slice().reverse();
-   const initial=sw('initial',!active(m),(monsoon(m)?titleOf(null):'Regional outlook')+'<small>7 Dec 2026</small>');
+   const initial=sw('initial',!active(m),(monsoon(m)||splitIssue()?titleOf(null):'Regional outlook')+'<small>'+dateLabel(firstIssue())+'</small>');
    modal('Saved issues · '+year,`<div class="rg-list">${list.map((r,i)=>sw('row'+i,active(m)===r,titleOf(r)+'<small>'+dateLabel(r.issued)+'</small>')).join('')}${initial}</div>
     <p>Each issue keeps its own data cutoff. The early calendar uses NMME and historical rainfall. The May final needs a separate R5.3 calculation.</p>${sw('updates',false,'Monthly updates')}`,v=>{
     dismiss();if(v==='updates')return update();
@@ -361,13 +376,25 @@ const RegionalSeason=(()=>{
    });
   }
   async function receive(m,signal){
-   const res=await fetch('/net/nmme?issue='+key(m)+'&model=NMME&variable=prate',{signal,cache:'no-store'});
+   const targetYear=year;
+   const res=await fetch('/net/nmme?issue='+key(m,targetYear)+'&model=NMME&variable=prate',{signal,cache:'no-store'});
    if(!res.ok)throw Error('Unavailable');
    const data=await res.arrayBuffer();
-   const entry=await Ix.fromGrid(data,m,areas,grid);
-   if(closed||signal.aborted)return;
+   const entry=await Ix.fromGrid(data,m,areas,grid,false,targetYear);
+   if(closed||signal.aborted||year!==targetYear)return;
    record(entry,true);
    return entry;
+  }
+  // The shared feed is small. If it misses a released cycle, try NOAA once a day.
+  async function latest(){
+   if(closed||past()||navigator.onLine===false||navigator.connection?.saveData)return false;
+   const now=Ix.today(),m=Number(now.slice(5,7))%12+1;
+   if(key(m,year)!==now.replaceAll('-','').slice(0,6)||hasMonth(m)||Number(now.slice(8))<6)return false;
+   const tag='swdCheck.'+key(m,year);
+   if(get(tag)===now)return false;
+   save(tag,now);
+   const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),45000);
+   try{return Boolean(await receive(m,ctl.signal))}catch{return false}finally{clearTimeout(timer)}
   }
   async function sync(force=false){
    if(!areas||closed||syncing||!force&&Date.now()-lastCheck<6*3600000)return;
@@ -380,7 +407,7 @@ const RegionalSeason=(()=>{
     if(!res.ok)throw Error();
     const feed=await res.json();
     if(closed)return;
-    if(feed.schema!==1||!Array.isArray(feed.records)||feed.records.length>64)throw Error();
+    if(feed.schema!==1||!Array.isArray(feed.records)||feed.records.length>200)throw Error();
     warning='';
     for(const r of feed.records){
      try{changed=record(r,true)||changed}catch{warning='An invalid bulletin was skipped. Earlier issues are unchanged.'}
@@ -388,16 +415,21 @@ const RegionalSeason=(()=>{
    }catch{warning='Update feed unavailable. Showing saved issues.'}
    finally{clearTimeout(timer);syncing=false}
    if(closed||past())return;
-   if(changed&&chosen===null)draw();
+   if(!force&&!changed&&await latest())changed=true;
+   if(closed||past())return;
+   if(changed&&chosen===null){
+    if(available()[0]>year&&period===15&&document.getElementById('overlay').hidden)setYear(available()[0]);
+    draw();
+   }
    const notice=root.querySelector('#rgNotice');if(notice)notice.textContent=warning;
   }
   function update(){
    if(!areas)return start();
-   if(past())return modal('Archived forecast','<p>R5.3 preserves the 1 May issue. Switch to the 2027 calendar for monthly updates.</p>'+sw('current',false,'2027 outlook'),()=>{dismiss();action('current')});
+   if(past())return modal('Archived forecast','<p>R5.3 preserves the 1 May issue. Switch to the latest calendar for monthly updates.</p>'+sw('current',false,available()[0]+' outlook'),()=>{dismiss();action('current')});
    const iso=Ix.today().slice(0,7).replace('-','');
-   const saved=records.filter(r=>r.kind==='month').slice().reverse();
-   modal('Monthly updates',`<p>Check the preceding NMME cycle for a 2027 month. Downloads use about 3 MB. New entries keep the original calendar and all earlier issues.</p>
-    <div class="rg-years">${mk(12,j=>`<button data-r="${j+1}" ${iso<key(j+1)?'disabled':''}>${M[j+1]}</button>`).join('')}</div>
+   const saved=records.filter(r=>r.year===year&&r.kind==='month').slice().reverse();
+   modal('Monthly updates',`<p>Check the preceding NMME cycle for a ${year} month. Downloads use about 3 MB. New entries keep the original calendar and all earlier issues.</p>
+    <div class="rg-years">${mk(12,j=>`<button data-r="${j+1}" ${iso<key(j+1,year)?'disabled':''}>${M[j+1]}</button>`).join('')}</div>
     <small role="status" id="rgStatus"></small>
     ${sw('check',false,'Check shared issues')}
     ${saved.length?'<p>Saved monthly updates</p><div class="rg-list">'+saved.map((r,i)=>sw('saved'+i,false,M[r.m]+'<small>'+dateLabel(r.issued)+'</small>')).join('')+'</div>':''}
@@ -408,26 +440,26 @@ const RegionalSeason=(()=>{
      }
      if(v==='check'){status.textContent='Checking…';await sync(true);if(status.isConnected)status.textContent=warning||'Shared issues checked. Reopen the list to see new entries.';return}
      const m=+v;
-     if(m<1||m>12||iso<key(m)||controller)return;
+     if(m<1||m>12||iso<key(m,year)||controller)return;
      const ctl=controller=new AbortController(),timer=setTimeout(()=>ctl.abort(),45000);
      status.textContent='Checking '+M[m]+'…';
      try{
       const entry=await receive(m,ctl.signal);
       if(closed||!entry||!status.isConnected||document.getElementById('overlay').hidden)return;
       period=m;chosen=Ix.uid(entry);dismiss();draw();move();
-     }catch(e){status.textContent='No valid NMME grid for '+key(m)+'. The saved outlook is unchanged.'}
+     }catch(e){status.textContent='No valid NMME grid for '+key(m,year)+'. The saved outlook is unchanged.'}
      finally{clearTimeout(timer);controller=null}
     });
   }
   function publish(kind){
    const f=reading(period),h=past(),title=(isMonth(period)?M[period]:M[period]+' · '+range(period))+' '+year;
    const method=stamp(f);
-   const intro=`${h?'':'Top category · '}${f.cls}   /   ${mm(f.mm)} forecast   /   ${mm(f.target)} ${h?'verified':'normal'}`;
+   const intro=`${h||f.final?'':'Top category · '}${f.cls}   /   ${mm(f.mm)} forecast   /   ${mm(f.target)} ${h?'verified':'normal'}`;
    const totals=monthList(period).map(m=>{
     const q=reading(m);return [M[m],num(q.mm),num(q.target),q.cls];
    });
-   const head=['Month','Forecast',h?'Actual':'Normal',h?'Category':'Top category'];
-   const note=basis(f)+'. '+(h?`R5.3 historical simulation. ${f.phase} branch. ${srcName(source)} verification. Missing reports are shown with a dash.`:
+   const head=['Month','Forecast',h?'Actual':'Normal',h||f.final?'Category':'Top category'];
+   const note=basis(f)+'. '+(h&&id===2?'Original Eastern sample before the Central split. ':'')+(f.revised?'Other rows retain the initial calendar. ':'')+(h?`R5.3 historical simulation. ${f.phase} branch. ${srcName(source)} verification. Missing reports are shown with a dash.`:
     f.final?`R5.3 · ${f.phase} branch. Central remains inside the original Eastern footprint. Rainfall can vary locally.`:
     (f.revised?'Rainfall-only revision. ': ('Category weights · '+percent(f.p).map((n,i)=>labels[i]+' '+n+'%').join('  /  ')+'. '))+
     f.watch+' Period and monthly totals are estimated independently. ')+(h?'':missing());
@@ -469,7 +501,7 @@ const RegionalSeason=(()=>{
    if(v==='basis')return selectBasis();
    if(v==='src')return selectSource();
    if(v.startsWith('src-')){source=v.slice(4);draw();move();return}
-   if(v==='current'){year=2027;change(15);return}
+   if(v==='current'){setYear(available()[0]);change(15);return}
 
    if(['copy','png','pdf'].includes(v))return publish(v);
    if(v==='reload')return start();
@@ -480,7 +512,7 @@ const RegionalSeason=(()=>{
    try{
     const [original,extra,issues,observations,patch,bundled]=await archive();if(closed)return;
     const district=Ix.geometry(original,extra,patch);
-    originalEast=original[2];areas=district.areas;temps=district.temperature;province=patch.province;
+    originalEast=original[2];areas=baseAreas=district.areas;temps=district.temperature;province=patch.province;
     book=issues;obs=observations;if(id===0)source='gpcc';
     for(const r of bundled.records)record(r);
     try{
@@ -488,7 +520,7 @@ const RegionalSeason=(()=>{
       try{record(get(k.slice(4)))}catch{warning='An unreadable saved issue was skipped.'}
      }
     }catch{warning='Device storage is unavailable.'}
-    draw();sync();
+    setYear(available()[0]);draw();sync();
    }catch(error){
     if(!closed){console.error('Regional archive',error);root.innerHTML='<div class="rg-card"><h2>Seasonal forecast</h2><p>The saved regional data could not be opened.</p><button data-r="reload">Reload forecast</button></div>'}
    }
@@ -499,7 +531,7 @@ const RegionalSeason=(()=>{
    wake:()=>sync(),pause:()=>{},
    exitFull(){
     if(isMonth(period)){change(group(period));return true}
-    if(past()){year=2027;change(15);return true}
+    if(past()){setYear(available()[0]);change(15);return true}
     return false;
    },
    close(){closed=true;controller?.abort();root.onclick=null;root.innerHTML=''}

@@ -60,8 +60,8 @@ with sync_playwright()as driver:
    click('src');modal('src-chirps');assert 'CHIRPS' in body()
    click('basis');modal('common');assert 'Shared forecast' in body()
    click('7');assert 'July' in body();fit()
-   click('#choose');modal('area0');click('15');click('#rgSkill summary');assert '12/15' in body()
-   click('basis');modal('own');click('#rgSkill summary');assert '13/15' in body();fit()
+   click('#choose');modal('area0');click('15');click('#rgSkill summary');page.locator('#rgSkill').get_by_text('Season 12/15',exact=False).wait_for()
+   click('basis');modal('own');click('#rgSkill summary');page.locator('#rgSkill').get_by_text('Season 13/15',exact=False).wait_for();fit()
    click('current');click('seasons');modal('13');assert 'Winter' in body()
    click('months');modal('12');assert 'December' in body()
    if width==393:
@@ -70,7 +70,7 @@ with sync_playwright()as driver:
     for k in [0,2,1,24,4,25,5,26]:
      click('#choose');modal('area'+str(k));fit()
     click('months');modal('1');assert 'January rainfall update' in body()
-    click('versions');modal('initial');assert 'Regional outlook' in body()
+    click('versions');modal('initial');assert 'Reconstructed outlook' in body()
     click('#refresh');assert page.locator('#sheetbody [data-r="4"]').is_disabled()
     modal('1');page.wait_for_selector('#overlay',state='hidden')
     assert 'January rainfall update' in body()
