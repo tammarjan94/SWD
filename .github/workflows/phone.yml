@@ -1,0 +1,54 @@
+name: SWD Android automatic updates
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'phone/app/**'
+      - 'phone/build.sh'
+      - 'phone/qa/**'
+      - 'phone/release/*.apk'
+      - '.github/workflows/phone.yml'
+permissions:
+  contents: read
+concurrency:
+  group: swd-android-smoke
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Build SWD with a different starting release to exercise live updates
+        run: |
+          npm ci --ignore-scripts --no-fund --no-audit
+          npm run build
+          printf '\n// QA only. Simulates a previous release.\n' >> phone/phone.js
+          python3 phone/pack.py
+          python3 android/tools/setup-android.py
+          bash phone/build.sh
+          bt=android/.android/android-14
+          keytool -genkeypair -alias test -keystore "$RUNNER_TEMP/test.p12" -storepass android -keyalg RSA -keysize 2048 -validity 1 -dname "CN=Disposable Emulator Test"
+          "$bt/apksigner" sign --ks "$RUNNER_TEMP/test.p12" --ks-pass pass:android --out "$RUNNER_TEMP/seed.apk" phone/out/*-unsigned.apk
+          rm "$RUNNER_TEMP/test.p12"
+      - name: Start a clean Android 14 device and test updates
+        run: |
+          set -euo pipefail
+          tools="$ANDROID_HOME/cmdline-tools/latest/bin"
+          image='system-images;android-34;google_apis;x86_64'
+          if [[ ! -w /dev/kvm ]]; then sudo setfacl -m "u:$(id -un):rw" /dev/kvm; fi
+          "$tools/sdkmanager" --install "emulator" "platform-tools" "$image" > "$RUNNER_TEMP/sdk.log" || { tail "$RUNNER_TEMP/sdk.log"; exit 1; }
+          echo no | "$tools/avdmanager" create avd --force -n swd -k "$image" -d pixel_5
+          adb start-server
+          "$ANDROID_HOME/emulator/emulator" -avd swd -no-window -noaudio -no-snapshot -no-boot-anim -gpu swiftshader_indirect -memory 2560 > "$RUNNER_TEMP/boot.log" 2>&1 &
+          trap 'adb emu kill || true; tail -20 "$RUNNER_TEMP/boot.log"' EXIT
+          timeout 150 adb wait-for-device
+          timeout 210 bash -c 'until [[ $(adb shell getprop sys.boot_completed | tr -d "\r") == 1 ]]; do sleep 2; done'
+          bash phone/qa/device.sh

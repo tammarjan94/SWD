@@ -1,0 +1,12 @@
+<resources>
+  <style name="SWD" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:fontFamily">sans</item>
+    <item name="android:colorAccent">#007365</item>
+    <item name="android:statusBarColor">#f4f8fb</item>
+    <item name="android:navigationBarColor">#102E44</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:windowBackground">#f4f8fb</item>
+    <item name="android:windowActionModeOverlay">true</item>
+  </style>
+  <color name="paper">#F4F8FB</color>
+</resources>

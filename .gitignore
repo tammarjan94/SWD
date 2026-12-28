@@ -11,3 +11,6 @@ android/out/
 /node_modules/
 .env*
 /.swd-archive/
+
+/phone/out/
+*.pfx
