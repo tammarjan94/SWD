@@ -1,0 +1,4 @@
+390 first view
+390 passed offline, all areas, navigation, score panels, CSV, import and layout
+1360 first view
+1360 passed offline, all areas, navigation, score panels, CSV, import and layout

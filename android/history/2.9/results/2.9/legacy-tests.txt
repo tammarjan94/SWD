@@ -1,0 +1,2 @@
+PASS all 432 case views, 13176 PKT point-days, region, point, change and day filters. Widths 320 to 1040 px.
+PASS 18-row local batch, duplicate rejection, incomplete ERA5 totals and clear.

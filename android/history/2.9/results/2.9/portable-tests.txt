@@ -1,0 +1,4 @@
+PASS portable edition, offline by default, all eight pages and three modes, no network requests
+PASS offline CSV download and import of all 18 untouched unverified records into Monsoon.
+PASS offline NOAA and ERSST file validation and 18-site comparison with the locked June 2025 forecast
+PASS online switch with intercepted provider requests and network failure

@@ -1,0 +1,4 @@
+{'NMMEprate': 36, 'NMMEtmp2m': 36, 'CFSv2prate': 36}
+PASS exact PKT dates, daily values and units. 2024 controls 72/72 ERA5, 72/72 GPCP and 18/18 June CHIRPS within 0.001 mm.
+PASS 144 new point-months with CHIRPS and GPCP. ERA5 daily records 4392
+PASS all compact field and observation samples match archived files, including 18 additional ERA5 coordinates.

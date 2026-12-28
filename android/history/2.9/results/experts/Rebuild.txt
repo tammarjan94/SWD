@@ -1,0 +1,71 @@
+Forecasts 432 from five past-only fits, before scoring
+ period region               model   n  gauges  hits  full  mm_MAE  chirp  chirps  gpcc
+   2024    All      Ghulam Murtaza  64    45.0  20.0  13.0  129.73     30      41  27.0
+   2024    All        Median of 36  64    45.0  17.0  12.0   83.15     33      33  27.0
+   2024    All     Median of three  64    45.0  24.0  17.0   79.28     32      39  36.0
+   2024    All        Model median  64    45.0  13.0  12.0   95.43     24      20  12.0
+   2024    All            NMME May  64    45.0  19.0  14.0   88.96     19      21  18.0
+   2024    All              Normal  64    45.0   3.0   3.0   93.20     23      19  13.0
+   2024    All      Published mean  64    45.0  21.0  15.0   84.14     33      37  31.0
+   2024    All          Umair Dero  64    45.0  25.0  18.0   78.21     22      29  30.0
+   2024    All Umar Muhammad Tariq  64    45.0  22.0  15.0   79.59     33      35  35.0
+2021-26    All        Model median 384     NaN   NaN   NaN     NaN    131     126   NaN
+2021-26    All            NMME May 384     NaN   NaN   NaN     NaN    138     137   NaN
+2021-26    All              Normal 384     NaN   NaN   NaN     NaN     83      79   NaN
+Agreement counts, classified, median hits, any hit
+          region  ground  gauge_hit any_correct
+distinct                                       
+1             22      20       15.0          15
+2             31      19        7.0          11
+3             11       6        2.0           4
+     period   group  key model   n  need90  hits  accuracy  brier    rps     mae  dry  dry_n  near  near_n  wet  wet_n  wet_misses  false_wet  opposite  chirps  gpcp  recovered  lost  shared_fixed  shared_total
+Development overall JJAS    27 288     260   129     44.79 0.6478 0.4280 41.2757   29     84    47      87   53    117          64         47        40     126   128          0     0             0           113
+Development overall JJAS    28 288     260   148     51.39 0.6112 0.3947 38.9196   52     84    36      87   60    117          57         45        33     134   132         40    21             0           113
+Development overall JJAS    29 288     260   149     51.74 0.6045 0.3869 38.3105   40     84    42      87   67    117          50         52        29     150   145         28     8             0           113
+Development overall JJAS   raw 288     260   120     41.67 0.6661 0.4491 42.4476   22     84    27      87   71    117          46         87        69     129   127         41    50            24           113
+Development overall JJAS   291 288     260   137     47.57 0.6339 0.4168 40.7520   31     84    44      87   62    117          55         52        37     130   127         13     5             0           113
+     Replay overall JJAS    27 144     130    76     52.78 0.5996 0.3775 29.6956   32     45    26      53   18     46          28         18        13      54    49          0     0             0            58
+     Replay overall JJAS    28 144     130    69     47.92 0.5870 0.3625 26.5323   37     45    16      53   16     46          30         15        23      50    39          9    16             0            58
+     Replay overall JJAS    29 144     130    74     51.39 0.5855 0.3619 26.6791   35     45    18      53   21     46          25         22        16      55    48          7     9             0            58
+     Replay overall JJAS   raw 144     130    80     55.56 0.6125 0.3838 29.2424   35     45    13      53   32     46          14         29        17      68    55         22    18            13            58
+     Replay overall JJAS   291 144     130    73     50.69 0.5912 0.3685 28.5485   34     45    20      53   19     46          27         21        17      53    47          4     7             0            58
+        All overall JJAS    27 432     389   205     47.45 0.6317 0.4112 37.4157   61    129    73     140   71    163          92         65        53     180   177          0     0             0           171
+        All overall JJAS    28 432     389   217     50.23 0.6031 0.3840 34.7905   89    129    52     140   76    163          87         60        56     184   171         49    37             0           171
+        All overall JJAS    29 432     389   223     51.62 0.5982 0.3786 34.4333   75    129    60     140   88    163          75         74        45     205   193         35    17             0           171
+        All overall JJAS   raw 432     389   200     46.30 0.6482 0.4273 38.0459   57    129    40     140  103    163          60        116        86     197   182         63    68            37           171
+        All overall JJAS   291 432     389   210     48.61 0.6197 0.4007 36.6842   65    129    64     140   81    163          82         73        54     183   174         17    12             0           171
+        key  n  hits  recovered  lost  chirps  gpcp
+Balochistan 40    25          0     0      25    14
+         KP 40    16          1     3       4    10
+     Punjab 32    15          3     4      10     7
+      Sindh 32    17          0     0      14    16
+       2025 72    32          1     2      30    30
+       2026 72    41          3     5      23    17
+          6 36    21          1     2      20    16
+          7 36    14          0     3      10     8
+          8 36    21          2     1      14    13
+          9 36    17          1     1       9    10
+     place  target  call27  call291  obs difference
+Rawalpindi 2025-06       1        2    1       Lost
+    Lahore 2025-06       1        2    2  Recovered
+   Chitral 2025-06       0        2    1 Both wrong
+D. I. Khan 2025-06       0        2    0       Lost
+Rawalpindi 2026-07       1        0    1       Lost
+    Lahore 2026-07       1        0    1       Lost
+      Swat 2026-07       1        0    2 Both wrong
+Abbottabad 2026-07       1        0    1       Lost
+    Lahore 2026-08       1        0    0  Recovered
+      Swat 2026-08       1        0    0  Recovered
+Abbottabad 2026-08       1        0    1       Lost
+Rawalpindi 2026-09       1        0    1       Lost
+    Lahore 2026-09       1        0    0  Recovered
+      Swat 2026-09       1        0    2 Both wrong
+Abbottabad 2026-09       1        0    2 Both wrong
+     period target   n  errors_all_three  recovered  recovered_agree  remaining  remaining_agree  maximum_if_perfect_selection
+Development    All 288               113         24               15         89               22                           199
+     Replay    All 144                58         13               10         45               14                            99
+        All    All 432               171         37               25        134               36                           298
+PASS five fits reproducible with forecasts and rain histories truncated after each training year
+PASS all original dates, sites, ERA5, CHIRPS, GPCP and legacy calls retained. Checked new probabilities, Brier errors, votes, missing and misdated inputs.
+PASS 64-site common coverage, 45 class checks, 36 full checks, 2024-only human inputs. No target-month forecast used in the May season.
+PASS TMD 2.9.1 research rebuild

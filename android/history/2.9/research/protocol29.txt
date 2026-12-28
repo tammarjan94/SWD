@@ -1,0 +1,21 @@
+26 December 2026. Development used only 2018–24 labels for fitting. The 2021–24
+walk-forward outcomes guided rule selection. Of the candidates, the regional
+confirmation rule was preferred over a 152-hit fit because it preserved six
+more correct near calls, lost six fewer previous hits and cut opposite extremes.
+All 2025–26 reference outcomes were public in 2.8 and available to the developer.
+No independent temporal holdout exists in the attachment. Do not re-tune after
+scoring the fixed 2.9 predictions. Keep the main model until future validation.
+
+Before retrieving new verification cells, lock all forecast categories,
+probabilities and the nearby coordinates. Primary task remains the original
+18 Pakistan points, 4 months and exact ERA5 category. Secondary test only:
+for every anchor evaluate its unchanged probabilities against a different
+nearby grid cell using that cell's 1981–2010 thresholds. Use all 432 pairs.
+Overlapping dates and geographic correlation prevent independent validation.
+No timestamp authority is implied by these checksums.
+
+Future gate: 18 points x four months in each new, complete monsoon. Score the
+first complete batch for every target, include ties and disagreements. Report
+all gaps. Require at least 65/72 hits, better accuracy and lower unscaled
+multiclass Brier than 2.7. Replicate in a further complete year before any
+automatic promotion is considered. No upgrade is triggered by the app.

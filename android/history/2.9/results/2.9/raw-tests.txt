@@ -1,0 +1,7 @@
+Days: 13176 changed: 0
+era5_delta max 0.0 within 0.001 mm 432
+ch_delta max 5.5e-07 within 0.001 mm 432
+gpcp_delta max 0.00049982 within 0.001 mm 432
+ch classes matching 432
+gpcp classes matching 432
+Frozen labels retained. Review differences before interpreting a refreshed archive.

@@ -1,0 +1,10 @@
+results/diagnose.txt: OK
+results/oracle_ceiling.csv: OK
+results/province_month_drivers.csv: OK
+results/province_month_skill.csv: OK
+results/shared_misses_58.csv: OK
+results/three_class_weights.json: OK
+results/thresholds_era5_1981_2010.csv: OK
+results/walkforward_extra_metrics.csv: OK
+results/walkforward_predictions.csv: OK
+results/walkforward_scores.csv: OK

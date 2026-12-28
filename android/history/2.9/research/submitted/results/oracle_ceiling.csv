@@ -1,0 +1,9 @@
+ORACLE_DIAGNOSTIC,long_2001_2020,all_signals_logit,1440,664,46.1
+ORACLE_DIAGNOSTIC,development_2021_2024,all_signals_logit,288,154,53.5
+ORACLE_DIAGNOSTIC,replay_2025_2026,all_signals_logit,144,71,49.3
+ORACLE_DIAGNOSTIC,long_2001_2020,three_class_specific,1440,666,46.2
+ORACLE_DIAGNOSTIC,development_2021_2024,three_class_specific,288,161,55.9
+ORACLE_DIAGNOSTIC,replay_2025_2026,three_class_specific,144,73,50.7
+ORACLE_DIAGNOSTIC,long_2001_2020,random_forest,1440,681,47.3
+ORACLE_DIAGNOSTIC,development_2021_2024,random_forest,288,149,51.7
+ORACLE_DIAGNOSTIC,replay_2025_2026,random_forest,144,68,47.2

@@ -1,0 +1,27 @@
+TMD 2.9 Lab  |  26 December 2026
+
+Android launch remains unverified on a phone.
+
+Android SDK Build Tools 34 verified APK signatures v2 and v3 and four-byte
+alignment. Application ID pk.tmd.monsoonlab29, version code 11, minimum
+API 26, target API 34. See results/android.txt for the certificate and
+manifest. The original compiled activity remains pk.tmd.weather.Main.
+
+Installed TMD 2.8 Lab and 2.9 Lab side by side on an Android 15 AOSP x86_64
+software emulator, with Android WebView 124.0.6367.219. Installation succeeded.
+There were Android system timeouts during these runs. Launch did not reach
+a usable screen. The first log showed CrRendererMain SIGTRAP in
+libwebviewchromium.so, then aw_browser_terminator reported a renderer crash
+with code 5. The application process exited. A second launch with different
+rendering flags requested also ended in SIGTRAP in libwebviewchromium.so.
+The cause has not been isolated. These runs do not establish phone behavior.
+The source archive preserves the earlier Android 13 notes under history/2.8.
+
+Chromium checks loaded the actual scripts and data from the signed APK
+through an intercepted test origin. Archived input replay and simulated
+dates covered eight months and 144 comparisons. A separate file-based test
+opened the portable Seasonal version, imported NOAA data, checked the issue
+log and confirmed offline operation. The online toggle was tested with
+intercepted requests and failures. These runs do not establish provider
+availability, Android network bridge behavior, GPS, widgets, alerts,
+notifications or system background behavior. No personal device was used.

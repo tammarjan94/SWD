@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>TMD 2.9 Lab · Monsoon review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f4;color:#163347;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#0d2d41;color:#fff;border-bottom:4px solid #50c7b3}main,header>div,footer{max-width:1060px;margin:auto;padding:22px}
+header>div{padding-top:30px;padding-bottom:28px}header p{color:#d0e3eb;max-width:690px;margin:8px 0}
+.brand{print-color-adjust:exact;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;letter-spacing:1.35px;font-weight:750;text-transform:uppercase;color:#83e4cb;margin-bottom:18px}
+.brand strong{display:flex;align-items:center;gap:9px}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(30px,5vw,46px);font-weight:700;line-height:1.08;letter-spacing:-1.5px}h2{font-size:22px;letter-spacing:-.55px;line-height:1.21}h3{font-size:17px}
+.f{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:21px}.metrics div{background:#173e52;border:1px solid #396073;border-radius:12px;padding:14px 16px}.metrics div:first-child{background:#0f514e;border-color:#348b83}.metrics b{display:block;font-size:clamp(27px,5vw,39px);letter-spacing:-1.2px;line-height:1.1;margin:6px 0}.metrics span,.metrics small{display:block;color:#d3e6ed;font-size:14px}
+section,article,details{min-width:0;margin-bottom:16px;background:white;border:1px solid #d4e1e5;border-radius:15px;padding:20px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.two>*{min-width:0}.tag{font-size:12px;font-weight:750;color:#06786f;letter-spacing:1.15px;text-transform:uppercase;margin-bottom:6px}
+.note,small,footer{font-size:14px;color:#536a78}p.note{margin:8px 0 0}.tip{padding:13px 16px;background:#e6f5f0;border-left:4px solid #108679;border-radius:6px;margin-top:15px}.warn{background:#fff2df;border-color:#bc621a}
+button,select{font:inherit;cursor:pointer;color:inherit;font-size:14px;font-weight:630;border:1px solid #b8cdd3;background:white;border-radius:9px;min-height:43px;padding:6px 11px;max-width:100%}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #eab055;outline-offset:2px}button:hover{background:#e6f6f2}
+nav{display:flex;background:#dce8eb;border-radius:11px;padding:4px;gap:2px;margin-bottom:17px}nav button{flex:1;border-color:transparent;background:none;min-height:44px}nav [aria-pressed=true]{background:#fff;border-color:#c6d8df;box-shadow:0 2px 3px #1636480d;color:#076b64}
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:9px;align-items:end}
+select{width:100%;display:block;margin:5px 0 0;padding:8px}label{font-size:13px;font-weight:650;color:#3b5769}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 4px;text-align:right;border-bottom:1px solid #e1eaed}th{color:#4d6878;font-size:12px;font-weight:630}th:first-child,td:first-child{text-align:left;padding-left:0}td:nth-child(2){font-weight:650}#mx27 td,#mx28 td{font-weight:400}tr:last-child td{border:0}
+.up{color:#067763}.down{color:#a44517}.summary{display:flex;align-items:baseline;gap:12px;margin-top:18px;flex-wrap:wrap}.summary b{font-size:22px;line-height:1.25}.track{display:grid;grid-template-columns:82px auto 59px;gap:12px;align-items:center;font-size:14px;margin-top:12px}.track div{height:13px;border-radius:4px;background:#e1ebef;position:relative}.track div:after{content:"";position:absolute;top:-4px;bottom:-4px;left:90%;border-left:2px solid #ad5916}.track i{display:block;height:100%;border-radius:4px;background:#087e74}.track.trial i{background:#487bad}.track b{text-align:right}
+.summary .change{padding:3px 9px;background:#f1f5f6;border-radius:6px;font-size:14px;font-weight:650}
+section:target{scroll-margin:10px}.tabs{display:flex;flex-wrap:wrap;gap:5px;margin:14px 0}.tabs button{font-size:13px;min-height:38px;padding:5px 9px}.tabs .on{color:white;background:#15445e;border-color:#15445e}
+.navcase{display:grid;grid-template-columns:45px 1fr 45px;align-items:center;gap:7px;margin:13px 0}.navcase select{margin:0}.navcase button{font-size:19px}
+#case h2{margin-top:20px}.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.chart{display:flex;align-items:end;height:110px;border-bottom:1px solid #9db3bd;gap:2px;margin:10px 0 5px}
+.chart button{flex:1;display:flex;padding:0;align-items:end;min-width:0;height:100%;border:0;background:#f2f7f8;border-radius:3px 3px 0 0}.chart button i{background:#317aa7;width:100%;display:block;border-radius:3px 3px 0 0}.chart .active{background:#f9ecd5;outline:1px solid #b87222}.chart .active i{background:#bb5a22}
+.day{font-size:14px;display:flex;align-items:center;justify-content:space-between;gap:9px;margin-top:7px}.day button{min-width:43px}.casegrid{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:22px}summary{font-size:16px;font-weight:690;cursor:pointer}details[open] summary{margin-bottom:15px}a{color:#12638a}footer{padding-top:4px;padding-bottom:28px}
+[hidden]{display:none!important}
+@media(max-width:705px){main,header>div,footer{padding:15px 12px}header>div{padding-top:24px;padding-bottom:20px}.brand{font-size:11px;letter-spacing:.75px}.metrics{gap:7px}.metrics div{padding:11px 8px}.metrics span,.metrics small{font-size:12px}.metrics b{font-size:clamp(21px,6.4vw,29px)}
+article,section,details{padding:15px;margin-bottom:12px}.two,.split,.casegrid{grid-template-columns:1fr;gap:0}.casegrid{gap:15px}.filters{grid-template-columns:1fr 1fr}.split>div+div{margin-top:16px}header p{font-size:14px}th,td{padding:8px 3px;font-size:13px}th{font-size:11px}.chart{gap:1px}.summary{gap:7px}.track{grid-template-columns:70px auto 56px;gap:6px}nav button{font-size:13px;padding:5px}.smalltable table td{font-size:12px}.tag{font-size:11px}.tip{font-size:14px}}
+@media(max-width:370px){.metrics{grid-template-columns:1fr 1fr}.metrics div:last-child{grid-column:1/-1;display:flex;gap:8px;align-items:center;justify-content:space-between}.metrics div:last-child b{margin:0}.metrics small{font-size:11px}.brand span{display:none}.summary b{font-size:19px}.smalltable td{padding:7px 2px}}
+
+.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.metrics div:first-child{background:#173e52;border-color:#396073}.metrics div:last-child{background:#0f514e;border-color:#348b83}
+#overview .track{grid-template-columns:82px auto 62px}.track.v27 i{background:#28577c}.track.v28 i{background:#7690a6}.track.v29 i{background:#098278}
+#mx29 td{font-weight:400}.mxgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:12px}
+.chip{padding:5px 10px;background:#d9f3ec;border-radius:6px;color:#12685f;font-size:13px;font-weight:650}
+#population td:last-child{white-space:nowrap}.heat{width:100%;border-spacing:3px;border-collapse:separate}.heat td{border:0;padding:9px 5px;text-align:center;border-radius:5px}
+.heat td:first-child{padding-left:0;text-align:left}.heat th{text-align:center}.heat th:first-child{text-align:left}
+.heat button{border:0;padding:9px 4px;min-height:48px;font-weight:700;width:100%;font-size:15px}.heat small{color:inherit;font-size:12px;font-weight:500;display:block}
+.heat button:hover{box-shadow:inset 0 0 0 2px #ecac53}.heat td:not(:first-child){padding:0}
+#season:empty{display:none}#season{padding:12px;background:#eff5f5;margin-top:14px;border-radius:10px}
+#local{margin-top:12px}.summary .change{background:#edf3f4}
+.notice{margin:13px 0 0;font-size:14px;color:#d4e9ee}
+.tabs button{flex:1}article h2{font-size:21px}
+textarea{resize:vertical;font:13px/1.45 ui-monospace,monospace}
+a.skip{color:#85e1cf}.metrics div span{font-weight:650}.scoring{padding:14px;background:#f1f6f7;border-radius:10px;margin-bottom:18px}
+#case .smalltable td{font-weight:480}.t29{font-weight:700;color:#06796c}
+@media(max-width:740px){.mxgrid{grid-template-columns:1fr}.heat td:first-child{font-size:12px}.heat button{font-size:13px}.heat small{font-size:11px}.heat td{padding:4px 0}.heat{border-spacing:2px}.brand{margin-bottom:13px}.metrics{margin-top:17px}}
+@media(max-width:370px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.metrics div:last-child{grid-column:auto;display:block}.metrics div{padding:10px 6px}.metrics small{font-size:11px}.metrics span{font-size:11px}.metrics b,.metrics div:last-child b{font-size:19px;margin:6px 0}.track span{font-size:13px}#overview .track{grid-template-columns:60px auto 51px}.heat button{font-size:12px;padding:6px 1px}.heat td:first-child{font-size:11px}#population td,#metrics td,#local td,#season td,td{font-size:12px;padding:7px 2px}#case .smalltable td{font-size:11px}section,article,details{padding:12px}.tag{letter-spacing:.8px}.summary{margin-top:12px}.filters{gap:7px}select{font-size:13px;padding:4px}}
+</style></head>
+<body><header><div><div class="brand"><strong><svg width="36" height="28" viewBox="0 0 36 28" aria-hidden="true"><path d="M7 17H29A6 6 0 0 0 27 5A10 10 0 0 0 9 7A5 5 0 0 0 7 17" fill="#e1f6fa"/><path d="M12 14L7 24M21 14L16 24M29 14L24 24" stroke="#61d6c3" stroke-width="3" stroke-linecap="round"/></svg>TMD 2.9 Lab · Pakistan</strong><span>26 Dec 2026</span></div>
+<h1>Monsoon rainfall, one month ahead</h1>
+<p>June–September 2025–26 · 18 Pakistan locations · 144 forecasts</p>
+<div class="metrics"><div><span>2.7 main</span><b>52.8%</b><small>76 of 144 correct</small></div><div><span>2.8 trial</span><b>47.9%</b><small>69 of 144 correct</small></div><div><span>2.9 trial</span><b>51.4%</b><small>74 of 144 correct</small></div></div>
+<p class="notice">The 90% target requires 130 hits. The 2.9 trial fell 56 short. The 2.7 model still supplies the main forecast.</p>
+</div></header>
+<main>
+<div class="f"><div class="tag">Explore the results</div><small><a href="#localLog" id="jump">Check a saved month ↓</a></small></div>
+<nav><button id="test" aria-pressed="true">2025–26 · Replay</button><button id="dev" aria-pressed="false">2021–24 · Development</button></nav>
+<section><div class="filters"><label>Region<select id="region"></select></label><label>Point<select id="point"></select></label><label>Target month<select id="month"></select></label><button id="reset">Reset filters</button></div>
+<div id="overview" aria-live="polite"></div></section>
+<div class="two"><article><div class="tag">ERA5 · Primary score</div><h2>Correct categories</h2>
+<div class="tabs" id="tabs"><button data-group="region" class="on">Region</button><button data-group="month">Month</button><button data-group="year">Year</button><button data-group="obs">Class</button><button data-group="place">Point</button></div>
+<div id="population"></div><p class="note">Net change compares 2.9 with 2.7. Every forecast counts, including ties and disagreements between grids.</p></article>
+<article><div class="tag">Forecast errors</div><h2>What did each model miss?</h2><div id="metrics"></div><p class="note">Wet means above normal. Opposite extremes are wet calls for dry months or dry calls for wet months. Lower Brier scores indicate better probability forecasts.</p></article></div>
+<section><div class="f"><div><div class="tag">All four regions · selected years</div><h2>Where was 2.9 most accurate?</h2></div><span class="chip" id="mapYears"></span></div>
+<p class="note">Each cell shows 2.9 hits and the change in hits from 2.7. Select a cell to filter the results and cases by region and month.</p><div id="matrix"></div></section>
+<details id="moreTrials"><summary>New tests with ensemble and MJO data</summary>
+<p id="trialSummary" class="tip"></p>
+<div id="trialGrid"></div>
+<p class="note">Filters above apply here too. The first three lines are the existing TMD versions. Lower Brier means smaller probability errors. A fallback uses the fixed local 1981–2010 frequencies when an NMME grid is blank.</p>
+<p class="note">The CFSv2 pilot uses individual rainfall forecasts with a shorter history. It has no moisture flux input. The full C3S member study is pending. The MJO test adds 14 days of historical BoM circulation indices to the submitted three-class model. The case explorer below also shows the new calls.</p>
+<p class="note">In the separate 2001–20 test, adding MJO increased hits from 510 to 520 of 1,440. The fixed local frequencies gave 575. This period overlaps the reference years through 2010.</p>
+</details>
+<details id="confusions"><summary>Which categories were confused?</summary>
+<p class="note">Rows show the ERA5 class. Columns show the forecast. Green numbers count correct calls.</p>
+<div class="mxgrid"><div><h3>2.7 main</h3><div id="mx27"></div></div><div><h3>2.8 trial</h3><div id="mx28"></div></div><div><h3>2.9 trial</h3><div id="mx29"></div></div></div>
+<p class="tip" id="nearReview"></p><div style="margin-top:20px" id="perclass"></div></details>
+<section><div class="tag">Satellite and gauge comparisons</div><h2>Do other rainfall estimates agree?</h2><div class="split"><div id="products"></div><div><p class="note" id="agreement"></p><p class="note">CHIRPS v3 and GPCP each use local thresholds from their own grid. These checks never change a forecast or remove a case.</p></div></div></section>
+<details id="nearby"><summary>How well do the same forecasts work nearby?</summary>
+<p>We locked the forecasts and 18 additional coordinates before fetching rainfall at those cells. Each coordinate sits half a degree from a research point inside its nearest-site area. The forecasts stayed fixed. The ERA5 thresholds were recalculated at each new location.</p>
+<div id="offset"></div><p class="note">The selection follows the filters above. These locations share weather and dates with the main study. This is a spatial check. We keep it separate from the primary score.</p>
+<p class="note">One June 2021 cell near Karachi recorded exactly the upper cutoff of 1.1 mm. Exact arithmetic places it in near normal. The original floating-point calculation marked it above normal. The correction reduces the 2.7 and 2.9 development scores here by one each. No original-site or 2025–26 score changed.</p></details>
+<section id="shared"><div class="tag">Shared errors · ERA5</div><h2>Could switching models reach 90%?</h2>
+<p id="ceiling"></p><p id="common" class="note"></p>
+<p class="note">This calculation uses the answers after the event. It only describes the three existing category choices. A new method can make a different prediction.</p>
+<button id="inspectMisses" type="button">See shared misses</button></section>
+<section id="cases"><div class="f"><div class="tag">Case explorer</div><small id="position"></small></div><h2>Inspect a forecast</h2>
+<div class="two" style="gap:10px"><label>Compare 2.9 with<select id="against"><option value="27">2.7 main</option><option value="28">2.8 trial</option></select></label>
+<label>Filter by outcome<select id="which"></select></label></div>
+<div class="navcase"><button id="prev" aria-label="Previous case">←</button><select id="selected" aria-label="Selected case"></select><button id="next" aria-label="Next case">→</button></div><div id="case"></div></section>
+<details id="localLog"><summary>Check saved months from TMD Lab</summary>
+<p>In Seasonal → Review, open a saved month and tap Copy 18 rows as CSV. Add the June, July, August and September batches one at a time. A later verification can fill gaps in the same forecast. Paste either 2.9 or legacy 2.8 data.</p>
+<p class="note">This page checks the format but cannot authenticate pasted values. Data stay in memory until you clear or reload this page. They never enter the historical scores.</p>
+<label for="paste">Forecast batch</label>
+<textarea id="paste" spellcheck="false" autocomplete="off" maxlength="12000" style="width:100%;height:110px;border:1px solid #abbdc6;border-radius:8px;padding:10px;display:block;margin:7px 0 12px"></textarea>
+<button id="verify" type="button">Read month</button> <button id="clear" type="button">Clear all</button>
+<div id="season"></div><div id="local" aria-live="polite"></div></details>
+<details id="method"><summary>How the forecast and tests work</summary>
+<h3>One decision per location and month</h3><p>June through September at 18 Pakistan points. Issued the preceding calendar month, sometimes fewer than 30 days ahead. All three methods share ERA5 thresholds based on 1981–2010 at that point and month. Both boundaries count as near normal. The first highest probability wins. The expected rainfall amount can fall in another category.</p>
+<h3>Three class models</h3><p>2.9 starts from 2.7. The below-normal model estimates deficits, the near-normal model checks signal strength and disagreement, and the above-normal model considers excess rain and support from both basins. Each has separate fitted coefficients. Local and regional NOAA forecasts enter the calculations. When the northern plains oppose the combined signal, 2.9 keeps the original probabilities. A near-normal lead requires consistent evidence to change.</p>
+<h3>What the results mean</h3><p>Each development year uses a fit from 2018 to the end of the previous year. The 2021–24 cases guided model selection. Earlier 2.7 forecasts come from the original archive because its old evaluation forest was unavailable. Both recent years use the fit ending in 2024. The eight target months in 2025–26 had already been reviewed during 2.8 development. These scores cannot establish future performance. Nearby sites can share storms and historical data can be revised.</p>
+<p>All daily ERA5 values and both satellite-derived categories were checked again for the original 432 cases. The Brier score is the average sum of squared errors across the three class probabilities. Mean absolute error uses millimetres. The app keeps a separate log for future seasons. No score changes the main forecast automatically.</p>
+<h3>Sources</h3><p>TMD 2.8 archive, <a href="https://open-meteo.com/en/docs/historical-weather-api">Open-Meteo / Copernicus ERA5</a> (CC BY 4.0, Asia/Karachi days), <a href="https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/">NOAA CPC model issues</a>, <a href="https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/ascii/">NOAA ERSST v5</a>, <a href="https://www.chc.ucsb.edu/data/chirps3">UCSB CHIRPS v3</a> and <a href="https://psl.noaa.gov/data/gridded/data.gpcp.html">GPCP via NOAA PSL</a>, Boulder, Colorado, USA. Contains modified Copernicus Climate Change Service information from 2026. The European Commission and ECMWF are not responsible for use of this information.</p></details>
+</main><footer>Offline review · TMD 2.9 Lab · 432 forecasts across six monsoons. Use official weather warnings for safety decisions.</footer>
+<script>
+'use strict';
+const data=/*REPLACE*/;
+const $=id=>document.getElementById(id),put=(id,s)=>$(id).innerHTML=s;
+const cat=['Below','Near','Above'],months={6:'June',7:'July',8:'August',9:'September'};
+const pct=x=>(x*100).toFixed(1)+'%',fmt=(x,d=1)=>x.toFixed(d),mm=x=>fmt(x)+' mm',signed=x=>(x>0?'+':'')+fmt(x);
+const date=t=>months[+t.slice(-2)]+' '+t.slice(0,4);
+const count=(a,fn)=>a.filter(fn).length,avg=(a,fn)=>a.reduce((s,x)=>s+fn(x),0)/a.length;
+const hits=(a,k,y='obs')=>count(a,x=>x['call'+k]===x[y]);
+const diff=n=>'<b class="'+(n>0?'up':n<0?'down':'')+'">'+(n>0?'+':'')+n+'</b>';
+function table(t,a){return '<table><thead><tr>'+t.map(q=>'<th>'+q+'</th>').join('')+'</tr></thead><tbody>'+a.map(row=>'<tr>'+row.map(q=>'<td>'+q+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function options(id,vals,all=''){
+ const n=$(id),old=n.value;n.replaceChildren();
+ if(all)n.add(new Option(all,''));
+ vals.forEach(([v,label])=>n.add(new Option(label,v)));
+ if([...n.options].some(q=>q.value===old))n.value=old;
+}
+const unique=(a,name)=>[...new Set(a.map(x=>x[name]))];
+const versions=['27','28','29'];
+const extraNames=['NMME direct','NMME fitted','CFSv2 pilot','Three-class','With MJO'];
+function trials(a){
+ const n=a.length;
+ const rows=versions.map(k=>['2.'+k[1],hits(a,k),fmt(avg(a,r=>r['brier'+k]),3),'—']);
+ extraNames.forEach((name,i)=>rows.push([name,count(a,r=>r.extra[i][0]===r.obs),fmt(avg(a,r=>r.extra[i][1]),3),count(a,r=>!!r.extra[i][2])]));
+ put('trialGrid',table(['Model','Hits','Brier','Fallback'],rows));
+ $('trialSummary').textContent=n+' forecasts per model. The target requires '+Math.ceil(.9*n)+' correct calls. TMD 2.7 remains the main forecast.';
+}
+const missedByAll=x=>versions.every(k=>x['call'+k]!==x.obs);
+const agreeOnObservation=x=>x.obs===x.ch&&x.obs===x.gpcp;
+const triplet=fn=>versions.map(fn);
+const scores=a=>triplet(k=>hits(a,k));
+let split='Replay',group='region',a=[],b=[],idx=0;
+const active=r=>r.period===split;
+const outcome=r=>r['change_vs_'+$('against').value];
+options('region',unique(data,'region').map(r=>[r,r]),'All four regions');
+options('month',Object.entries(months),'June–September');
+function refresh(){
+ const study=data.filter(active);
+ const frame=study.filter(x=>!$('region').value||x.region===$('region').value);
+ options('point',unique(frame,'place').map(p=>[p,p]),'All '+unique(frame,'site').length+' points');
+ a=frame.filter(x=>(!$('point').value||x.place===$('point').value)&&(!$('month').value||x.month===+$('month').value));
+ const n=a.length,base=hits(a,'27'),trial=hits(a,'29'),delta=trial-base;
+ const bar=k=>'<div class="track v'+k+'"><span>2.'+k[1]+' · '+hits(a,k)+'</span><div><i style="width:'+100*hits(a,k)/n+'%"></i></div><b>'+pct(hits(a,k)/n)+'</b></div>';
+ put('overview','<div class="summary"><b>'+n+' cases</b><small>'+unique(a,'target').length+' target months</small><span class="change">'+diff(delta)+' net correct vs 2.7</span></div>'+
+ triplet(bar).join('')+'<p class="note">The amber line marks 90% · '+Math.ceil(.9*n)+' correct required in this selection.</p>'+
+ '<div class="tip'+(split==='Development'?' warn':'')+'">Compared with 2.7, the 2.9 trial recovered <b>'+count(a,x=>x.change_vs_27==='Recovered')+'</b> misses and lost <b>'+count(a,x=>x.change_vs_27==='Lost')+'</b> correct calls. '+
+ (split==='Development'?'These years helped shape the model.':'These outcomes were already known when 2.9 was developed. A future season is needed for a blind test.')+'</div>');
+ trials(a);
+ const shared=a.filter(missedByAll),any=n-shared.length;
+ put('ceiling','At least one model picked the right category in <b>'+any+' of '+n+' cases ('+pct(any/n)+')</b>. Even a perfect choice among those three calls would '+(any<Math.ceil(.9*n)?'fall '+(Math.ceil(.9*n)-any)+' short of the target.':'meet the target in this selection.'));
+ put('common','All three missed '+shared.length+'. Of those misses, ERA5, CHIRPS and GPCP agreed on the observed category in '+count(shared,agreeOnObservation)+'.');
+ $('inspectMisses').hidden=!shared.length;
+ const metric=(label,fn)=>[label,...triplet(fn)];
+ put('metrics',table(['Measure','2.7','2.8','2.9'],[
+ metric('Abs. error (mm)',k=>fmt(avg(a,r=>r['mae'+k]),2)),metric('Brier score',k=>fmt(avg(a,r=>r['brier'+k]),4)),
+ metric('Wet misses',k=>count(a,r=>r.obs===2&&r['call'+k]!==2)),
+ metric('Wet false alarms',k=>count(a,r=>r.obs!==2&&r['call'+k]===2)),
+ metric('Opposite extremes',k=>count(a,r=>Math.abs(r.obs-r['call'+k])===2)),
+ metric('Wet called dry',k=>count(a,r=>r.obs===2&&r['call'+k]===0)),
+ metric('Near correct',k=>count(a,r=>r.obs===1&&r['call'+k]===1)+' / '+count(a,r=>r.obs===1))
+ ]));
+ put('products',table(['Grid','2.7','2.8','2.9','Cases'],[['ERA5','obs'],['CHIRPS v3','ch'],['GPCP','gpcp']].map(([s,y])=>[s,...triplet(k=>hits(a,k,y)),n])));
+ for(const k of versions){
+   put('mx'+k,table(['ERA5',...cat],cat.map((key,i)=>[key,...cat.map((_,j)=>{
+      const total=count(a,r=>r.obs===i&&r['call'+k]===j);
+      return i===j?'<b class="up">'+total+'</b>':String(total)
+   })])))
+ }
+ const balance=(z,key)=>count(z,r=>r.change_vs_27===key);
+ const q=a.filter(r=>r.obs===1),q1=balance(q,'Lost'),q2=balance(q,'Recovered');
+ put('nearReview',q.length?'Of '+q.length+' near-normal months, 2.9 changed '+q1+' correct 2.7 calls to misses and '+q2+' misses to correct calls.':'No near-normal months in this selection.');
+ put('perclass',table(['ERA5 class','Gained','Lost','Net'],cat.map((key,i)=>{
+   const z=a.filter(r=>r.obs===i),g=balance(z,'Recovered'),l=balance(z,'Lost');return [key,g,l,diff(g-l)]
+ })));
+ put('agreement','CHIRPS agreed with ERA5 on '+count(a,r=>r.obs===r.ch)+' of '+n+' categories. GPCP agreed on '+count(a,r=>r.obs===r.gpcp)+'.');
+ put('offset',table(['ERA5 hits','2.7','2.8','2.9','Cases'],[['Original',...scores(a),n],['Nearby',...triplet(k=>hits(a,k,'nearby')),n]]));
+ populate();
+ $('mapYears').textContent=split==='Development'?'2021–24':'2025–26';
+ put('matrix',table(['Region','June','July','Aug','Sept'],unique(study,'region').map((region,i)=>[region,...[6,7,8,9].map(m=>{
+   const z=study.filter(r=>r.month===m&&r.region===region);
+   const h=hits(z,'29'),p=h/z.length,d=h-hits(z,'27');
+   const colors=p>=.7?'#116b63;color:white':p>=.5?'#b9e6da;color:#103f3e':p>=.3?'#e4eef1;color:#223e4e':'#ffe1c5;color:#6e340d';
+   return '<button data-cell="'+i+'-'+m+'" style="background:'+colors+'">'+h+'/'+z.length+'<small>'+(d>0?'+':'')+d+(Math.abs(d)===1?' hit':' hits')+'</small></button>';
+ })])).replace('<table>','<table class="heat">'));
+ document.querySelectorAll('[data-cell]').forEach(el=>el.onclick=()=>{
+   const [i,m]=el.dataset.cell.split('-');$('region').value=unique(study,'region')[+i];$('point').value='';$('month').value=m;$('which').value='';
+   refresh();document.querySelector('nav').scrollIntoView()
+ });
+ outcomes();
+}
+function populate(){
+ const values=unique(a,group);if(group==='obs'||group==='month'||group==='year')values.sort((a,b)=>a-b);
+ const rows=values.map(z=>{
+ const s=a.filter(r=>r[group]===z),p=hits(s,'27'),q=hits(s,'29');
+ return [group==='month'?months[z]:group==='obs'?cat[z]:z,s.length,...scores(s),diff(q-p)]
+ });
+ put('population',table(['Group','n','2.7','2.8','2.9','Net'],rows))
+}
+function outcomes(){
+ const kinds=['Lost','Recovered','Both missed','Both correct','2.9 missed','All three missed','All missed · grids agree'];
+ options('which',kinds.map(k=>[k,k+' · '+count(a,x=>keep(x,k))]).filter(([k])=>a.some(x=>keep(x,k))),'All outcomes · '+a.length);
+ matches();
+}
+$('inspectMisses').onclick=()=>{
+ $('which').value='All three missed';matches();$('cases').scrollIntoView();$('which').focus({preventScroll:true});
+};
+function keep(x,k){
+ if(k==='All three missed')return missedByAll(x);
+ if(k==='All missed · grids agree')return missedByAll(x)&&agreeOnObservation(x);
+ return k==='2.9 missed'?x.call29!==x.obs:outcome(x)===k}
+function matches(){
+ b=a.filter(r=>!$('which').value||keep(r,$('which').value));
+ options('selected',b.map((r,i)=>[i,r.place+' · '+date(r.target)]));show(0)
+}
+function show(i){
+ idx=(i+b.length)%b.length;$('selected').value=idx;const r=b[idx];
+ $('position').textContent=(idx+1)+' of '+b.length;
+ const forecast=k=>['2.'+k[1],...r['prob'+k].map(pct),cat[r['call'+k]]];
+ const peak=Math.max(...r.rain),change=outcome(r);
+ const rng=(l,h)=>fmt(l,2)+'–'+fmt(h,2);
+ put('case','<div class="f"><h2>'+r.place+' · '+date(r.target)+'</h2><b class="'+(change==='Lost'?'down':change==='Recovered'?'up':'')+'">'+change+'</b></div>'+
+ '<p class="note">'+r.region+' · Issued '+r.issue+' · ERA5 mean '+mm(r.normal)+' · 2.9 fitted through '+r.through+'</p>'+
+ '<div class="casegrid"><div class="smalltable">'+table(['Model','Below','Near','Above','Call'],triplet(forecast))+
+ '<p class="note">'+triplet(k=>'2.'+k[1]+' · '+mm(r['mm'+k])).join(' &nbsp; / &nbsp; ')+'</p></div><div class="smalltable">'+
+ table(['Grid','Rain (mm)','Near (mm)','Class'],[['ERA5',fmt(r.observed_mm),rng(r.low,r.high),cat[r.obs]],['CHIRPS',fmt(r.ch_mm),rng(r.ch_low,r.ch_high),cat[r.ch]],['GPCP',fmt(r.gpcp_mm),rng(r.gpcp_low,r.gpcp_high),cat[r.gpcp]]])+
+ '<p class="note">Nearby ERA5 · '+fmt(r.km)+' km away · '+mm(r.offsetmm)+' · '+cat[r.nearby]+'</p></div></div>'+
+ '<details><summary>New model calls for this location</summary>'+table(['Model','Call','Brier'],extraNames.map((name,j)=>[name+(r.extra[j][2]?' *':''),cat[r.extra[j][0]],fmt(r.extra[j][1],3)]))+'<small>* Local climatology used for missing guidance.</small></details>'+
+ '<div class="casegrid"><div><h3>Daily ERA5 rainfall</h3><small>Local days in Pakistan · Peak '+mm(peak)+'</small><div class="chart">'+r.rain.map((v,j)=>'<button data-day="'+j+'" aria-label="Day '+(j+1)+', '+mm(v)+'"><i style="height:'+(peak?100*v/peak:0)+'%"></i></button>').join('')+'</div><div class="day"><button id="dayprev" aria-label="Previous day">‹</button><b id="day"></b><button id="daynext" aria-label="Next day">›</button></div></div><div><h3>What shaped the 2.9 call?</h3>'+
+ table(['Departure (mm)','NMME','CFSv2'],[['Point',signed(r.guide_local),signed(r.guide_alt)],['Regional box',signed(r.guide_province),signed(r.guide_altProvince)],['Arabian Sea / coast',signed(r.guide_sea),signed(r.guide_coast)],['Plains · issue month',signed(r.guide_plains),'—'],['Bay of Bengal',signed(r.guide_bay),'—']])+
+ '<p class="note">'+(r.veto?'The plains forecast opposed the combined signal. The 2.7 probabilities stayed in place.':r.protect?'Weak or mixed evidence kept the near-normal category in front.':'The three models adjusted the 2.7 probabilities using local, regional and ocean forecasts.')+'</p></div></div>');
+ let j=0;
+ function choose(n){j=(n+r.rain.length)%r.rain.length;document.querySelectorAll('[data-day]').forEach(x=>x.classList.toggle('active',+x.dataset.day===j));$('day').textContent=(j+1)+' '+months[r.month]+' · '+mm(r.rain[j])}
+ document.querySelectorAll('[data-day]').forEach(x=>x.onclick=()=>choose(+x.dataset.day));
+ $('dayprev').onclick=()=>choose(j-1);$('daynext').onclick=()=>choose(j+1);choose(r.rain.indexOf(peak))
+}
+document.querySelectorAll('[data-group]').forEach(x=>x.onclick=()=>{group=x.dataset.group;document.querySelectorAll('[data-group]').forEach(b=>b.classList.toggle('on',x===b));populate()});
+for(const id of ['test','dev'])$(id).onclick=()=>{
+ split=id==='test'?'Replay':'Development';
+ for(const key of ['test','dev'])$(key).setAttribute('aria-pressed',String(id===key));refresh()
+};
+for(const k of ['point','region','month'])$(k).onchange=refresh;
+$('reset').onclick=()=>{for(const k of ['point','region','month','which'])$(k).value='';refresh()};
+$('prev').onclick=()=>show(idx-1);$('next').onclick=()=>show(idx+1);$('selected').onchange=e=>show(+e.target.value);$('which').onchange=matches;$('against').onchange=outcomes;
+$('jump').onclick=()=>$('localLog').open=true;
+refresh();
+// Device data stay in memory. Never interpolate raw CSV strings into markup.
+const batches=new Map();
+function parsePacket(txt) {
+ const [head,...lines]=txt.trim().split(/\r?\n/);
+ const prefix='issued_pkt,target,site,low,high,main_below,main_near,main_above,main_mm,trial_below,trial_near,trial_above,trial_mm,';
+ const triple=head===prefix+'v29_below,v29_near,v29_above,v29_mm,era5_mm';
+ if((!triple&&head!==prefix+'era5_mm')||lines.length!==18)throw Error('Paste the header and all 18 rows from one saved month.');
+ const used=new Set(), rows=[], models=triple?versions:versions.slice(0,2);
+ for(const line of lines){
+   const cells=line.split(','),[issue,target,site]=cells;
+   if(cells.length!==(triple?18:14)||!/^20\d\d-0[5-8]-(0[1-9]|[12]\d|3[01])$/.test(issue)||!/^20\d\d-0[6-9]$/.test(target)||
+     new Date(issue+'T00:00:00Z').toISOString().slice(0,10)!==issue||issue.slice(0,4)!==target.slice(0,4)||+issue.slice(5,7)+1!==+target.slice(5)||
+     (rows.length&&(rows[0].target!==target||rows[0].issue!==issue)))
+       throw Error('Use one valid issue date in the calendar month before the target.');
+   if(!cells.slice(2).every((v,i)=>(i===cells.length-3&&v==='')||(/^(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(v)&&Number.isFinite(+v)&&+v>=0)))
+       throw Error('One or more values are missing or malformed.');
+   const src=data.find(x=>x.site===+site&&x.target.slice(-2)===target.slice(-2));
+   if(!src||used.has(+site))throw Error('Each of the 18 points must occur exactly once.');
+   used.add(+site);
+   if(Math.abs(src.low-Number(cells[3]))>2e-6 || Math.abs(src.high-Number(cells[4]))>2e-6)throw Error('Unexpected thresholds.');
+   const value=cells.at(-1)===''?null:+cells.at(-1);
+   const row={target,issue,site:+site,place:src.place,obs:value===null?null:value<src.low?0:value>src.high?2:1,value};
+   models.forEach((k,i)=>{
+     const pos=5+4*i,p=cells.slice(pos,pos+3).map(Number);
+     if(p.some(x=>x>1)||Math.abs(p.reduce((a,x)=>a+x,0)-1)>2e-6)throw Error('Invalid probabilities.');
+     row['prob'+k]=p;row['call'+k]=p.indexOf(Math.max(...p));row['mm'+k]=+cells[pos+3]
+   });
+   rows.push(row);
+ }
+ return rows.sort((a,b)=>a.site-b.site);
+}
+const checked=r=>r.value!==null;
+function panel(rows){
+ const valid=rows.filter(checked),ids=rows[0].prob29?versions:versions.slice(0,2);
+ const metric=(label,fn)=>[label,...ids.map(fn)];
+ return !valid.length?'':table(['Scored',...ids.map(k=>'2.'+k[1])],[
+ metric('Correct',k=>hits(valid,k)+' / '+valid.length),
+ metric('Abs. error',k=>mm(avg(valid,r=>Math.abs(r.value-r['mm'+k])))),
+ metric('Brier',k=>fmt(avg(valid,r=>r['prob'+k].reduce((s,v,i)=>s+(v-Number(r.obs===i))**2,0)),4))])
+}
+function addBatch(packet){
+ const {target,issue}=packet[0],saved=batches.get(target);
+ if(saved){
+   const fixed=a=>JSON.stringify(a.map(({obs,value,...r})=>r));
+   if(fixed(saved)!==fixed(packet))throw Error('A different forecast for this month is already loaded. Clear all to start another comparison.');
+   if(saved.some((r,i)=>checked(r)&&r.value!==packet[i].value))throw Error('A verified result cannot be replaced by a changed or missing value.');
+ }
+ const sameYear=[...batches.values()].filter(a=>a[0].target.startsWith(target.slice(0,4)));
+ if(sameYear.some(a=>!!a[0].prob29!==!!packet[0].prob29))throw Error('Use the same Lab version for all months of a season.');
+ batches.set(target,packet);
+ const year=target.slice(0,4),all=[...batches.values()].filter(a=>a[0].target.startsWith(year)).flat(),complete=all.filter(checked);
+ const valid=packet.filter(checked),ids=packet[0].prob29?versions:versions.slice(0,2);
+ const days=(Date.parse(target+'-01')-Date.parse(issue))/86400000;
+ put('season','<b>'+year+' season · '+complete.length+' / 72 verified</b>'+panel(all)+
+   '<p class="note">'+(complete.length===72?'Full season. The 90% threshold is 65 of 72 correct.':'The 90% test requires all 72 forecasts. These counts are provisional.')+'</p>');
+ put('local','<h3>'+date(target)+' · '+valid.length+' of 18 verified</h3><p class="note">Issued '+issue+' PKT · '+days+' calendar days to target</p>'+
+   panel(packet)+(valid.length<18?'<p class="tip warn">Incomplete month. Paste the same forecast with newly verified totals to fill gaps.</p>':'')+
+   table(['Point',...ids.map(k=>'2.'+k[1]),'ERA5'],packet.map(r=>[r.place,...ids.map(k=>cat[r['call'+k]]),r.obs===null?'Pending':cat[r.obs]])));
+}
+$('verify').onclick=()=>{try{addBatch(parsePacket($('paste').value))}catch(e){$('local').textContent=e.message}};
+$('clear').onclick=()=>{batches.clear();$('paste').value='';$('local').replaceChildren();$('season').replaceChildren()};
+</script></body></html>

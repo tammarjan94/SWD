@@ -1,0 +1,43 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=TMD 2.9 Lab, O=TMD Test
+Signer #1 certificate SHA-256 digest: 7f91bec896febd1c447be0ed359f1d2e5cc24c8dca7f6c3882ec4edde44d0c09
+Signer #1 certificate SHA-1 digest: 4353510672f98441209d12ef29fa6e5b34b05520
+Signer #1 certificate MD5 digest: 61e6f65876736263527a4e3c9ab62d2d
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 88d10ba216a5a2c9453613b811a75b8b2d6d12db4052b8b68a32cb05eb21c5ea
+Signer #1 public key SHA-1 digest: b39ff4648c90c33526083030a4fede853e7cab16
+Signer #1 public key MD5 digest: 8e8a23f860e82cfd954d85452645132d
+package: name='pk.tmd.monsoonlab29' versionCode='11' versionName='2.9' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+sdkVersion:'26'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_COARSE_LOCATION'
+uses-permission: name='android.permission.ACCESS_FINE_LOCATION'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+application-label:'TMD 2.9 Lab'
+application-icon-160:'res/drawable/icon.xml'
+application: label='TMD 2.9 Lab' icon='res/drawable/icon.xml'
+launchable-activity: name='pk.tmd.weather.Main'  label='' icon=''
+feature-group: label=''
+  uses-feature-not-required: name='android.hardware.location'
+  uses-feature-not-required: name='android.hardware.location.gps'
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+provides-component:'app-widget'
+main
+other-activities
+other-services
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--'
+densities: '160'

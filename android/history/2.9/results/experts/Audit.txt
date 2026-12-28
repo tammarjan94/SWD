@@ -1,0 +1,3 @@
+PASS five fits reproducible with forecasts and rain histories truncated after each training year
+PASS all original dates, sites, ERA5, CHIRPS, GPCP and legacy calls retained. Checked new probabilities, Brier errors, votes, missing and misdated inputs.
+PASS 64-site common coverage, 45 class checks, 36 full checks, 2024-only human inputs. No target-month forecast used in the May season.

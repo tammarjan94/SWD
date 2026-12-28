@@ -1,0 +1,4 @@
+PASS archived network replay, three-way 18-point write, CSV and duplicate-run protection
+PASS three-model replay, 320/360/393/760 px, location and detail controls
+PASS retrospective verification of 18 saved triples under simulated dates. Original forecast fields preserved.
+PASS all eight Seasonal pages and all three modes. No uncaught JS errors.

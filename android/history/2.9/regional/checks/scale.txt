@@ -1,0 +1,10 @@
+2021 All 96 {'GPCC': [44, 51], 'CHIRPS': [44, 49], 'GPCP': [42, 51]}
+2021 Sindh 24 {'GPCC': [14, 15], 'CHIRPS': [13, 12], 'GPCP': [14, 14]}
+2021 Punjab 24 {'GPCC': [12, 13], 'CHIRPS': [14, 13], 'GPCP': [10, 10]}
+2021 KPK 24 {'GPCC': [9, 9], 'CHIRPS': [7, 11], 'GPCP': [9, 13]}
+2021 Balochistan 24 {'GPCC': [9, 14], 'CHIRPS': [10, 13], 'GPCP': [9, 14]}
+2025 All 32 {'GPCC': [12, 20], 'CHIRPS': [13, 17], 'GPCP': [13, 17]}
+2025 Sindh 8 {'GPCC': [4, 5], 'CHIRPS': [3, 2], 'GPCP': [3, 3]}
+2025 Punjab 8 {'GPCC': [4, 6], 'CHIRPS': [5, 5], 'GPCP': [4, 5]}
+2025 KPK 8 {'GPCC': [2, 2], 'CHIRPS': [2, 4], 'GPCP': [2, 4]}
+2025 Balochistan 8 {'GPCC': [2, 7], 'CHIRPS': [3, 6], 'GPCP': [4, 5]}

@@ -1,0 +1,2 @@
+May 2018 raw unit sensitivity, 288 cases, 149 hits, 0 changed calls, max probability difference 0.0013311672262840135
+May 2018 raw unit sensitivity, 144 cases, 74 hits, 0 changed calls, max probability difference 0.0018452866225918685

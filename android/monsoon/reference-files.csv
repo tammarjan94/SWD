@@ -1,0 +1,13 @@
+file,url,sha256
+bsobs,https://iprc.soest.hawaii.edu/users/jylee/bsiso/data/BSISO.INDEX.NORM.data,459ca0c8ab1e49a0442db6695a8564be4789aea716f331526153d03b71ec4f32
+hgt.nc,https://downloads.psl.noaa.gov/Datasets/ncep.reanalysis.derived/pressure/hgt.mon.mean.nc,8c767d849657f0f6fdc35bcc41877de1e4c604501ecf0ee2c16014612072cf7d
+uwnd.nc,https://downloads.psl.noaa.gov/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc,15227518f03dffbe95e87071d0473713b36be81b7b5f889b2639b746981bfcb5
+vwind.nc,https://downloads.psl.noaa.gov/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc,eab89e125aef1a84537980a3e80ea9b2dc1ee0bd2fb8db497a4fb2bbbbe23748
+2014.asc,https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/ascii/ersst.v5.2014.asc,f10e453f7f4f423af9178d0b1ddf6361f491c2ef9082b067a1df43995390b06e
+2020.asc,https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/ascii/ersst.v5.2020.asc,efbfe4c988e6961c7b49daf9ecab61d365f3e84eb500b07e3da81613a9ad207e
+2021.asc,https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/ascii/ersst.v5.2021.asc,05fee1e9797547a689bfa667c25e38fd83377b2a6c39e4910cb8bcff1d25fefe
+2022.asc,https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/ascii/ersst.v5.2022.asc,d3c39652cfa9ceaadc223db7aefc09dfa8dbd56ab636e594f98d045cfa66e08c
+2023.asc,https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/ascii/ersst.v5.2023.asc,e1678d77f03ddaf4a3e9f6a60abbd843681b76d129915e2727b6c4007c9a3892
+2024.asc,https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/ascii/ersst.v5.2024.asc,655d8c4f01ce33f3770c64aafddef0c7069eeb8ca4cccd72fce09a2334b62641
+2025.asc,https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/ascii/ersst.v5.2025.asc,e3f183914a28eb4cee72f0aaf2ec3d8aefc927bcebbbc2636592c599d2be9de0
+2026.asc,https://www.ncei.noaa.gov/pub/data/cmb/ersst/v5/ascii/ersst.v5.2026.asc,205318dccf745232ea8c4fa5d06f4ff42eb324126cce5395717bfeda88456abd

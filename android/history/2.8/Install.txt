@@ -1,0 +1,36 @@
+TMD 2.8 Lab
+26 December 2026
+
+Start with TMD-2.8-Monsoon.html for a verified offline review.
+The APK is experimental. Installation succeeded on Android 13 emulators,
+but their WebView renderer crashed during launch. The same crash occurred
+with the original APK on the first emulator. No physical phone was tested.
+
+Keep the original app installed. This trial uses a separate application ID,
+icon label and signing key. It has its own storage. It will not import saved
+places, alerts or forecasts from the 2.7 installation.
+
+1. Extract the ZIP and open TMD-2.8-Lab.apk on Android 8 or later with
+   a current Android System WebView. Read results/device.txt for test limits.
+2. Open TMD 2.8 Lab, then Seasonal → 12 months → Review.
+   Choose a point to inspect its eight 2025–26 results. Expand an individual
+   month for the rainfall estimates and independent grid comparisons.
+3. For an offline review, open TMD-2.8-Monsoon.html in a current browser.
+   Filter the cases by region, point, month or forecast change. Tap the
+   daily bars for the ERA5 grid totals.
+
+During May, June, July and August, open Seasonal at a Pakistan research
+point once the two NOAA grids have arrived, usually after the eighth.
+Use Models → Load NOAA grids or Refresh if the first attempt has gaps.
+Keep Seasonal open until loading finishes. Each completed forecast batch
+covers all 18 points. Lab saves the first complete pair per target month.
+No background schedule is needed or provided.
+
+After the target month and a ten-day delay, use Review → Check saved month.
+This requests daily ERA5 data for the fixed research points from Open-Meteo.
+If any totals are unavailable, the affected rows stay pending. Open the
+saved month and tap Copy 18 rows as CSV. Paste into Check a month in the
+offline report to compare verified rows. A paste stays in the current page.
+
+The 90% category target was missed. The default stays on TMD 2.7.
+Use official weather warnings for safety decisions.

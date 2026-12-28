@@ -1,0 +1,55 @@
+== Reference agreement (a perfect forecast of one product, scored on another)
+dev ch vs obs 166 288
+dev gpcp vs obs 177 288
+dev ch vs gpcp 175 288
+dev all three agree 126 288
+replay ch vs obs 75 144
+replay gpcp vs obs 62 144
+replay ch vs gpcp 85 144
+replay all three agree 48 144
+all ch vs obs 241 432
+all gpcp vs obs 239 432
+all ch vs gpcp 260 432
+all all three agree 174 432
+dev ERA5 point vs ERA5 cell ~55km away: same category 231 288
+replay ERA5 point vs ERA5 cell ~55km away: same category 98 144
+== Oracle: true regional majority category of the OTHER sites in the same province
+dev 176 288
+replay 48 144
+== Few-day dominance (ERA5 daily)
+median share of month total from 3 wettest days 0.70
+category changes if only the single wettest day is removed 126 432
+== Required correlation for tercile accuracy (ideal Gaussian, perfectly calibrated)
+r=0.00 accuracy=33.3%
+r=0.20 accuracy=39.2%
+r=0.40 accuracy=45.6%
+r=0.60 accuracy=53.4%
+r=0.80 accuracy=64.9%
+r=0.90 accuracy=74.3%
+r=0.95 accuracy=81.6%
+r=0.98 accuracy=88.4%
+r=0.99 accuracy=91.8%
+== 58 shared recent misses
+n 58 refs agree 24
+target [('2025-06', 3), ('2025-07', 11), ('2025-08', 11), ('2025-09', 10), ('2026-06', 5), ('2026-07', 7), ('2026-08', 3), ('2026-09', 8)]
+region [('Balochistan', 14), ('KP', 19), ('Punjab', 12), ('Sindh', 13)]
+obs [('0', 6), ('1', 27), ('2', 25)]
+month [('6', 8), ('7', 18), ('8', 14), ('9', 18)]
+place [('Abbottabad', 3), ('Chitral', 7), ('D. I. Khan', 1), ('Faisalabad', 4), ('Gwadar', 5), ('Hyderabad', 3), ('Karachi', 3), ('Khuzdar', 2), ('Lahore', 2), ('Multan', 3), ('Panjgur', 4), ('Peshawar', 4), ('Quetta', 3), ('Rawalpindi', 3), ('Shadi Palli', 6), ('Sukkur', 1), ('Swat', 4)]
+obs/call29 [(('0', '2'), 6), (('1', '0'), 16), (('1', '2'), 11), (('2', '0'), 8), (('2', '1'), 17)]
+32 one day decides category
+24 within 10% of band width (or 1 mm) of a cut
+23 neighbour cell differs
+18 2/2 other products disagree with ERA5
+16 1/2 other products disagree with ERA5
+13 forecast guidance pointed opposite
+4 none of these flags
+types Counter({'near-observed': 27, 'reversal': 17, 'extreme-called-near': 14})
+no ambiguity flag (refs agree, not near cut, not one-day, neighbour same) 6
+== ERA5 class frequency against fixed 1981-2010 cuts
+2021 6 [10, 7, 1];2021 7 [6, 8, 4];2021 8 [15, 3, 0];2021 9 [3, 6, 9];
+2022 6 [2, 4, 12];2022 7 [0, 2, 16];2022 8 [3, 2, 13];2022 9 [9, 6, 3];
+2023 6 [1, 5, 12];2023 7 [0, 6, 12];2023 8 [14, 4, 0];2023 9 [6, 8, 4];
+2024 6 [7, 7, 4];2024 7 [8, 7, 3];2024 8 [0, 1, 17];2024 9 [0, 11, 7];
+2025 6 [2, 6, 10];2025 7 [4, 9, 5];2025 8 [1, 6, 11];2025 9 [3, 6, 9];
+2026 6 [9, 6, 3];2026 7 [7, 8, 3];2026 8 [12, 6, 0];2026 9 [7, 6, 5];

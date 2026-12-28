@@ -1,0 +1,1 @@
+PASS 96 synthetic TJ Rain 5.6 packets against 2.7, 768 three-hour windows, 5 output types. Zero differences.

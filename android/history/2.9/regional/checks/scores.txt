@@ -1,0 +1,92 @@
+multi zone All 2021 GPCC 230/480 47.9 0.623 B/N/A actual 98 137 245
+multi zone All 2021 CHIRPS 239/480 49.8 0.606 B/N/A actual 87 139 254
+multi zone All 2021 GPCP 251/480 52.3 0.604 B/N/A actual 70 133 277
+multi zone Sindh 2021 GPCC 69/120 57.5 0.588 B/N/A actual 17 33 70
+multi zone Punjab 2021 GPCC 59/120 49.2 0.606 B/N/A actual 16 32 72
+multi zone KPK 2021 GPCC 42/120 35.0 0.694 B/N/A actual 37 44 39
+multi zone Balochistan 2021 GPCC 60/120 50.0 0.604 B/N/A actual 28 28 64
+multi zone All 2025 GPCC 81/160 50.6 0.606 B/N/A actual 26 60 74
+multi zone All 2025 CHIRPS 92/160 57.5 0.582 B/N/A actual 24 51 85
+multi zone All 2025 GPCP 85/160 53.1 0.601 B/N/A actual 7 64 89
+multi zone Sindh 2025 GPCC 22/40 55.0 0.593 B/N/A actual 7 15 18
+multi zone Punjab 2025 GPCC 22/40 55.0 0.577 B/N/A actual 0 14 26
+multi zone KPK 2025 GPCC 12/40 30.0 0.679 B/N/A actual 7 20 13
+multi zone Balochistan 2025 GPCC 25/40 62.5 0.576 B/N/A actual 12 11 17
+multi province All 2021 GPCC 51/96 53.1 0.611 B/N/A actual 20 21 55
+multi province All 2021 CHIRPS 49/96 51.0 0.594 B/N/A actual 15 27 54
+multi province All 2021 GPCP 51/96 53.1 0.594 B/N/A actual 11 28 57
+multi province Sindh 2021 GPCC 15/24 62.5 0.600 B/N/A actual 3 6 15
+multi province Punjab 2021 GPCC 13/24 54.2 0.583 B/N/A actual 3 5 16
+multi province KPK 2021 GPCC 9/24 37.5 0.694 B/N/A actual 10 5 9
+multi province Balochistan 2021 GPCC 14/24 58.3 0.567 B/N/A actual 4 5 15
+multi province All 2025 GPCC 20/32 62.5 0.575 B/N/A actual 5 10 17
+multi province All 2025 CHIRPS 17/32 53.1 0.596 B/N/A actual 4 12 16
+multi province All 2025 GPCP 17/32 53.1 0.602 B/N/A actual 0 14 18
+multi province Sindh 2025 GPCC 5/8 62.5 0.579 B/N/A actual 1 3 4
+multi province Punjab 2025 GPCC 6/8 75.0 0.528 B/N/A actual 0 2 6
+multi province KPK 2025 GPCC 2/8 25.0 0.687 B/N/A actual 2 4 2
+multi province Balochistan 2025 GPCC 7/8 87.5 0.505 B/N/A actual 2 1 5
+roll zone All 2021 GPCC 213/480 44.4 0.621 B/N/A actual 98 137 245
+roll zone All 2021 CHIRPS 224/480 46.7 0.619 B/N/A actual 87 139 254
+roll zone All 2021 GPCP 218/480 45.4 0.621 B/N/A actual 70 133 277
+roll zone Sindh 2021 GPCC 65/120 54.2 0.596 B/N/A actual 17 33 70
+roll zone Punjab 2021 GPCC 53/120 44.2 0.620 B/N/A actual 16 32 72
+roll zone KPK 2021 GPCC 34/120 28.3 0.689 B/N/A actual 37 44 39
+roll zone Balochistan 2021 GPCC 61/120 50.8 0.580 B/N/A actual 28 28 64
+roll zone All 2025 GPCC 70/160 43.8 0.624 B/N/A actual 26 60 74
+roll zone All 2025 CHIRPS 77/160 48.1 0.616 B/N/A actual 24 51 85
+roll zone All 2025 GPCP 67/160 41.9 0.661 B/N/A actual 7 64 89
+roll zone Sindh 2025 GPCC 21/40 52.5 0.618 B/N/A actual 7 15 18
+roll zone Punjab 2025 GPCC 15/40 37.5 0.647 B/N/A actual 0 14 26
+roll zone KPK 2025 GPCC 9/40 22.5 0.704 B/N/A actual 7 20 13
+roll zone Balochistan 2025 GPCC 25/40 62.5 0.528 B/N/A actual 12 11 17
+roll province All 2021 GPCC 46/96 47.9 0.611 B/N/A actual 20 21 55
+roll province All 2021 CHIRPS 45/96 46.9 0.614 B/N/A actual 15 27 54
+roll province All 2021 GPCP 44/96 45.8 0.614 B/N/A actual 11 28 57
+roll province Sindh 2021 GPCC 15/24 62.5 0.608 B/N/A actual 3 6 15
+roll province Punjab 2021 GPCC 11/24 45.8 0.589 B/N/A actual 3 5 16
+roll province KPK 2021 GPCC 8/24 33.3 0.672 B/N/A actual 10 5 9
+roll province Balochistan 2021 GPCC 12/24 50.0 0.574 B/N/A actual 4 5 15
+roll province All 2025 GPCC 17/32 53.1 0.615 B/N/A actual 5 10 17
+roll province All 2025 CHIRPS 14/32 43.8 0.655 B/N/A actual 4 12 16
+roll province All 2025 GPCP 13/32 40.6 0.670 B/N/A actual 0 14 18
+roll province Sindh 2025 GPCC 5/8 62.5 0.635 B/N/A actual 1 3 4
+roll province Punjab 2025 GPCC 4/8 50.0 0.600 B/N/A actual 0 2 6
+roll province KPK 2025 GPCC 2/8 25.0 0.712 B/N/A actual 2 4 2
+roll province Balochistan 2025 GPCC 6/8 75.0 0.514 B/N/A actual 2 1 5
+may zone All 2021 GPCC 57/120 47.5 0.600 B/N/A actual 19 35 66
+may zone All 2025 GPCC 21/40 52.5 0.570 B/N/A actual 10 12 18
+may province All 2021 GPCC 12/24 50.0 0.574 B/N/A actual 5 5 14
+may province All 2025 GPCC 5/8 62.5 0.493 B/N/A actual 2 2 4
+dec zone All 2021 GPCC 58/120 48.3 0.627 B/N/A actual 24 35 61
+dec zone All 2025 GPCC 16/40 40.0 0.621 B/N/A actual 9 17 14
+dec province All 2021 GPCC 12/24 50.0 0.601 B/N/A actual 5 6 13
+dec province All 2025 GPCC 3/8 37.5 0.551 B/N/A actual 2 3 3
+early zone All 2021 GPCC 139/360 38.6 0.642 B/N/A actual 72 106 182
+early zone All 2025 GPCC 55/120 45.8 0.621 B/N/A actual 18 50 52
+early province All 2021 GPCC 30/72 41.7 0.627 B/N/A actual 16 12 44
+early province All 2025 GPCC 13/24 54.2 0.587 B/N/A actual 4 8 12
+Overall Sindh Above normal 0.63 60.7 181.3 87.9 159.5 BAA
+Southeast Sindh Above normal 0.60 59.1 258.5 140.9 246.5 BAA
+East Sindh Above normal 0.63 58.6 174.4 65.6 146.4 BAA
+Lower Sindh Above normal 0.70 77.9 237.8 78.3 212.0 AAA
+Upper Sindh Above normal 0.60 47.0 121.5 49.9 104.4 BAA
+Western Sindh Above normal 0.68 63.4 153.2 45.9 124.7 BAA
+Overall Punjab Above normal 0.50 36.4 252.2 207.0 264.9 BAA
+North Punjab · Potohar Above normal 0.49 46.1 475.1 390.6 515.2 BAA
+Northeast Punjab Above normal 0.47 36.3 581.2 488.5 575.7 BAA
+Central & East Punjab Above normal 0.49 32.0 280.3 225.5 269.9 BAA
+South Punjab Above normal 0.54 33.1 134.2 91.8 128.3 BAA
+Western Punjab Above normal 0.52 39.0 200.2 152.4 200.0 NAA
+Overall KPK Above normal 0.53 44.3 235.0 185.3 230.4 AAA
+Northern KPK · Malakand Above normal 0.50 27.5 187.6 151.2 184.1 AAA
+Eastern KPK · Hazara Above normal 0.50 48.9 433.5 361.4 433.2 BAA
+Central KPK Above normal 0.56 55.4 231.7 159.3 201.0 NAA
+Western KPK Above normal 0.59 53.9 199.2 133.5 168.6 AAA
+Southern KPK Above normal 0.55 48.9 214.2 131.6 210.7 AAA
+Overall Balochistan Above normal 0.68 47.2 86.1 43.1 74.7 AAA
+North Balochistan Above normal 0.58 31.4 111.4 65.6 103.4 AAA
+East Balochistan Above normal 0.58 37.8 138.8 94.2 133.6 NAA
+Central Balochistan Above normal 0.64 47.6 121.6 44.3 104.5 NAA
+Western Balochistan Above normal 0.67 35.7 32.8 7.7 20.1 AAA
+Makran & southern coast Above normal 0.76 74.2 85.3 23.9 59.3 AAA

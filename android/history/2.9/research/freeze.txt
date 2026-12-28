@@ -1,0 +1,8 @@
+26 Dec 2026. Forecast calculation frozen before retrieving 2025–26 labels.
+Primary metric is all-site exact 3-class accuracy. Decision to promote needs more
+hits AND a lower multiclass Brier score than 2.7 across 144 new cases. Otherwise
+keep it as a paired trial. Only 8 shared target months, so report individual
+years, classes, regions and errors regardless of outcome. No re-tuning on these years.
+Packaging note. Native WebView accepts alphabetic asset names only. monsoon28.js
+was renamed summer.js without changing its bytes. predict.js only updates that
+import vs predict-frozen.js.txt. Predictions and the model retain their frozen hashes.

@@ -1,0 +1,16 @@
+gpcc min/max ground coverage 0.9999999999999974 1.0000000000000033
+gpcc mm 0.002651955192391944 566.5184170029019
+chirps min/max ground coverage 0.999939376281507 1.0000000000000129
+chirps mm 0.0 418.01734713998485
+gpcp min/max ground coverage 1.0 1.0
+gpcp mm 0.06994826736200398 504.68630687473666
+201812 September max |rain anomaly| 0.0
+201912 September max |rain anomaly| 0.0
+202012 September max |rain anomaly| 0.0
+202112 September max |rain anomaly| 0.0
+202212 September max |rain anomaly| 0.0
+202312 September max |rain anomaly| 0.0
+202412 September max |rain anomaly| 0.0
+202512 September max |rain anomaly| 0.0
+202612 September max |rain anomaly| 0.0
+Complete 41 issues 83 targets 2026-12-07 [2.72, None, None, 2, 1.286, '2026-11-30']

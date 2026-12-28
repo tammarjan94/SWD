@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#102e3c"><title>TMD 2.9.1 · Monsoon Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f4;color:#183748;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:#102e3c;color:#fff;border-bottom:3px solid #4fdfbc}header>div,main{width:min(100%,995px);margin:auto;padding:19px 22px}header>div{display:flex;gap:18px;justify-content:space-between;align-items:center}h1,h2,h3,p{margin:0 0 8px}h1{font-size:clamp(22px,4.8vw,30px);line-height:1.15;letter-spacing:-.04em}h2{font-size:21px;line-height:1.24;letter-spacing:-.025em}h3{font-size:16px;color:#12384a}p:last-child{margin-bottom:0}.cap,label{font-size:11px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:#506c79}header .cap{color:#70e5c7;margin-bottom:4px}header p{color:#cee0e5;font-size:13px}.tag{color:#79e9c8;border:1px solid #5e838d;padding:6px 10px;border-radius:6px;white-space:nowrap;font-size:12px;font-weight:700}button,select,input,.btn{color:inherit;background:white;border:1px solid #c2d2d8;font:inherit;cursor:pointer;border-radius:9px;min-height:42px;padding:8px 10px;max-width:100%}button,.btn{font-weight:650;font-size:14px}.btn{display:inline-block;text-decoration:none}select,input{width:100%;font-size:16px}label{display:block;margin:0 0 4px}button:hover,button:focus-visible,a.btn:hover,select:focus,input:focus{border-color:#117f6b;box-shadow:0 0 0 2px #1785792c}nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px}nav button{flex:1;white-space:nowrap;background:transparent;border:0;color:#486575}nav button.on,.action{background:#0b695e;color:white;border-color:#0b695e}nav button:last-child{border:1px solid #aac1c9}button:disabled{opacity:.45;pointer-events:none}.card,details,article{background:white;border:1px solid #d8e3e7;border-radius:14px;padding:16px;margin:12px 0}.note{border-left:3px solid #108470;background:#e0f1ed;border-radius:0 10px 10px 0;color:#205248;padding:10px 13px;font-size:14px;margin:12px 0}.muted,small{color:#516b78;font-size:13px}a{color:#126085;overflow-wrap:anywhere}summary{font-weight:700;cursor:pointer}summary::marker{color:#087869}details[open] summary{margin-bottom:10px}.filters,.stats,.two{display:grid;gap:12px;grid-template-columns:1fr 1fr 1fr 1fr}.filters>*{min-width:0}.stats{grid-template-columns:1.05fr 1fr 1fr}.two{grid-template-columns:1.25fr 1fr;align-items:start}.stats article{margin-bottom:0}.stats b{display:block;font-size:clamp(23px,3.6vw,32px);line-height:1.2;letter-spacing:-.045em;margin:5px 0}.stats article:first-child{background:#113947;color:white;border:0}.stats article:first-child .cap{color:#7ee4c7}.stats article:first-child small{color:#cae5ea}.barrow{display:grid;grid-template-columns:103px 1fr 64px;gap:8px;align-items:center;font-size:13px;margin:10px 0}.barrow>b{text-align:right}.barrow i{display:block;height:10px;background:#e7eef0;border-radius:5px;position:relative}.barrow i em{display:block;background:#6995a7;border-radius:5px;height:100%}.barrow.selected i em{background:#08836d}.selected{color:#006b5a;font-weight:700}.barrow i:after{content:"";position:absolute;top:-3px;height:16px;left:90%;border-left:2px solid #ae5e2b}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}table{border-spacing:0;width:100%;font-size:14px;text-align:right}td,th{padding:8px 5px;border-bottom:1px solid #e4ecef}tr:last-child td{border:0}td:first-child,th:first-child{text-align:left}th{font-weight:650;color:#4c6774;font-size:12px}td:first-child{font-weight:600}.link{background:none;border:none;text-decoration:underline;color:#067361;padding:2px;font-size:inherit;min-height:25px;text-align:left}.cases{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cases article{margin:0}.cases small{display:block;margin-bottom:6px}.cases h3{margin-bottom:1px}.pill{font-size:12px;border-radius:6px;color:#096556;background:#dcf4ed;padding:4px 7px;font-weight:700;float:right}.miss{color:#994420;background:#fef0e6}.none{color:#546978;background:#eff3f6}.cols{display:grid;gap:8px;grid-template-columns:1fr 1fr}.cols div{font-size:14px}.cols small{margin:0}.line{border-top:1px solid #e2ecee;margin-top:10px;padding-top:9px;font-size:13px}.pager{display:flex;justify-content:center;align-items:center;gap:15px;margin-top:15px}.filter{max-width:195px}footer{padding:4px 0 20px;font-size:13px;color:#4f6976}#links a{margin:3px 12px 5px 0;display:inline-block}iframe{border:0;width:100%;height:calc(100dvh - 175px);min-height:520px;border-radius:15px;background:#0c2131}#newGrid{margin-top:14px}#newGrid label{margin-top:14px}#newGrid button{margin-top:14px}#newGrid p{margin-top:8px}.warn{color:#974013}.act{display:flex;gap:8px;flex-wrap:wrap}#newResult,#newMsg{overflow-wrap:anywhere}.details{padding:10px 0}.details summary{font-size:13px}.pills{margin-top:8px;color:#466576;font-size:13px}.small{font-size:13px}.gap{margin-top:12px}.intro{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.intro p{max-width:720px}.all{margin-top:8px}
+@media(max-width:720px){main,header>div{padding:15px}nav{gap:5px;margin-bottom:16px}nav button{min-height:40px;font-size:13px;padding:7px;flex-basis:28%}.tag{display:none}.filters{grid-template-columns:1fr 1fr;gap:9px}.two,.cases{display:block}.cases article{margin:10px 0}.stats{gap:6px}.stats article{padding:11px 8px;min-width:0}.stats b{font-size:clamp(19px,5.8vw,25px)}.stats .cap{font-size:10px;letter-spacing:0}.stats small{font-size:11px;line-height:1.3;display:block}.card,article,details{padding:13px}.intro{display:block}.intro button{margin:10px 0 0}.row .filter{max-width:100%}td,th{font-size:13px;padding:7px 3px}.barrow{grid-template-columns:94px 1fr 56px}.row h3{margin:0}iframe{height:calc(100dvh - 210px)}}
+@media(max-width:365px){main,header>div{padding:11px}.stats article{padding:10px 6px}.stats b{font-size:18px}.barrow{gap:5px}.card{padding:11px}td,th{font-size:12px}nav button{font-size:12px}}
+</style></head><body>
+<header><div><div><div class="cap">TMD 2.9.1 &nbsp; / &nbsp; Pakistan</div><h1>Monsoon forecast lab</h1><p>18 monthly sites &nbsp;·&nbsp; 64 seasonal stations</p></div><span class="tag">2.7 remains active</span></div></header>
+<main><nav id="nav" aria-label="Research sections"><button class="on">Monthly</button><button>Experts 2024</button><button>May outlook</button><button>New issue</button><button>Seasonal app</button></nav>
+<div id="viewer"><div class="intro"><div><h2 id="heading"></h2><p id="deck" class="muted"></p></div><button id="dl">Export CSV</button></div>
+<div class="filters gap" id="filters"></div>
+<div aria-live="polite" id="stats" class="stats"></div><div id="how" class="note"></div>
+<div class="two"><div id="compare" class="card"></div><div id="regions" class="card"></div></div>
+<details id="extra"><summary>What changed and why it matters</summary><div id="explanation"></div></details>
+<div class="row gap" id="caseHead"><h3 id="caseCount">Locations</h3><select id="match" class="filter" aria-label="Site result"><option>All locations</option><option>Hits</option><option>Misses</option><option>Unscored</option><option>Recovered</option><option>Lost</option></select></div>
+<div class="cols gap"><input id="find" placeholder="Search location" aria-label="Search location" type="search"><select id="mo" aria-label="Target month"><option>All months</option><option>June</option><option>July</option><option>August</option><option>September</option></select></div>
+<p id="caseNote" class="muted gap"></p><div id="cases" class="cases"></div><div class="pager"><button id="prev">Previous</button><small id="num"></small><button id="next">Next</button></div></div>
+<section id="newGrid" hidden><h2>Check a new monthly issue</h2><p>Run the separate NOAA trial for all 18 sites. Files stay on this device. Current May–August issues can be saved once. Historical files from 2025 onward run in replay mode.</p>
+<div class="card"><h3>1 · Model grids</h3><p class="muted">Choose all available individual models for a single issue from the <a href="https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/" target="_blank" rel="noopener">NOAA archive</a>. Select precipitation anomalies ending in <b>.ENSMEAN.anom.nc</b>. Leave out the combined NMME file.</p>
+<label for="gridFiles">Individual NOAA files</label><input id="gridFiles" type="file" multiple accept=".nc">
+<p class="muted">At least four model groups are required. The calculator recognizes the archived models from Canada, GFDL, NASA, NCAR and NCEP. A changed roster can affect comparisons.</p>
+<h3 class="gap">2 · Original TMD batch, optional</h3><p class="muted">Use the 18-row CSV from Seasonal app → Review before verification. Including this adds the experimental blend. The existing app and its saved forecasts stay unchanged.</p>
+<label for="pairFile">Unverified TMD 2.9 forecast</label><input type="file" id="pairFile" accept=".csv"><div class="act"><button class="action" id="run">Calculate forecast</button><button id="clear">Clear files</button></div><p id="newMsg" role="status"></p></div>
+<div id="newResult"></div><details><summary>First saved issues on this device</summary><p class="muted">Keep the original download outside this browser. Device dates and local storage cannot certify an issue time. Clearing browser data can remove these copies.</p><div id="saved"></div></details></section>
+<section hidden id="old"><iframe title="TMD 2.9 Seasonal app" id="frame"></iframe><p class="muted">Original 2.9 Seasonal browser version. Live requests are off by default. Separate files or profiles can have separate storage. Export important records.</p></section>
+<footer><details><summary>Scoring rules and sources</summary>
+<p>Monthly scores use the original 1981–2010 local terciles, with both boundaries in near normal. All site-months count. Dates mean the preceding calendar month, which can be less than 30 days ahead. ERA5 is primary. CHIRPS and GPCP have their own cutoffs. The three separate class models use earlier complete summers from 2019 through at most 2024. Existing outcomes were already known during development. No result here is a blind test.</p>
+<p>For the May outlook, forecasts cover June–September together. Deficit is −50% or less, below is between −50% and −10%, normal includes ±10%, above extends to +50%, exceptional is over +50%. The station normals are from the original report or six WMO series. The satellite grids use 1991–2020. For 36 sites the rain totals are known, for nine the category is conclusive despite missing June, and 19 are unscored on gauges. Each satellite product covers all 64. The 2024 experts were chosen after verification. The three-person median is a retrospective test.</p>
+<p>Sandhu Raza, <i>Monsoon 2024 Forecast</i>, 25 May 2024, pp. 68–72 and 138–142 of the supplied PDF. See the ZIP for model settings, data checks, and the 36-expert comparison.</p><div id="links"></div></details>
+TMD research · 26 December 2026 · TJ Rain 5.6 unchanged</footer></main><script>
+/*CALCULATOR*/
+const D=/*DATA*/;
+const $=id=>document.getElementById(id), labels=['Below','Near','Above'],bands=['Deficit','Below','Normal','Above','Exceptional'],models={'27':'2.7 main','28':'2.8 trial','29':'2.9 trial','291':'New blend',raw:'NOAA trial'},rows=['27','28','29','raw','291'];
+const people=['Published mean','Umar Muhammad Tariq','Umair Dero','Ghulam Murtaza','Median of three','Median of 36','NMME May','Model median','Normal'];
+const fall=x=>x==null?'—':x.toFixed(1),rate=(x,n)=>n?(x*100/n).toFixed(1)+'%':'—',dep=x=>x==null?'—':(x>0?'+':'')+fall(x)+'%';
+const count=(a,f)=>a.filter(f).length, yrs=[2021,2022,2023,2024,2025,2026],regions=['Sindh','Punjab','KP','Balochistan','AJK','GB'];
+const short={'Umar Muhammad Tariq':'Umar Tariq','Ghulam Murtaza':'Ghulam M.','Median of three':'Three people','Published mean':'36 mean','Median of 36':'36 median'};
+const title=k=>models[k]||short[k]||k;
+let tab=0,page=0,all=[],focus=[],model,ref,choices,prev,reg,period;
+const band=x=>x==null?null:x<=-50?0:x< -10?1:x<=10?2:x<=50?3:4;
+const hit=(r,k=model)=>tab?r[ref+'_hit']:Number(r['call'+k]===r[ref]);
+const stat=(head,value,desc)=>'<article><div class="cap">'+head+'</div><b>'+value+'</b><small>'+desc+'</small></article>';
+const totals=(a,k)=>{const v=a.filter(r=>hit(r,k)!=null),n=v.length,h=count(v,r=>hit(r,k)===1);return [h,n]};
+const ratio=(h,n)=>n?h+'/'+n:'—';
+function options(id,name,values,i=0){
+ const el=document.createElement('div'),l=document.createElement('label'),s=document.createElement('select');
+ s.id=id;l.htmlFor=id;l.textContent=name;values.forEach(z=>s.add(new Option(Array.isArray(z)?z[1]:z,Array.isArray(z)?z[0]:z)));s.selectedIndex=i;s.onchange=render;el.append(l,s);$('filters').append(el);
+}
+function openTab(i){
+ tab=i;[...$('nav').children].forEach((e,k)=>{e.classList.toggle('on',k===i);e.setAttribute('aria-pressed',k===i)});
+ $('viewer').hidden=i>2;$('old').hidden=i!==4;$('newGrid').hidden=i!==3;
+ if(i===4&&!$('frame').srcdoc)$('frame').srcdoc=/*APP*/;
+ if(i===3)history291();
+ if(i>2)return;
+ $('heading').textContent=['Did the new model improve monthly forecasts?','How did the three experts compare?','How well did a single May issue predict the season?'][i];
+ $('deck').textContent=['June to September · Each forecast uses the previous month’s guidance. Select a model to inspect every change.','One forecast per location for June–September 2024. The three experts were selected using these same outcomes.','Four monthly leads from a single May issue. The 2024 experts are evaluated separately.'][i];
+ choices=i===0?rows:i===1?people:people.slice(-3);$('filters').replaceChildren();
+ options('period','Period',i===0?['2025–26','2021–24','2021–26',...yrs]:i===1?[2024]:['2021–26',...yrs]);
+ options('reg','Region',['Pakistan',...regions.slice(0,i?6:4)]);
+ options('model','Forecast',choices.map(k=>[k,models[k]||k]),i===0?3:i===1?4:0);
+ options('ref','Verification',i===0?[['obs','ERA5'],['ch','CHIRPS'],['gpcp','GPCP']]:[...(i===1?[['gauge','Gauges'],['full','Full totals']]:[]),['chirps','CHIRPS'],['chirp','CHIRP'],...(i===1?[['gpcc','GPCC']]:[])],0);
+ $('mo').hidden=!!i;$('mo').selectedIndex=0;$('find').value='';$('match').selectedIndex=0;$('extra').open=false;
+ render();
+}
+function render(){
+ page=0;period=$('period').value;reg=$('reg').value;model=$('model').value;ref=$('ref').value;
+ const time=r=>period==='2021–26'||(period==='2025–26'?r.year>=2025:period==='2021–24'?r.year<2025:r.year===+period);
+ all=(tab?D.season:D.month).filter(r=>time(r)&&(tab||!$('mo').selectedIndex||r.month===5+$('mo').selectedIndex));
+ const subset=(k,area=reg)=>all.filter(r=>(!tab||r.model===k)&&(area==='Pakistan'||r.region===area));
+ const a=subset(model),base=tab===1?'Published mean':tab===2?'Normal':'27';prev=subset(base);
+ const [h,n]=totals(a,model),[b,bn]=totals(prev,base);
+ const tie=(r,i)=>tab?hit(prev[i],base):hit(r,base);
+ focus=a.map((r,i)=>({r,ok:hit(r,model),was:tie(r,i),before:prev[i]}));
+ const rec=count(focus,t=>t.ok===1&&t.was===0),lost=count(focus,t=>t.ok===0&&t.was===1);
+ $('stats').innerHTML=stat('Hit rate',rate(h,n),ratio(h,n)+' correct')+stat(title(base),rate(b,bn),ratio(b,bn)+' correct')+stat('Net hits',n?(h>b?'+':'')+(h-b):'—',rec+' gained · '+lost+' lost');
+ $('how').textContent=!n?'No matching gauge categories. Choose a satellite reference to see results.':tab===1?'Across Pakistan, the median of three gained five stations and lost two against the published mean on 45 gauge checks. Its 24 hits were one fewer than Umair Dero’s 25.':tab===2?'Model anomalies are compared with a fixed 1991–2020 CHIRPS normal. Each season uses the same 64 locations and five categories.':'On this selection, 90% needs '+Math.ceil(n*.90)+' hits. '+(h<Math.ceil(n*.90)?'The forecast falls '+(Math.ceil(n*.9)-h)+' short.':'This subset reached the threshold.')+' The 2025–26 test includes all 144 cases.';
+ $('compare').innerHTML='<h3>'+['Monthly forecasts','Seasonal forecasts','Single-issue forecasts'][tab]+'</h3><p class="muted">Correct categories · The marker shows 90%.</p>'+choices.map(k=>{
+ const [z,v]=totals(subset(k),k);return '<div class="barrow '+(k===model?'selected':'')+'"><span>'+title(k)+'</span><i><em style="width:'+(v?z*100/v:0)+'%"></em></i><b>'+ratio(z,v)+'</b></div>'}).join('');
+ $('regions').innerHTML='<h3>Regional results</h3><p class="muted">Select a region to filter the stations.</p><table><tr><th>Area</th><th>'+title(base)+'</th><th>Selected</th><th>Rate</th></tr>'+['Pakistan',...regions.slice(0,tab?6:4)].map(k=>{
+ const [z,v]=totals(subset(model,k),model);return '<tr class="'+(k===reg?'selected':'')+'"><td><button class="link" data-reg="'+k+'">'+k+'</button></td><td>'+ratio(...totals(subset(base,k),base))+'</td><td>'+ratio(z,v)+'</td><td>'+rate(z,v)+'</td></tr>'}).join('')+'</table>';
+ $('explanation').innerHTML=tab===1?'<p>The three experts agreed on one category at 22 of 64 stations. Ground observations settled 20 of those, and 15 matched. Across all 45 scored stations there were 15 where all three missed.</p><p>Umair Dero described a wetter south and a mixed north. Ghulam Murtaza discussed a southwesterly tendency of Bay systems. Umar Muhammad Tariq’s numbers show a north–south difference. The report does not give three reproducible individual equations.</p>':tab===2?'<p>The model median gives each model group equal standing after averaging related models. The NMME product is a separate comparator. A normal call is always in the middle of five categories. Different verification grids may disagree.</p>':'<p>The NOAA trial has separate below, near and above fits. The blend combines 50% TMD 2.7, 25% TMD 2.9 and 25% NOAA trial. A category switch requires agreement from 2.9 and the new model. The app keeps the main forecast unchanged.</p><p>On these '+a.length+' cases, the selected model’s ERA5 Brier score is '+(a.reduce((t,r)=>t+r['brier'+model],0)/a.length).toFixed(4)+' and its average absolute rainfall error is '+fall(a.reduce((t,r)=>t+r['mae'+model],0)/a.length)+' mm. Lower values are better. These two measures always use ERA5.</p><p>Over 2025–26, the NOAA trial captured 32 of 46 wet cases and produced 29 false wet alarms. TMD 2.7 captured 18 and produced 18 false alarms. The three earlier TMD versions and the NOAA trial all missed the same 45 cases.</p>';
+ cases();
+}
+function cases(){
+ const q=$('find').value.trim().toLowerCase(),w=$('match').selectedIndex;
+ const list=focus.filter(({r,ok,was})=>(r.place||r.station).toLowerCase().includes(q)&&[true,ok===1,ok===0,ok==null,ok===1&&was===0,ok===0&&was===1][w]);
+ const pages=Math.max(1,Math.ceil(list.length/8));page=Math.min(page,pages-1);
+ $('caseCount').textContent=list.length+' of '+focus.length+' cases';$('caseNote').textContent='Search and result filters affect only this list. CSV includes every case in the selected period, region and month.';
+ $('cases').innerHTML=list.slice(8*page,8*page+8).map(({r,ok,was,before})=>{
+ let obs,fc,sub;
+ if(!tab){
+ const key=ref==='obs'?'observed_mm':ref+'_mm',pr=['below','near','above'].map(k=>rate(r[k+model],1));
+ obs=labels[r[ref]]+' · '+fall(r[key])+' mm';fc=labels[r['call'+model]]+' · '+fall(r['mm'+model])+' mm';
+ sub='Below '+pr[0]+' · Near '+pr[1]+' · Above '+pr[2]+'<br>2.7 main · '+labels[r.call27]+' &nbsp; / &nbsp; 2.9 · '+labels[r.call29];
+ }else{
+ const v=['gauge','full'].includes(ref)?r.ground_dep:r[ref],c=['gauge','full'].includes(ref)?r.ground:band(v);
+ fc=bands[r.call]+' · '+dep(r.forecast);obs=ok==null?'Unavailable':c==null?'See verdict':bands[c]+' · '+(v==null?'bounded':dep(v));
+ sub='Reference forecast · '+dep(before.forecast)+'<br>CHIRP '+dep(r.chirp)+' &nbsp; / &nbsp; CHIRPS '+dep(r.chirps);
+ }
+ const msg=ok==null?'Unscored':ok===was?(ok?'Hit':'Miss'):ok?'Recovered':'Lost';
+ return '<article><span class="pill '+(ok==null?'none':ok?'':'miss')+'">'+msg+'</span><h3>'+(r.station||r.place)+'</h3><small>'+r.region+' · '+(r.target||r.year+' season')+'</small><div class="cols"><div><small>Forecast</small>'+fc+'</div><div><small>'+$('ref').selectedOptions[0].text+'</small>'+obs+'</div></div><div class="line">'+sub+'</div></article>';
+ }).join('')||'<p>There are no matching locations.</p>';
+ $('prev').disabled=!page;$('next').disabled=page===pages-1;$('num').textContent=(page+1)+' / '+pages;
+}
+function download(name,body,mime='text/csv'){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:mime}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+}
+$('dl').onclick=()=>{const rs=focus.map(x=>({...x.r,reference:ref,selected:model,correct:x.ok,baseline_hit:x.was}));
+ const keys=Object.keys(rs[0]);const escape=x=>'"'+String(x??'').replaceAll('"','""')+'"';
+ download('TMD-'+['monthly','experts','seasonal'][tab]+'-'+period+'-'+reg+'.csv',[keys.join(','),...rs.map(r=>keys.map(k=>escape(r[k])).join(','))].join('\r\n'))};
+$('regions').onclick=e=>{if(e.target.dataset.reg){$('reg').value=e.target.dataset.reg;render()}};
+for(const id of ['match','find'])$(id).oninput=()=>{page=0;cases()};$('mo').onchange=render;
+for(const id of ['prev','next'])$(id).onclick=()=>{page+=id==='prev'?-1:1;cases();$('caseHead').scrollIntoView()};
+[...$('nav').children].forEach((b,i)=>b.onclick=()=>openTab(i));
+$('links').innerHTML=[['NOAA · CPC','https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/'],['ERA5 · Open-Meteo','https://open-meteo.com/en/docs/historical-weather-api'],['GPCP · NOAA','https://psl.noaa.gov/data/gridded/data.gpcp.html'],...D.links].map(([t,u])=>'<a href="'+u+'" rel="noreferrer" target="_blank">'+t+'</a>').join(' ');
+openTab(0);
+</script>
+<!--NEXT-->
+</body></html>

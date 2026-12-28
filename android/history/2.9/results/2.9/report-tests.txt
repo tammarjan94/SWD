@@ -1,0 +1,4 @@
+PASS 113 development and 58 recent misses shared by all three models, including 37 and 24 with matching reference categories.
+PASS all 432 case views, 13176 PKT point-days, region, point, change and day filters. Widths 320 to 1040 px.
+PASS 18-row local batch, duplicate rejection, incomplete ERA5 totals and clear.
+PASS full 72-case season, edited reissues rejected, dates and probability checks, legacy 2.8 import

@@ -1,0 +1,4 @@
+2018-05 overlap, legacy vs closest NetCDF pattern (member ordering differs, no identity assumed) [(1, 31, 0.9962884914509585), (6, 26, 0.9836311666428574), (11, 21, 0.9830426544933666), (16, 16, 0.9450769240951703), (17, 15, 0.9116231358093199), (22, 7, 0.4556223755307307), (27, 21, 0.48338233117578533), (32, 13, 0.49411567235873555)]
+2018-05 mean labels mm/d vs member mm/s. Comparing unscaled values and using member units.
+Fields 60 members 1318 site-member samples 23724 min/max 8 32
+Max netCDF raw member mean difference from independent NOAA mean in mm 0

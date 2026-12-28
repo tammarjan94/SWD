@@ -1,0 +1,64 @@
+{
+  "modes": {
+    "Moving away": 42,
+    "Unresolved": 35,
+    "Broad rain area": 58,
+    "Regional flow": 117,
+    "Likely bypass": 8,
+    "Passing nearby": 8,
+    "No trackable echo": 120,
+    "Unstable track": 7,
+    "Approaching": 1,
+    "Possible dissipation": 3
+  },
+  "stats": {
+    "pin": {
+      "all": 399,
+      "issued": 166,
+      "hits": 60,
+      "false": 9,
+      "correctNegative": 66,
+      "miss": 31,
+      "eta": 69,
+      "inWindow": 56,
+      "baselineOK": 138,
+      "anySignal": 132
+    },
+    "city": {
+      "all": 399,
+      "issued": 166,
+      "hits": 62,
+      "false": 11,
+      "correctNegative": 67,
+      "miss": 26,
+      "eta": 75,
+      "inWindow": 59,
+      "baselineOK": 139,
+      "anySignal": 136
+    },
+    "cantt": {
+      "all": 399,
+      "issued": 166,
+      "hits": 68,
+      "false": 8,
+      "correctNegative": 53,
+      "miss": 37,
+      "eta": 76,
+      "inWindow": 64,
+      "baselineOK": 134,
+      "anySignal": 161
+    },
+    "district": {
+      "all": 399,
+      "issued": 166,
+      "hits": 72,
+      "false": 10,
+      "correctNegative": 41,
+      "miss": 43,
+      "eta": 88,
+      "inWindow": 73,
+      "baselineOK": 130,
+      "anySignal": 183
+    }
+  }
+}

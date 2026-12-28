@@ -1,0 +1,2 @@
+PASS 18 simulated issues compared with June 2025 ERA5, CHIRPS and GPCP data. All calls and reference categories agree.
+PASS historical replay receipt rejected from prospective verification
