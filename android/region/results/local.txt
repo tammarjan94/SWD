@@ -1,0 +1,4 @@
+Lead-one review, casebook, satellite data and filters passed.
+Chart selector checked
+PASS month, season, week, chart, report, views, widths, local Q&A
+PASS point selection, light theme, world reference, no JS failures

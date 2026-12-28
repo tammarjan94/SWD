@@ -1,0 +1,9 @@
+<resources>
+    <style name="TMD" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#081723</item>
+        <item name="android:colorAccent">#69ead5</item>
+        <item name="android:statusBarColor">#0d2334</item>
+        <item name="android:navigationBarColor">#0b1e2b</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

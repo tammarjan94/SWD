@@ -1,0 +1,5 @@
+PASS 393 830 light same Seasonal route, selector, annual calendar, historical sources, both comparison modes, saved location
+PASS 360 720 dark same Seasonal route, selector, annual calendar, historical sources, both comparison modes, saved location
+PASS 320 640 light same Seasonal route, selector, annual calendar, historical sources, both comparison modes, saved location
+PASS 412 870 dark same Seasonal route, selector, annual calendar, historical sources, both comparison modes, saved location
+PASS 680 840 light same Seasonal route, selector, annual calendar, historical sources, both comparison modes, saved location
