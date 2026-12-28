@@ -1,0 +1,82 @@
+SWD Weather 2.9.7 | Hosted release 3 | 29 December 2026 PKT
+Base GitHub revision 085300835d7fc3e9124130966e7c235fc60de9a5
+Hosted source revision 30c7a78131886bcdc6202df159b3bfdf0e53b783
+Original public URL https://tmd-rain-pk.workspace-296761.chatgpt.site
+Pre-release observation: title TMD, missing issue client and HTTP 404 for /bulletin.json.
+Post-release checks below. Forecast skill was not estimated by these tests.
+
+SWD live check 2026-12-29 PKT. Read only.
+Original site HTTP 200, brand SWD issue script present true
+PASS Website SWD issue client detected.
+Bulletin HTTP 200, type application/json bytes 711
+PASS Bulletin 1 hosted issues verified against the saved bulletin.
+NOAA 202612 3130748 bytes, source date 2026-12-07 SHA-256 70fe9e3e018f4e9e4797f79f18e45a1c630f52d4e6d49e814fce4f1e489abd04
+PASS Provider All 27 grid values and the archived source match, including the eight Sindh selections.
+{"source":"archive","issues":1,"lastCheckPKT":"2026-12-29T00:33:19+05:00","lastVerified":{"cycle":"202612","sha256":"70fe9e3e018f4e9e4797f79f18e45a1c630f52d4e6d49e814fce4f1e489abd04","fields":27,"at":1798486399355},"checking":false,"notices":[]}
+PASS HTTP 200 issued.json 711 bytes
+PASS HTTP 200 issues.js 8104 bytes
+PASS HTTP 200 bulletin.json 711 bytes
+PASS HTTP 200 region.js 40784 bytes
+PASS HTTP 200 bulletin-status.json 246 bytes
+PASS HTTP 200 manifest.webmanifest 349 bytes
+PASS HTTP 200 panels.js 12681 bytes
+PASS HTTP 200 web.js 10394 bytes
+PASS HTTP 200 sindh.json 65457 bytes
+PASS HTTP 200 main.js 33120 bytes
+PASS HTTP 200 frozen.js 1981 bytes
+PASS HTTP 200 engine.js 88868 bytes
+PASS HTTP 200 tmdsw.js 1100 bytes
+PASS HTTP 200 TMD-QR.png 18227 bytes
+PASS HTTP 200 download 4735254 bytes
+
+The stored provider receipt and the subsequent read agreed, with no duplicate issue.
+Public bulletin SHA-256 ae596b0c8590ac67c662fc4b24aa0ca013449abe8fa2e59618bc1c68d4a6461a
+Legacy APK SHA-256 27d9d67ba2d8a0f09b287ffdf75cce20f80b599f5b36467f7567a0a12dc74f8b
+TypeScript and hosted build completed successfully.
+Browser preview showed eight Sindh entries and a working Southeastern Sindh selection.
+Production browser loaded Today, the Overall Sindh 2027 outlook (190.2 mm, 7 December 2026),
+the shared issue success message and January rainfall update.
+Verified WhatsApp target without sending. Decoded the live QR code to the original address.
+Android bridge destination and shared issue scripts checked against web. No handset test.
+Linked schedule checked as active. First scheduled run due 29 December 2026 at 07:00 PKT.
+The release check exercised the live archive before that run. No future observations were used.
+The following isolated tests use simulated dates. No simulation was written to production.
+
+✔ Bundled grid, daily refresh and retry leave the January issue unchanged (589.453594ms)
+✔ Missing, corrupt, mismatched or future inputs retain the last feed (328.471089ms)
+✔ New monthly grids and corrections are retained without rewriting previous issues (536.181583ms)
+✔ 1 April starts at midnight PKT and uses only the archived March leads (544.601373ms)
+✔ A March file first seen in April cannot be backdated (315.202339ms)
+✔ A changed March file cannot substitute for the archived source on 1 April (217.592872ms)
+✔ Missing and historical May packets never produce a final or a late issue (931.818296ms)
+✔ A missing final cannot be issued a day late (67.810905ms)
+✔ A record copied into another year cannot duplicate a forecast (69.43232ms)
+✔ December rollover requires review and reads the new grid once (250.480905ms)
+✔ Removing a previously published record cannot truncate the bulletin (68.074891ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4067.403465
+✔ Real December grid, persistent receipt, 27 exact values, no duplicate or rewrite (28.990747ms)
+✔ Outages and wrong, future or corrupt grids keep the existing feed. Retry is bounded. (11.668975ms)
+✔ April uses the last prior March bytes, keeps corrections, and ignores a missing April file (63.723834ms)
+✔ An absent, changed or late March file cannot supply an April revision (116.232657ms)
+✔ May requires a fresh, reviewed packet on the day. Nothing synthetic leaves this test. (113.336599ms)
+✔ New December calendar and January grid require reviewed prior analogues (19.559275ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 359.642111
+PASS issue-date and cutoff guards, wrong grid, 64 monthly fields, 136 calendar reproductions, April leads, missing May inputs and year rollover. Synthetic future inputs used only in memory.
+PASS Overall Sindh vs GPCC Common [ 12, 34, 54.615021734282365, 8 ]
+PASS Overall Sindh vs GPCC GPCC scale [ 13, 37, 37.84219538824247, 9 ]
+PASS 32 December reproductions, including reconstructed Eastern and Central Sindh.
+PASS frozen 2026 packet accepted without modifying inputs.

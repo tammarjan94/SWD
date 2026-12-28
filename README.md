@@ -1,14 +1,14 @@
-# SWD 2.9.7 · Private development preview
+# SWD Weather 2.9.7
 
-**28 December 2026, Pakistan time** · Continued from TMD Android 2.9.6 and web v2, upstream web snapshot 9de7b958616716871b251b0447df46f3e0a0ba3b. Start with this document and CHECKPOINTS.md. The older release notes under android/ describe the baseline.
+**29 December 2026, Pakistan time** · [Open SWD Weather](https://tmd-rain-pk.workspace-296761.chatgpt.site). The existing public website now serves SWD. The January rainfall bulletin, hosted NOAA source check and saved issue were verified. See the [hosted release](ops/hosted/README.md) and [test record](evidence/hosted-2026-12-29.log). The Android build remains a private preview.
 
 ## Phone and website
 
 - The preview APK installs alongside the official app using pk.tmd.weather.swdpreview and separate storage. Keep TMD installed. A temporary preview certificate was used. A separately built preview may need removal of this test package before installation. Never remove TMD to install a preview.
 - The unsigned owner build retains pk.tmd.weather, version code 16, Android 8+, target API 34. Its six permissions match the previous release. Only the owner with the original signing key can make a compatible update. Verify the signed package against the original SHA-256 certificate fingerprint f1280960e7c9f0c27beebb91fe2ce7eb91364e65668eb9461a382e760aaae856 before release. The signing key is absent. Keep signing material outside chat and Git.
-- The web source runs with Node 24.24 and its supplied package lock. See web/README.md. Its download points to the last officially signed TMD 2.9.6 APK and labels it as legacy. A preview cannot replace that signed download. The QR and WhatsApp controls still point to https://tmd-rain-pk.workspace-296761.chatgpt.site. No public change has been made.
-- The linked GitHub login was tammarjan94. The installation listed all-repository scope and zero accessible repositories. The site with a different slug, tmd-weather, is unrelated for release purposes. No remote push, new project, deployment or automatic job has been performed.
-- Chromium tested the built worker and the APK's web assets with a simulated native bridge. Weather APIs were isolated in UI tests. Actual GPS, background jobs, external WhatsApp, Earth host, native document picker, widget pinning, permissions, upgrade on a handset and live provider availability still need device or deployment checks.
+- The web source runs with Node 24.24 and its supplied package lock. See web/README.md. Its download points to the last officially signed TMD 2.9.6 APK and labels it as legacy. A preview cannot replace that signed download. The QR and WhatsApp controls still point to https://tmd-rain-pk.workspace-296761.chatgpt.site. The portable web directory keeps the release snapshot for offline tests. Production uses the server overlay in ops/hosted.
+- A linked 07:00 Pakistan time check refreshes the archive independently of open phones. The server accepts only verified grids. The 1 April revision requires the archived March file. The 1 May final and subsequent December calendars require reviewed new inputs. No future final was issued during deployment.
+- The live web client was checked in Chromium. The Android bridge destination and shared client code were checked at source level. Device-specific functions including GPS, permission prompts, upgrade and widgets still require a handset test.
 
 ## What changed
 
@@ -39,4 +39,4 @@ python qa/feed.py
 (cd android && python region/verify.py)
 ~~~
 
-Keep local checkpoints private. Verify the correct hosting identity and the owner signing chain separately. Future publication should use the original address after explicit authorization. A routine issue can then arrive through the data feed. Native features or a new rendering engine can require another APK.
+Keep project checkpoints private. The existing public address and audience are retained. A forecast feed update does not install a native app. A compatible Android release needs the original owner signature.

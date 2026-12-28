@@ -20,3 +20,9 @@ The next release check is to compare a real provider download with its dated sou
 The NOAA December grid matched the January update, including its digest and all 27 values. The original site served TMD and returned HTTP 404 for the shared bulletin. The prepared SWD build includes that file. See the [live verification log](evidence/live-2026-12-29.log).
 
 The next step requires edit access to the original site and release approval. Keep the existing URL. Run the same check after deployment and confirm both clients receive the same issue before enabling a schedule.
+
+## 29 December 2026 PKT · SWD live release
+
+The [original public link](https://tmd-rain-pk.workspace-296761.chatgpt.site) serves SWD Weather 2.9.7. The shared bulletin changed from HTTP 404 to HTTP 200 and matches the private January record byte for byte. The server retrieved the NOAA source and the live checks reproduced all 27 values. Older forecasts remain intact. The live browser opened Today, checked shared issues and displayed the saved January release.
+
+The [production source and runbook](ops/hosted/README.md) preserve the typed Worker, archive logic and exact build inputs separately from offline tests. See [verification](evidence/hosted-2026-12-29.log). The 07:00 Pakistan schedule was enabled and verified as active. The first timed run was still pending at this checkpoint. Preserve the legacy signed TMD 2.9.6 download until the owner signs and tests its successor. No live May R5.3 export exists yet.
