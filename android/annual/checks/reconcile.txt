@@ -1,0 +1,2 @@
+PASS 16956 paired rainfall forecasts match the 2.4 and 2.7 engines, including all 2737 above-normal misses and 1440 monthly NMME adjustments.
+PASS future mutations across 18 sites and all drivers, delayed NAO and DMI, too-new model, missing grid, sign of NMME influence and missing NAO.

@@ -1,0 +1,2 @@
+PASS TMD 2.6 vs 2.7. 113940 unchanged outside eligible group. 288 reviewed. 28 recoveries. 19 regressions. 129 correct. 69 changed categories.
+PASS late data mutations, missing basin temperatures, missing rainfall grid and point labels.
