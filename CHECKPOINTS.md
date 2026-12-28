@@ -14,3 +14,9 @@ The original ZIPs remain the recovery source. Tags in the private local history 
 The collector now verifies the March grid again at the April cutoff, rejects records in a different year's directory and uses one December download for both outlooks. The [test record](evidence/collector-2026-12-29.log) covers the isolated collector, offline browser and historical checks. App assets, the original research and issued forecasts are unchanged.
 
 The next release check is to compare a real provider download with its dated source and verify access to the original host. No scheduled job or live deployment was enabled.
+
+## 29 December 2026 PKT · Live source and site verification
+
+The NOAA December grid matched the January update, including its digest and all 27 values. The original site served TMD and returned HTTP 404 for the shared bulletin. The prepared SWD build includes that file. See the [live verification log](evidence/live-2026-12-29.log).
+
+The next step requires edit access to the original site and release approval. Keep the existing URL. Run the same check after deployment and confirm both clients receive the same issue before enabling a schedule.

@@ -1,0 +1,22 @@
+SWD 2.9.7 | Live verification | 29 December 2026 PKT
+Source commit d1d1605b3e00a0b9c69b84fb01305e438f3a1a0e
+GitHub Actions run https://github.com/tammarjan94/SWD/actions/runs/52366394354
+The check made read-only requests. The timestamps in the run are UTC.
+
+2026-12-28T19:15:04.5223810Z v24.24.0
+2026-12-28T19:15:04.8172764Z SWD live check 2026-12-29 PKT. Read only.
+2026-12-28T19:15:05.9828705Z Original site HTTP 200, brand TMD issue script present false
+2026-12-28T19:15:05.9835847Z NOT READY Website Current SWD issue client was not detected
+2026-12-28T19:15:06.1004193Z NOT READY Bulletin HTTP 404
+2026-12-28T19:15:07.0457857Z NOAA 202612 3130748 bytes, source date 2026-12-07 SHA-256 70fe9e3e018f4e9e4797f79f18e45a1c630f52d4e6d49e814fce4f1e489abd04
+2026-12-28T19:15:07.0459993Z PASS Provider All 27 grid values and the archived source match, including the eight Sindh selections.
+
+Result: provider verified, public delivery unavailable. The nonzero exit was expected for the two failed release checks.
+No forecast was archived or published. The temporary branch was removed.
+
+Local package comparison
+All 68 tracked public files in the private source matched the prepared web build.
+The shared issue scripts matched across the Android assets and the website.
+The packaged bulletin and the Android January update had identical SHA-256 values.
+ae596b0c8590ac67c662fc4b24aa0ca013449abe8fa2e59618bc1c68d4a6461a  web/public/bulletin.json
+No editable project for the original address appeared in the connected account.

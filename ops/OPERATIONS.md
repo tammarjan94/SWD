@@ -25,3 +25,9 @@ Area IDs follow the original code. Overall is 0, Eastern 2, Southeastern 1, Lowe
 3. Run node ops/replay.cjs and node qa/rollover.cjs. Review the data, archive hashes and score differences. Tests with simulated future data must never enter ops/archive.
 4. Produce the web build and run the checks described in README.md. Release only approved changes to the existing host. Confirm that its returned bulletin matches the archive and that the original URL and QR still resolve.
 5. If an Android release is needed, verify the owner-signed APK certificate, install over TMD on a controlled test phone, then check all native actions. Do not substitute the preview signature for the owner's. Update the official download and descriptive text together only after verification.
+
+## Live release check
+
+Run `node qa/live.cjs` from the project root with Node 24 and network access. It makes three read-only requests to compare the most recent archived monthly source with NOAA, check the original client and validate the public bulletin against the private release copy. The check reports each result independently. A nonzero exit means one or more checks failed. The script never changes the archive or publishes data.
+
+If NOAA has revised a file, review the new version without altering the previous issue. If the website still serves TMD or the bulletin is missing, verify the deployment on the original owner's site. A matching local build does not establish that the public endpoint works.
