@@ -1,0 +1,7 @@
+android/.android/
+android/out/
+**/__pycache__/
+*.keystore
+*.jks
+*.p12
+*.key

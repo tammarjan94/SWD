@@ -1,0 +1,5 @@
+PASS SWD-2.9.7-Preview.apk all assets identical, SHA-256 f48b8d472bfb5d0ede0ea7b389d1eee3a8494ba0de9405a23333af53da689b94
+PASS SWD-2.9.7-unsigned.apk all assets identical, SHA-256 dc966e0e98e79d65eb6ee43723af1d6af2d80c71088c02e47882885a8ed1d876
+PASS all 68 public assets match production build.
+PASS QR bytes and previous official download.
+PASS current issue feed contains only the January update from 7 December 2026. No fabricated future issue.

@@ -1,0 +1,23 @@
+Generating 3,072 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 1,825 days
+	for: CN=SWD Local Preview
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=SWD Local Preview
+Signer #1 certificate SHA-256 digest: 4987a6880d789d96b68fd5ba479216c4159fa91ac9fc970b6a8f4cf01f7a05da
+Signer #1 certificate SHA-1 digest: 9b2509788f33b42f1a74bf1657d6edbc6e6c65cd
+Signer #1 certificate MD5 digest: d71e09d5629d53355df5916e038dbd54
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: dbb3e5b6321329f18c3260504b3a841e4318cf8388594596ec5379ef7bbf53ab
+Signer #1 public key SHA-1 digest: ff0648ef6ba19dbff9a978afefd1abf38b55d1f2
+Signer #1 public key MD5 digest: 9045a4fc324d5856588ce3d74d1426cc
+package: name='pk.tmd.weather.swdpreview' versionCode='16' versionName='2.9.7' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+application-label:'SWD Preview'
+launchable-activity: name='pk.tmd.weather.Main'  label='' icon=''
+Preview package, resource IDs and all local assets verified.

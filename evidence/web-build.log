@@ -1,0 +1,11 @@
+
+✓ built in 5.55s
+
+  Route (app)
+  ┌ λ /
+  ├ λ /download
+  └ λ /net/:endpoint
+
+  λ API
+
+  Build complete.

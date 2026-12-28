@@ -1,0 +1,14 @@
+Android manifest status 0
+PASS • 435 seasonal and 1,740 monthly forecasts in each of two modes. Maximum deviation (mm) 4.999947122996673e-10
+PASS • All 84 previously correct R4 ERA5 seasonal classifications preserved. No unissued year.
+Reference, seasonal hits, available, monthly hits, available
+chirp 78 90 151 360
+chirps 82 90 184 360
+climat 62 74 158 299
+era 87 90 174 360
+gpcc 83 90 188 360
+PASS 96 synthetic TJ Rain 5.6 packets against supplied baseline, 768 three-hour windows, 5 output types. Zero differences.
+Signer #1 certificate DN: CN=TMD Android Release, O=TMD
+Signer #1 certificate SHA-256 digest: f1280960e7c9f0c27beebb91fe2ce7eb91364e65668eb9461a382e760aaae856
+Signer #1 certificate SHA-1 digest: 3b3255c62272142eeed6b8546c8c11b355ecd0ef
+Signer #1 certificate MD5 digest: 05c978ae8416e85ea262e2a452e878bd
