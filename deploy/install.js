@@ -28,6 +28,7 @@
       : 'Open this page in Chrome. Tap the browser menu, then Install app or Add to Home screen. On desktop, look for the install icon in the address bar.';
     window.webSheet.sheet('Install SWD Weather',
       '<p>'+directions+'</p><p>The home screen app uses the same forecasts as this website. New versions load when you reopen it online.</p>'+
+      '<a class="getandroid swd-apk" href="/SWD-3.0.0.apk" download>Download SWD 3.0.0 APK for Android</a>'+
       '<a class="getandroid" href="/TMD-2.9.6.apk" download>Download legacy TMD 2.9.6 APK</a>');
   });
 

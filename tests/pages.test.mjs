@@ -43,6 +43,9 @@ test('Pages uses the project path for links, shortcuts, notifications, the QR co
   assert.ok(text('web.js').includes(base+'tmdsw.js'));
   assert.ok(text('install.js').includes(base+'swd-release.json'));
   assert.ok(text('records.js').includes(base+'annual.html'));
+  assert.ok(text('panels.js').includes(base+'SWD-3.0.0.apk'));
+  assert.ok(text('install.js').includes(base+'SWD-3.0.0.apk'));
+  assert.ok(readFileSync(file('SWD-3.0.0.apk')).equals(readFileSync('phone/release/SWD-3.0.0.apk')));
   assert.ok(text('panels.js').includes(base+'TMD-2.9.6.apk'));
   assert.ok(text('web.js').includes(base+'TMD-QR.png'));
   assert.match(text('index.html'),/data-install-swd/);

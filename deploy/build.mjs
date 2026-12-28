@@ -19,7 +19,7 @@ const origin=rootURL.href, base=rootURL.pathname;
 const relay=stripTypeScriptTypes(txt('web/app/net/[endpoint]/route.ts'));
 const selector=relay.slice(0,relay.indexOf('const fail=')).replace('export function target','function target');
 assert.ok(selector.includes('function target(')&&!selector.includes('async function GET'));
-const scoped=s=>s.replace(/(["'])\/(?=TMD-2\.9\.6\.apk|favicon\.svg|swd-192\.png|manifest\.webmanifest|TMD-QR\.png|annual\.(csv|html)|swd-release\.json|tmdsw\.js)/g,'$1'+base);
+const scoped=s=>s.replace(/(["'])\/(?=SWD-3\.0\.0\.apk|TMD-2\.9\.6\.apk|favicon\.svg|swd-192\.png|manifest\.webmanifest|TMD-QR\.png|annual\.(csv|html)|swd-release\.json|tmdsw\.js)/g,'$1'+base);
 const overlay='ops/hosted/web';
 rmSync(out,{recursive:true,force:true});
 for(const p of [site,work+'/scripts',work+'/worker/reviewed',work+'/public']) mkdirSync(p,{recursive:true});
@@ -51,11 +51,15 @@ js=replace(js,"x==='now'?'/':'/#'+x","x==='now'?here:here+'#'+x");
 js=replace(js,"register('/tmdsw.js')","register('/tmdsw.js',{updateViaCache:'none'})");
 write(site+'/web.js',scoped(js));
 write(site+'/records.js',scoped(txt(site+'/records.js')));
-write(site+'/main.js',replace(txt(site+'/main.js'),'Weather requests send the selected coordinates to data providers, directly or through the SWD server.','This version contacts weather services directly. GitHub hosts the site and the shared rainfall archive.'));
-let panels=txt(site+'/panels.js');
+write(site+'/main.js',replace(txt(site+'/main.js'),'Weather requests send the selected coordinates to data providers, directly or through the SWD server.','This version contacts weather services directly. GitHub hosts the site and the shared rainfall archive.').replace('Android widgets and background checks use the Android app.',''));
+let panels=txt(site+'/panels.js')
+ .replace('Download Android app<small>Legacy TMD 2.9.6 · APK · 4.5 MB','Legacy TMD 2.9.6<small>Older Android APK · 4.5 MB')
+ .replace('The Android version also checks in the background.','')
+ .replace('Android widgets are available in the APK.','');
+const android='<a class="getandroid swd-apk" href="/SWD-3.0.0.apk" download="SWD-3.0.0.apk"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Download SWD for Android<small>APK 3.0.0 · Automatic updates from GitHub</small></span></a>';
 const install='<button type="button" data-install-swd class="getandroid install-swd"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M12 6v8m-3-3 3 3 3-3m-4 7h2"/></svg><span>Install SWD Weather<small>Home screen app · Automatic updates</small></span></button>';
-write(site+'/panels.js',scoped(replace(panels,'<a class="getandroid" href="/TMD-2.9.6.apk"',install+'<a class="getandroid" href="/TMD-2.9.6.apk"')));
-write(site+'/web.css',txt(site+'/web.css')+'\n.install-swd{width:100%;border:0;text-align:left;cursor:pointer}.install-swd small{display:block}.installed-swd [data-install-swd]{display:none}\n');
+write(site+'/panels.js',scoped(replace(panels,'<a class="getandroid" href="/TMD-2.9.6.apk"',install+android+'<a class="getandroid" href="/TMD-2.9.6.apk"')));
+write(site+'/web.css',txt(site+'/web.css')+'\n.install-swd{width:100%;border:0;text-align:left;cursor:pointer}.install-swd small,.swd-apk small{display:block}.swd-apk{background:var(--accent);color:var(--bg)}.swd-apk small{color:inherit}.swd-apk:hover{color:var(--accent)}.installed-swd [data-install-swd]{display:none}\n');
 write(site+'/install.js',scoped(txt('deploy/install.js')));
 let html=replace(txt('web/shell.html'),'<script defer src="web.js">','<script defer src="install.js"></script>\n<script defer src="web.js">');
 html=replace(html,'<meta name="theme-color"','<meta name="swd-release" content="__SWD_BUILD__">\n<link rel="apple-touch-icon" href="/swd-192.png">\n<meta name="theme-color"');
@@ -66,6 +70,11 @@ const sw=txt('deploy/sw.js').replace('__SWD_PATH__',JSON.stringify(base));
 const names=readdirSync(site).sort();
 const version=hash([html,sw,...names.map(n=>n+':'+hash(read(site+'/'+n)))].join('\n')).slice(0,24);
 const offline=[base,...names.filter(n=>/\.(js|css|svg|webmanifest)$/.test(n)||/^swd-\d+.png$/.test(n)||['issued.json','sindh.json','zones.json','annual.json','frozen.json','verification.json'].includes(n)).map(n=>base+n)];
+// The native installer is independent of the web version and is never precached.
+const installer='SWD-3.0.0.apk';
+const apkPath='phone/release/'+installer;
+assert.equal(hash(read(apkPath)),txt('phone/release/SHA256SUMS').split(' ')[0]);
+copy(apkPath,site+'/'+installer);
 write(site+'/index.html',html.replace('__SWD_BUILD__',version));
 write(site+'/swd-release.json',JSON.stringify({version,commit:process.env.SWD_COMMIT||process.env.GITHUB_SHA||null})+'\n');
 write(site+'/tmdsw.js',sw.replace('__SWD_BUILD__',version).replace('__SWD_FILES__',JSON.stringify(offline)));

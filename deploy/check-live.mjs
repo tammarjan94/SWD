@@ -46,6 +46,9 @@ assert.equal(manifest.start_url,url.pathname);
 const expected=process.env.SWD_COMMIT||process.env.GITHUB_SHA;
 if(expected)assert.equal(release.commit,expected);
 
+const signed=await (await get('/SWD-3.0.0.apk')).arrayBuffer();
+assert.equal(createHash('sha256').update(new Uint8Array(signed)).digest('hex'),'4484845f431d80ffbd0361e47c18e93aab19d15f18dae667776ab78b8aa8fc28');
+console.log('SWD-APK verified Android 3.0.0 installer');
 const mobile=await (await get('/swd-android.json')).json();
 assert.equal(mobile.schema,1);
 assert.equal(mobile.version,release.version);

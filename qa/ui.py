@@ -97,7 +97,8 @@ with sync_playwright()as driver:
     assert urlparse(page.url).path==urlparse(url).path
     shared=page.locator('a[href*="wa.me"]').get_attribute('href')
     assert parse_qs(urlparse(shared).query)['text']==[os.getenv('SWD_URL','https://tammarjan94.github.io/SWD/')]
-    assert page.locator('a.getandroid').get_attribute('href')==urlparse(url).path+'TMD-2.9.6.apk'
+    assert page.locator('a.swd-apk').get_attribute('href')==urlparse(url).path+'SWD-3.0.0.apk'
+    assert page.locator('a.getandroid:not(.swd-apk)').get_attribute('href')==urlparse(url).path+'TMD-2.9.6.apk'
     click('.install-swd');assert 'Install SWD Weather' in page.locator('#sheettitle').inner_text();click('#close')
    elif web:
     assert 'tmd-rain-pk' in page.locator('a[href*="wa.me"]').get_attribute('href')

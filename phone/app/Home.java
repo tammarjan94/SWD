@@ -24,7 +24,7 @@ public final class Home extends Activity {
     static final ExecutorService UPDATES=Executors.newSingleThreadExecutor();
     static final Handler UI=new Handler(Looper.getMainLooper());
     static final Set<String> EXTERNAL=new HashSet<>(Arrays.asList("wa.me","earth.nullschool.net","map.blitzortung.org",
-        "weather.gov.pk","rsmcnewdelhi.imd.gov.in","www.metoc.navy.mil"));
+        "open-meteo.com","weather.gov.pk","rsmcnewdelhi.imd.gov.in","www.metoc.navy.mil"));
     WebView web;
     SharedPreferences prefs;
     File base,pending,prior;

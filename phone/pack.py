@@ -33,6 +33,17 @@ patch('panels.js',r'   <button type="button" data-install-swd.*?</a>\n   <div cl
     <span><b>Automatic updates</b><small data-phone-status>Checking GitHub…</small></span>
     <span class="phone-check">Check</span></button>
    <div class="tmd-share\"""")
+patch('panels.js',r'SWD \d+\.\d+\.\d+</span>','SWD 3.0.0</span>')
+patch('panels.js',r'Alerts enabled for this browser session\.','Alerts enabled while SWD is active.')
+patch('panels.js',r'Web alerts work.*?Data delays','Alerts run while SWD is open. Data delays')
+patch('panels.js','Home screen shortcuts','Starting screen')
+patch('panels.js',r'Choose a starting tab\..*?</p>','Choose the first screen to see when you open SWD.</p>')
+patch('main.js',r"sheet\('SWD \d+\.\d+\.\d+'","sheet('SWD 3.0.0'")
+patch('main.js',r"This browser stores","SWD stores")
+patch('main.js',r"Browser alerts run while SWD is active\..*?</p>","SWD checks GitHub Pages for interface updates. Alerts work while the app is active.</p>")
+patch('main.js',r"pin\?'Select Add to Home Screen.*?;return;","pin?'Starting screen saved.':'Could not save your preference.';return;")
+patch('main.js','unavailable in this browser','unavailable on this device')
+patch('web.js','allow location in your browser','allow location in Android settings')
 patch('panels.js','Browser notification settings','Android notification settings')
 source['web.css']+=b"""
 .phone-update{display:flex;align-items:center;text-align:left;width:100%;gap:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);padding:14px;margin:0 0 14px;border-radius:18px;font-size:15px}
