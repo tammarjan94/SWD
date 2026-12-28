@@ -1,0 +1,4 @@
+274fb718204204317ea3efb320de0074adc8e169  (HEAD -> main, tag: release-preview) 2026-12-28 PKT | Issue rollover, cutoff guards, tested preview APK and web worker
+bdcd815d6355f4ce3c277afd249928d3683f3dc1  (tag: seasonal) 2026-12-28 PKT | Seasonal views, frozen province comparison, issue history and local builds
+dc6e6ee9412d543f50966b6f648c427a6dd49e78  (tag: geography) 2026-12-28 PKT | SWD branding, Today default, native share and verified district split
+ca54f80fc72b5ca648aa229392b795dc17fac20b  (tag: baseline) 2026-12-28 PKT | TMD 2.9.6 and web v2 verified originals
