@@ -1,6 +1,6 @@
-# SWD Weather 2.9.7
+# SWD Weather
 
-**[Open SWD Weather](https://tammarjan94.github.io/SWD/)** · [Install on a phone](#phone-and-website) · [Live forecast status](https://tammarjan94.github.io/SWD/bulletin-status.json)
+**[Open SWD Weather](https://tammarjan94.github.io/SWD/)** · **[Download the Android APK](https://tammarjan94.github.io/SWD/SWD-3.0.0.apk)** · [Install on a phone](#phone-and-website) · [Live forecast status](https://tammarjan94.github.io/SWD/bulletin-status.json)
 
 On 29 December 2026 the [first public GitHub deployment](https://github.com/tammarjan94/SWD/actions/runs/52378290055) verified the site, the January 2027 rainfall update and the signed legacy download. The [original website](https://tmd-rain-pk.workspace-296761.chatgpt.site) remains available separately.
 
@@ -12,7 +12,11 @@ The GitHub build creates the website and installable phone app together. The wor
 
 ## Phone and website
 
-On Android, open the GitHub Pages link in Chrome and tap **Install SWD Weather** under **More**. If needed, use **Add to Home screen** from the browser menu. On iPhone, use **Share → Add to Home Screen** in Safari. Reopen the web app online to receive updates. The native APK remains a separate installation.
+**Android APK.** Install [SWD 3.0.0](https://tammarjan94.github.io/SWD/SWD-3.0.0.apk) once. It opens offline and loads published web and forecast changes from GitHub Pages when online. **More → Automatic updates** shows the status. The app uses its own package and storage and can run alongside TMD. Native Android changes still require an APK update. See the [Android guide](phone/README.md).
+
+**Web app.** On Android, open the GitHub Pages link in Chrome and tap **Install SWD Weather** under **More**. If needed, use **Add to Home screen** from the browser menu. On iPhone, use **Share → Add to Home Screen** in Safari. Reopen the web app online to receive updates. The native APK remains a separate installation.
+
+### Earlier 2.9.7 packages and development history
 
 - The preview APK installs alongside the official app using pk.tmd.weather.swdpreview and separate storage. Keep TMD installed. A temporary preview certificate was used. A separately built preview may need removal of this test package before installation. Never remove TMD to install a preview.
 - The unsigned owner build retains pk.tmd.weather, version code 16, Android 8+, target API 34. Its six permissions match the previous release. Only the owner with the original signing key can make a compatible update. Verify the signed package against the original SHA-256 certificate fingerprint f1280960e7c9f0c27beebb91fe2ce7eb91364e65668eb9461a382e760aaae856 before release. The signing key is absent. Keep signing material outside chat and Git.

@@ -51,12 +51,21 @@ jobs:
           image='system-images;android-34;google_apis;x86_64'
           if [[ ! -w /dev/kvm ]]; then sudo setfacl -m "u:$(id -un):rw" /dev/kvm; fi
           "$tools/sdkmanager" --install "emulator" "platform-tools" "$image" > "$RUNNER_TEMP/sdk.log" || { tail "$RUNNER_TEMP/sdk.log"; exit 1; }
-          echo no | "$tools/avdmanager" create avd --force -n swd -k "$image" -d pixel_5
+          export ANDROID_USER_HOME="$RUNNER_TEMP/android"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          echo no | "$tools/avdmanager" create avd --force -n swd -k "$image" -d pixel_5 -p "$ANDROID_AVD_HOME/swd.avd"
+          test -s "$ANDROID_AVD_HOME/swd.avd/config.ini"
+          printf 'avd.ini.encoding=UTF-8\npath=%s/swd.avd\ntarget=android-34\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/swd.ini"
+          "$ANDROID_HOME/emulator/emulator" -list-avds
           export PATH="$ANDROID_HOME/platform-tools:$PATH"
           adb version
           adb start-server
-          "$ANDROID_HOME/emulator/emulator" -avd swd -no-window -noaudio -no-snapshot -no-boot-anim -gpu swiftshader_indirect -memory 2560 > "$RUNNER_TEMP/boot.log" 2>&1 &
+          "$ANDROID_HOME/emulator/emulator" -avd swd -no-window -noaudio -no-snapshot -no-boot-anim -gpu swiftshader -memory 2560 > "$RUNNER_TEMP/boot.log" 2>&1 &
           trap 'adb emu kill || true; tail -20 "$RUNNER_TEMP/boot.log"' EXIT
-          timeout 150 adb wait-for-device
+          pid=$!
+          sleep 4
+          kill -0 "$pid" || { cat "$RUNNER_TEMP/boot.log"; exit 1; }
+          timeout 100 adb wait-for-device
           timeout 210 bash -c 'until [[ $(adb shell getprop sys.boot_completed | tr -d "\r") == 1 ]]; do sleep 2; done'
           bash phone/qa/device.sh

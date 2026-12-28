@@ -10,3 +10,4 @@ trap 'kill "$server" 2>/dev/null || true; rm -rf "$dir"' EXIT
 curl -sf --retry 5 --retry-connrefused "$BASE_URL" >/dev/null
 python3 qa/ui.py pages
 python3 qa/pages-pwa.py
+python3 phone/qa/browser.py

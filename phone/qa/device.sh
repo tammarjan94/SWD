@@ -4,7 +4,7 @@ pkg=pk.swd.weather
 device_log(){ adb logcat -d -v brief -s SWDWeather:I AndroidRuntime:E chromium:E; }
 trap 'device_log; adb shell svc wifi enable; adb shell svc data enable' EXIT
 wait_log(){
-  for ((i=0;i<60;i++)); do
+  for ((i=0;i<30;i++)); do
     if grep -qF "$1" <<<"$(device_log)"; then return 0; fi
     sleep 2
   done
@@ -16,7 +16,7 @@ launch(){
   adb shell am start -W -n "$pkg/.Home"
   wait_log 'Ready '
 }
-adb shell input keyevent 82
+adb shell input keyevent 82\nadb shell wm dismiss-keyguard || true\nadb shell settings put global window_animation_scale 0
 adb shell dumpsys webviewupdate | head -12 || true
 adb install "$RUNNER_TEMP/seed.apk"
 seed=$(node -p "require('./.swd-build/site/swd-android.json').sha256.slice(0,12)")
