@@ -32,3 +32,9 @@ The [production source and runbook](ops/hosted/README.md) preserve the typed Wor
 The owner chose GitHub hosting. The [first build](https://github.com/tammarjan94/SWD/actions/runs/52376333248) ran all 19 automated checks, reproduced the December outlook, verified all 27 January values against the live NOAA file and passed five Chrome layouts. The swd-data branch holds the first grid, issue and catalog. The previous release and signed legacy download remain unchanged. The first run could not retrieve the optional RMM series. The follow-up build handles BOM method labels and checks a real browser restart offline.
 
 GitHub skipped the first publish job because the Pages source was unset. See [activation and verification](deploy/README.md). Confirm the current Actions run before treating the new host as live. One personal email address appears in historical author metadata. The Android PEM is a matching public certificate. No signing key was found by the scan.
+
+## 29 December 2026 PKT · GitHub Pages live
+
+The owner made the repository public and enabled the GitHub Actions publishing source. The [first live run](https://github.com/tammarjan94/SWD/actions/runs/52378290055) passed the build and publish jobs. The release at https://tammarjan94.github.io/SWD/ returned the January issue and all 27 original values, the expected installable app, share link, QR, and signed TMD 2.9.6 download. The browser tests received live weather and reopened Seasonal without a connection. The alternate RMM index ended in 2024 and was rejected as stale. The regional bulletin is independent of that optional feed.
+
+Future Android builds now use the Pages feed and the same QR and share destination. Keep the old official download intact until a replacement is signed and tested. The original site remains separate. Confirm the next timed check in swd-data and review the March archive before the April release.

@@ -53,7 +53,7 @@ write(site+'/web.js',scoped(js));
 write(site+'/records.js',scoped(txt(site+'/records.js')));
 write(site+'/main.js',replace(txt(site+'/main.js'),'Weather requests send the selected coordinates to data providers, directly or through the SWD server.','This version contacts weather services directly. GitHub hosts the site and the shared rainfall archive.'));
 let panels=txt(site+'/panels.js');
-const install='<button type="button" data-install-swd class="getandroid install-swd"><span>Install SWD Weather<small>Home screen app · Automatic updates</small></span></button>';
+const install='<button type="button" data-install-swd class="getandroid install-swd"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M12 6v8m-3-3 3 3 3-3m-4 7h2"/></svg><span>Install SWD Weather<small>Home screen app · Automatic updates</small></span></button>';
 write(site+'/panels.js',scoped(replace(panels,'<a class="getandroid" href="/TMD-2.9.6.apk"',install+'<a class="getandroid" href="/TMD-2.9.6.apk"')));
 write(site+'/web.css',txt(site+'/web.css')+'\n.install-swd{width:100%;border:0;text-align:left;cursor:pointer}.install-swd small{display:block}.installed-swd [data-install-swd]{display:none}\n');
 write(site+'/install.js',scoped(txt('deploy/install.js')));

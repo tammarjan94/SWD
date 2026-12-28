@@ -1,0 +1,32 @@
+name: SWD Android compatibility
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'android/app/**'
+      - 'android/tools/build-unsigned.sh'
+      - 'android/tools/setup-android.py'
+      - 'qa/live.cjs'
+      - '.github/workflows/android.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Check native sharing and the live Pages bulletin
+        run: |
+          node -e 'const q=require("./qa/live.cjs"); Promise.all([q.homepage(),q.feed()]).then(console.log)'
+      - name: Compile a disposable Android build and check its packaged files
+        run: |
+          python3 android/tools/setup-android.py
+          bash android/tools/build-unsigned.sh

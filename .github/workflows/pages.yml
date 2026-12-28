@@ -118,6 +118,7 @@ jobs:
           sparse-checkout: |
             deploy
             ops/hosted/web/worker
+            qa
       - uses: actions/setup-node@v6
         with:
           node-version: 24
@@ -132,3 +133,13 @@ jobs:
             sleep 15
           done
           exit 1
+
+      - name: Verify live weather, Service Worker and offline start on Pages
+        if: github.event_name != 'schedule'
+        env:
+          BASE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/swd-live"
+          source "$RUNNER_TEMP/swd-live/bin/activate"
+          python -m pip install --quiet playwright==1.55.0
+          CHROMIUM="$(command -v google-chrome)" python3 qa/pages-pwa.py

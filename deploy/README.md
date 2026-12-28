@@ -13,7 +13,7 @@ SWD uses the [main branch](https://github.com/tammarjan94/SWD/tree/main) for cod
 
 Edit web/shell.html and web/public on main. The workflow adds the scoped manifest, icons, installation controls, share links and service worker. Only the built site directory is uploaded. GitHub hosts the files, forecasts and automation. Live weather, maps and search come directly from the existing weather providers. Missing or delayed sources may cause gaps.
 
-Online reopening gets current code. The installed app checks for a new version when returning from the background and waits when a sheet or input is active. Offline startup uses cached code and regional tables. Fresh weather needs a connection. The **More** tab retains the signed legacy TMD 2.9.6 APK. Updating an existing native package still requires a compatible signed Android build. Its original configuration remains in the native source until the new URL is verified.
+Online reopening gets current code. The installed app checks for a new version when returning from the background and waits when a sheet or input is active. Offline startup uses cached code and regional tables. Fresh weather needs a connection. The **More** tab retains the signed legacy TMD 2.9.6 APK. Updating an existing native package still requires a compatible signed Android build. The Android source now points to the verified Pages bulletin and uses the same QR and WhatsApp address. This changes future builds only.
 
 ## Forecast operations
 

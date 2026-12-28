@@ -20,7 +20,9 @@ for n in ['apk-ui','web-ui']:
 for n in ['rollover','feed','rebuild','worker','regression','overall']:
  log=(r/'evidence'/(n+'.log')).read_text()
  assert 'PASS' in log and 'Traceback' not in log and 'FAIL' not in log
-assert (r/'web/public/TMD-QR.png').read_bytes()==(assets/'qr.png').read_bytes()
+assert sha256((assets/'qr.png').read_bytes()).hexdigest()=='398241ea51764a7d023e44a6c3421f26c71b416f3568009c75c57d47ac627aef'
+if (r/'.swd-build/site/TMD-QR.png').exists():
+ assert (r/'.swd-build/site/TMD-QR.png').read_bytes()==(assets/'qr.png').read_bytes()
 assert sha256((r/'web/public/TMD-2.9.6.apk').read_bytes()).hexdigest()=='27d9d67ba2d8a0f09b287ffdf75cce20f80b599f5b36467f7567a0a12dc74f8b'
 print('PASS QR bytes and previous official download.')
 assert (r/'web/public/bulletin.json').read_bytes()==(assets/'issued.json').read_bytes()

@@ -11,10 +11,10 @@ import android.widget.Toast;
 import java.io.OutputStream;
 
 final class Climate {
-    static final String SITE="https://tmd-rain-pk.workspace-296761.chatgpt.site";
+    static final String SITE="https://tammarjan94.github.io/SWD/";
     static String address(String route,Uri uri){
         switch(route){
-            case "bulletin": return SITE+"/bulletin.json";
+            case "bulletin": return SITE+"bulletin.json";
             case "nino": return "https://psl.noaa.gov/data/correlation/nina34.anom.data";
             case "dmi": return "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data";
             case "ao": return "https://psl.noaa.gov/data/correlation/ao.data";

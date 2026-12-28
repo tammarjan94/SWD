@@ -1,19 +1,23 @@
 # SWD Weather 2.9.7
 
-**29 December 2026, Pakistan time** · [Open SWD Weather](https://tmd-rain-pk.workspace-296761.chatgpt.site). The existing public website now serves SWD. The January rainfall bulletin, hosted NOAA source check and saved issue were verified. See the [hosted release](ops/hosted/README.md) and [test record](evidence/hosted-2026-12-29.log). The Android build remains a private preview.
+**[Open SWD Weather](https://tammarjan94.github.io/SWD/)** · [Install on a phone](#phone-and-website) · [Live forecast status](https://tammarjan94.github.io/SWD/bulletin-status.json)
+
+On 29 December 2026 the [first public GitHub deployment](https://github.com/tammarjan94/SWD/actions/runs/52378290055) verified the site, the January 2027 rainfall update and the signed legacy download. The [original website](https://tmd-rain-pk.workspace-296761.chatgpt.site) remains available separately.
 
 ## GitHub Pages
 
 [SWD deployment guide](deploy/README.md) · [Actions](https://github.com/tammarjan94/SWD/actions/workflows/pages.yml) · [Forecast archive](https://github.com/tammarjan94/SWD/tree/swd-data)
 
-The GitHub build creates the website and installable phone app together. The workflow checks new issues at 07:00 Pakistan time and records them separately from the code. Confirm a successful **publish** job before switching to the new address. The existing public site above stays available during migration.
+The GitHub build creates the website and installable phone app together. The workflow checks new issues at 07:00 Pakistan time and records them separately from the code. Check both **build** and **publish** in Actions after a release. Only a successful publish changes the public files.
 
 ## Phone and website
 
+On Android, open the GitHub Pages link in Chrome and tap **Install SWD Weather** under **More**. If needed, use **Add to Home screen** from the browser menu. On iPhone, use **Share → Add to Home Screen** in Safari. Reopen the web app online to receive updates. The native APK remains a separate installation.
+
 - The preview APK installs alongside the official app using pk.tmd.weather.swdpreview and separate storage. Keep TMD installed. A temporary preview certificate was used. A separately built preview may need removal of this test package before installation. Never remove TMD to install a preview.
 - The unsigned owner build retains pk.tmd.weather, version code 16, Android 8+, target API 34. Its six permissions match the previous release. Only the owner with the original signing key can make a compatible update. Verify the signed package against the original SHA-256 certificate fingerprint f1280960e7c9f0c27beebb91fe2ce7eb91364e65668eb9461a382e760aaae856 before release. The signing key is absent. Keep signing material outside chat and Git.
-- The web source runs with Node 24.24 and its supplied package lock. See web/README.md. Its download points to the last officially signed TMD 2.9.6 APK and labels it as legacy. A preview cannot replace that signed download. The GitHub build directs QR and WhatsApp to the Pages URL. The original release points to https://tmd-rain-pk.workspace-296761.chatgpt.site. The portable web directory keeps the release snapshot for offline tests. Production uses the server overlay in ops/hosted.
-- A linked 07:00 Pakistan time check refreshes the archive independently of open phones. The server accepts only verified grids. The 1 April revision requires the archived March file. The 1 May final and subsequent December calendars require reviewed new inputs. No future final was issued during deployment.
+- The web source runs with Node 24.24 and its supplied package lock. See web/README.md. Its download points to the last officially signed TMD 2.9.6 APK and labels it as legacy. A preview cannot replace that signed download. The GitHub build and the next native build use the same Pages URL for the bulletin, QR and WhatsApp. The original release points to https://tmd-rain-pk.workspace-296761.chatgpt.site. The portable web directory keeps the release snapshot for offline tests. GitHub Actions reuses the issue logic from ops/hosted and generates the shared static bulletin.
+- A linked 07:00 Pakistan time check refreshes the archive independently of open phones. The collector accepts only verified grids. The 1 April revision requires the archived March file. The 1 May final and subsequent December calendars require reviewed new inputs. No future final was issued during deployment.
 - The live web client was checked in Chromium. The Android bridge destination and shared client code were checked at source level. Device-specific functions including GPS, permission prompts, upgrade and widgets still require a handset test.
 
 ## What changed
@@ -45,4 +49,4 @@ python qa/feed.py
 (cd android && python region/verify.py)
 ~~~
 
-Review project history and author email visibility before publication. The original public address remains separate. A forecast feed update does not install a native app. A compatible Android release needs the original owner signature.
+GitHub history and author metadata are public. The original public address remains separate. A forecast feed update does not install a native app. A compatible Android release needs the original owner signature.

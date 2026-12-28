@@ -432,7 +432,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  id('more').addEventListener('click',e=>{if(e.target.closest?.('[data-archive]'))window.Device?.regional?.()});
  id('more').addEventListener('click',e=>{
   if(e.target.closest('[data-whatsapp]'))window.Device?.shareLink?.();
-  if(e.target.closest('[data-tmd-qr]'))sheet('Share SWD Weather','<div class="tmd-qr-sheet"><p>Scan to open the weather website.</p><img src="qr.png" alt="Weather website QR code" width="270" height="270"><p class="tmd-qr-url">https://tmd-rain-pk.workspace-296761.chatgpt.site</p></div>');
+  if(e.target.closest('[data-tmd-qr]'))sheet('Share SWD Weather','<div class="tmd-qr-sheet"><p>Scan to open the weather website.</p><img src="qr.png" alt="Weather website QR code" width="270" height="270"><p class="tmd-qr-url">https://tammarjan94.github.io/SWD/</p></div>');
  });
  window.tmdPointTools=()=>go("seasons");
  window.goBack=()=>{if(!popup&&['earth','map','systems','seasons'].includes(tab)&&satellite?.exitFull?.())return true;if(popup){dismiss();return true}if(tab!=='now'){go('now');return true}return false};
