@@ -24,7 +24,7 @@ function add(entry){
 const read=name=>JSON.parse(fs.readFileSync(name,'utf8'));
 function records(archivePath=archive){return fs.readdirSync(archivePath).filter(n=>n.endsWith('.json')&&n!=='initial.json').sort().map(n=>{
  const r=I.validate(read(path.join(archivePath,n)),s.province);
- if(n!==I.uid(r)+'.json')throw Error('Record identity mismatch');
+ if(String(r.year)!==path.basename(archivePath)||n!==I.uid(r)+'.json')throw Error('Record identity mismatch');
  return r;
 }).sort((a,b)=>a.issued.localeCompare(b.issued))}
 function emit(){
@@ -38,16 +38,27 @@ function emit(){
  fs.writeFileSync(file,JSON.stringify({schema:1,records:all})+'\n');fs.renameSync(file,target);
  console.log('Checked',day,'PKT. Updates:',all.length);
 }
-async function accept(buf,m,allowApril){
+async function accept(buf,m){
  const q=buf.buffer.slice(buf.byteOffset,buf.byteOffset+buf.length);
  const r=await I.fromGrid(q,m,areas,R.grid,false,year);
  add(r);
- if(m===4&&day<year+'-04-01'){const name=path.join(archive,r.sha256+'.march');if(!fs.existsSync(name))fs.writeFileSync(name,buf,{flag:'wx'});if(digest(fs.readFileSync(name))!==r.sha256)throw Error('March grid mismatch')}
- if(allowApril&&m===4&&day>=year+'-04-01'){
-  if(day===year+'-04-01'||records().some(t=>t.kind==='april'&&t.sha256===r.sha256))
-   add(await I.fromGrid(q,m,areas,R.grid,true,year));
-  else console.log('No dated March intake for the 1 April issue. No backdating.');
+ if(m===4&&day<year+'-04-01'){
+  const name=path.join(archive,r.sha256+'.march');
+  if(!fs.existsSync(name))fs.writeFileSync(name,buf,{flag:'wx'});
+  if(digest(fs.readFileSync(name))!==r.sha256)throw Error('March grid mismatch');
  }
+}
+async function april(){
+ // Only the bytes accepted before the cutoff can supply the four monsoon leads.
+ const previous=records().filter(r=>r.kind==='month'&&r.m===4).at(-1);
+ const file=previous&&path.join(archive,previous.sha256+'.march');
+ if(!file||!fs.existsSync(file))throw Error('Missing archived March grid');
+ const buf=fs.readFileSync(file);
+ if(digest(buf)!==previous.sha256)throw Error('Archived March grid checksum mismatch');
+ const q=buf.buffer.slice(buf.byteOffset,buf.byteOffset+buf.length);
+ const revision=await I.fromGrid(q,4,areas,R.grid,true,year);
+ if(revision.cutoff!==previous.cutoff)throw Error('Archived March cutoff mismatch');
+ add(revision);
 }
 async function retrieve(key){
     const url='https://ftp.cpc.ncep.noaa.gov/NMME/realtime_anom/ENSMEAN/'+key+'0800/NMME.prate.'+key+'.ENSMEAN.anom.nc';
@@ -61,7 +72,7 @@ async function main(){
  const start={kind:'initial',year:2027,issued:'2026-12-07',cutoff:'2026-12-07',method:'December calendar',areas:I.ids.map(i=>areas[i])};
  if(year===2027)keep('initial.json',JSON.stringify(start)+'\n');
  if(cmd==='bootstrap'&&year===2027){
-  await accept(fs.readFileSync(root+'/android/region/checks/NMME.prate.202612.ENSMEAN.anom.nc'),1,false);
+  await accept(fs.readFileSync(root+'/android/region/checks/NMME.prate.202612.ENSMEAN.anom.nc'),1);
   const bundled=JSON.stringify({schema:1,records:records().filter(r=>r.m===1)})+'\n';
   for(const target of [A,P]){
    const filename=target+'/issued.json';
@@ -71,31 +82,30 @@ async function main(){
  }else if(cmd==='daily'){
   if(year>2027&&!records().some(r=>r.kind==='december')){
    if(!day.startsWith((year-1)+'-12-')||!arg)throw Error('Reviewed December analogue counts required. Previous issues remain available.');
-   const baseline=read(arg);
+   const review=fs.readFileSync(arg),baseline=JSON.parse(review);
    if(baseline.year!==year||baseline.reviewed!==true)throw Error('Missing December input review');
    const buf=await retrieve(I.cycle(1,year)),q=buf.buffer.slice(buf.byteOffset,buf.byteOffset+buf.length);
    const jan=await I.fromGrid(q,1,areas,R.grid,false,year);
    const fields=Object.fromEntries(Array.from({length:8},(_,j)=>[j+1,R.grid(q,1,areas,j+1,year)]));
    const dec={year,kind:'december',method:'December calendar',issued:day,cutoff:jan.cutoff,cycle:jan.cycle,
-    counts:baseline.counts,years:baseline.years,fields,sha256:digest(Buffer.concat([buf,fs.readFileSync(arg)]))};
+    counts:baseline.counts,years:baseline.years,fields,sha256:digest(Buffer.concat([buf,review]))};
    I.validate(dec,s.province);I.annual(areas,dec);add(dec);add(jan);
+   // January is the only eligible month in December. Reuse this exact vintage.
+   return emit();
   }
   for(let m=1;m<=12;m++){
    const key=I.cycle(m,year),now=day.replaceAll('-','').slice(0,6);
    if(key>now)continue;
    // Recheck the open cycle for corrected files. Preserve every distinct vintage.
-   if(key<now&&records().some(r=>r.m===m))continue;
+   if(key<now&&records().some(r=>r.kind==='month'&&r.m===m))continue;
    try{
     const buf=await retrieve(key);
-    await accept(buf,m,false);
+    await accept(buf,m);
    }catch(e){console.warn('Missing verified NMME cycle',key,e.message);process.exitCode=2}
   }
   if(day===year+'-04-01'&&!records().some(r=>r.kind==='april')){
-   // The lead fields must match a run actually ingested by the March cutoff.
-   const previous=records().filter(r=>r.m===4).at(-1);
-   if(previous&&fs.existsSync(archive+'/'+previous.sha256+'.march')){
-    await accept(fs.readFileSync(archive+'/'+previous.sha256+'.march'),4,true);
-   }else{console.warn('Missing archived March grid. Initial issue retained.');process.exitCode=2}
+   try{await april()}
+   catch(e){console.warn(e.message+'. No April revision issued.');process.exitCode=2}
   }
   if(day>=year+'-05-01'&&!records().some(r=>r.kind==='may')){
    if(day===year+'-05-01'&&arg)final(arg);

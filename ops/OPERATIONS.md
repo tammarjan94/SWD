@@ -20,7 +20,8 @@ Area IDs follow the original code. Overall is 0, Eastern 2, Southeastern 1, Lowe
 
 ## Release checks
 
-1. Verify that the issue is immutable and source-dated by running node ops/collect.cjs check. The first 2027 monthly fixture is reproducible with the bootstrap command in its original cycle. Check the allowed target year and the inputs for the selected run.
-2. Run node ops/replay.cjs and node qa/rollover.cjs. Review the data, archive hashes and score differences. Tests with simulated future data must never enter ops/archive.
-3. Produce the web build and run the checks described in README.md. Release only approved changes to the existing host. Confirm that its returned bulletin matches the archive and that the original URL and QR still resolve.
-4. If an Android release is needed, verify the owner-signed APK certificate, install over TMD on a controlled test phone, then check all native actions. Do not substitute the preview signature for the owner's. Update the official download and descriptive text together only after verification.
+1. Run `node --test qa/collector.cjs` with Node 24. The test runs the collector in temporary directories with a simulated clock and a local copy of the December 2026 grid. It makes no live requests. The collector checks the forecast year against the archive directory. On 1 April it verifies the archived March bytes and cutoff against the monthly record before calculating the revision. A missing or changed source prevents that revision. The first reviewed December run uses the same download for the annual outlook and January update.
+2. Verify that the issue is immutable and source-dated by running node ops/collect.cjs check. The first 2027 monthly fixture is reproducible with the bootstrap command in its original cycle. Check the allowed target year and the inputs for the selected run.
+3. Run node ops/replay.cjs and node qa/rollover.cjs. Review the data, archive hashes and score differences. Tests with simulated future data must never enter ops/archive.
+4. Produce the web build and run the checks described in README.md. Release only approved changes to the existing host. Confirm that its returned bulletin matches the archive and that the original URL and QR still resolve.
+5. If an Android release is needed, verify the owner-signed APK certificate, install over TMD on a controlled test phone, then check all native actions. Do not substitute the preview signature for the owner's. Update the official download and descriptive text together only after verification.

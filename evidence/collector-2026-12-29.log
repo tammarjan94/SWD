@@ -1,0 +1,34 @@
+SWD 2.9.7 | 29 December 2026 PKT | Private collector tests
+Node 24.24.0. Disposable archives, simulated provider and clock. No live release.
+Before the fix, replacing the March file could create a new monthly and April issue. December fetched the same cycle twice.
+After the fix
+✔ Bundled grid, daily refresh and retry leave the January issue unchanged (1157.361829ms)
+✔ Missing, corrupt, mismatched or future inputs retain the last feed (822.244831ms)
+✔ New monthly grids and corrections are retained without rewriting previous issues (1159.77834ms)
+✔ 1 April starts at midnight PKT and uses only the archived March leads (895.796191ms)
+✔ A March file first seen in April cannot be backdated (862.665988ms)
+✔ A changed March file cannot substitute for the archived source on 1 April (368.347056ms)
+✔ Missing and historical May packets never produce a final or a late issue (1846.453905ms)
+✔ A missing final cannot be issued a day late (112.455474ms)
+✔ A record copied into another year cannot duplicate a forecast (123.325962ms)
+✔ December rollover requires review and reads the new grid once (639.713495ms)
+✔ Removing a previously published record cannot truncate the bulletin (162.175427ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8453.236477
+PASS Shared feed browser simulation. Reused historical inputs blocked. Missing final falls back to April. Dated initial restored. Saved May survives offline. Central segregated.
+PASS 96 synthetic TJ Rain 5.6 packets against supplied baseline, 768 three-hour windows, 5 output types. Zero differences.
+PASS • All 84 previously correct R4 ERA5 seasonal classifications preserved. No unissued year.
+80 regional system checks passed.
+25 motion checks passed
+Checked 2026-12-29 PKT. Updates: 1
+PASS issue-date and cutoff guards, wrong grid, 64 monthly fields, 136 calendar reproductions, April leads, missing May inputs and year rollover. Synthetic future inputs used only in memory.
+PASS Overall Sindh vs GPCC Common [ 12, 34, 54.615021734282365, 8 ]
+PASS Overall Sindh vs GPCC GPCC scale [ 13, 37, 37.84219538824247, 9 ]
+PASS 32 December reproductions, including reconstructed Eastern and Central Sindh.
+PASS frozen 2026 packet accepted without modifying inputs.
