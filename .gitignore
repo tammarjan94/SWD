@@ -5,3 +5,8 @@ android/out/
 *.jks
 *.p12
 *.key
+
+/.swd-build/
+/.netlify/
+/node_modules/
+.env*

@@ -1,0 +1,56 @@
+29 December 2026 | SWD owner-hosting preflight
+Inputs based on d9042b002c1cbc41bad1c935adb49b4648bd43e5.
+Clean local npm ci and production-mode build with a reserved example URL.
+No deployment or external account connection is implied by this test.
+The local QR code decoded to the same build origin and the initial bulletin matched the January archive.
+Browser QA in the isolated build showed Today, installation controls, the legacy download, WhatsApp and the Southeastern Sindh outlook.
+The data store tests used the Netlify Blobs emulator. Old collector tests ran separately.
+Function packaging used @netlify/zip-it-and-ship-it 16.9.2.
+
+✔ Original app shell, assets, Today, seven tabs, protected engines and legacy APK (36.232111ms)
+✔ Installation, release identity, QR, WhatsApp and protected server routes (1.209059ms)
+✔ Blocked writes, private provider allowlist and unchanged NMME target (4.026518ms)
+✔ Preview uses an isolated seed with no access to live storage (1.670782ms)
+✔ Real December file through the Netlify storage emulator, new session, provider failure and deduplication (283.363981ms)
+✔ Conditional writes block duplicate creation, stale updates and corrupted grids (17.933455ms)
+✔ Opening online uses the latest build. A network failure restores the stored shell. (9.166373ms)
+✔ An installed app refreshes after a published change, without disrupting a form or repeating a reload (1.179164ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 554.099925
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3422.384163
+bulletin js 428018 undefined [
+  {
+    pattern: '/bulletin.json',
+    literal: '/bulletin.json',
+    methods: [],
+    prefer_static: undefined
+  },
+  {
+    pattern: '/bulletin-status.json',
+    literal: '/bulletin-status.json',
+    methods: [],
+    prefer_static: undefined
+  }
+] 2
+daily js 427777 0 2 * * * [] 2
+weather js 351479 undefined [
+  {
+    pattern: '/net/:endpoint',
+    expression: '^\\/net(?:\\/([^\\/]+?))\\/?$',
+    methods: [],
+    prefer_static: undefined
+  }
+] 2

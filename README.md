@@ -2,6 +2,10 @@
 
 **29 December 2026, Pakistan time** · [Open SWD Weather](https://tmd-rain-pk.workspace-296761.chatgpt.site). The existing public website now serves SWD. The January rainfall bulletin, hosted NOAA source check and saved issue were verified. See the [hosted release](ops/hosted/README.md) and [test record](evidence/hosted-2026-12-29.log). The Android build remains a private preview.
 
+## Owner hosting
+
+The [Git-connected hosting configuration](deploy/README.md) builds the same website and installable SWD app from main. It includes the weather relay, rolling issue archive and morning schedule. This is a prepared migration. Verify the destination account and production URL before switching users away from the working link above.
+
 ## Phone and website
 
 - The preview APK installs alongside the official app using pk.tmd.weather.swdpreview and separate storage. Keep TMD installed. A temporary preview certificate was used. A separately built preview may need removal of this test package before installation. Never remove TMD to install a preview.
