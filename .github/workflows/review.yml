@@ -1,0 +1,29 @@
+name: SWD publication checks
+on:
+  push:
+    paths:
+      - deploy/review_sources.py
+      - .github/workflows/review.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Review repository history without printing file contents
+        run: python deploy/review_sources.py
+      - name: Check current Pages status
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/pages" --jq '"SWD-RESULT GitHub Pages " + .build_type + " " + .status'; then
+            echo 'SWD-RESULT Pages configured'
+          else
+            echo 'SWD-RESULT No visible Pages configuration'
+          fi
