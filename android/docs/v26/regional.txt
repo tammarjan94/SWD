@@ -1,0 +1,9 @@
+PASS gfs_seamless 2026-12-25T12:00:00.000Z  WD 35.08 / 63.54 -> local grid 35.40 / 64.16
+PASS ecmwf_ifs025 2026-12-25T12:00:00.000Z  WD 35.18 / 64.32 -> local grid 35.61 / 64.38
+PASS neargfs_seamless 2026-12-25T12:00:00.000Z  WD 35.29 / 64.06 -> local grid 35.56 / 64.19
+PASS winter 2024-02-29T12:00:00.000Z  WD 38.59 / 54.78 -> local grid 38.49 / 54.12
+PASS tropgfs_seamless 2026-12-25T06:00:00.000Z  low -15.46 / -148.77 (22 km) -> broad low -15.43 / -148.79 (18 km)
+PASS remal 2024-05-26T03:00:00.000Z  low 20.34 / 88.88 (74 km) -> broad low 20.30 / 88.97 (66 km)
+PASS dana 2024-10-24T12:00:00.000Z  low 20.30 / 87.85 (67 km) -> broad low 20.30 / 88.00 (77 km)
+PASS bipar 2023-06-14T12:00:00.000Z  low 22.01 / 66.54 (16 km) -> local grid 21.80 / 66.94 (33 km)
+8 model replays passed. Distances, where shown, are model offsets from dated agency positions.

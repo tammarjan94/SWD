@@ -1,0 +1,1 @@
+PASS. Location input, local clocks and DST, ring geography, cycles, map bounds and missing inputs.

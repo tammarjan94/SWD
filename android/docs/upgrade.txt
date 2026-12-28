@@ -1,0 +1,5 @@
+PASS 2.2 package, label, version, single signer, alignment and engine
+PASS 2.3 package, label, version, single signer, alignment and engine
+PASS forecast loader and engine are byte-identical to 2.2
+PASS all packaged assets match source
+APK SHA-256 c6464ce30b466dd90b145e2178f15fe4953ab3818f7410b510b4d406b82c1d5a

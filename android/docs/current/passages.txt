@@ -1,0 +1,8 @@
+Proximity pairs 129 different lows 22 site months 70
+origin
+Eastern box first             10
+Other or unobserved origin    12
+Name: track_id, dtype: int64
+Checked 288 of 288
+Eastern box first 34 14 18 31
+Any nearby track 70 28 36 54

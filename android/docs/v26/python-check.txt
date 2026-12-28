@@ -1,0 +1,10 @@
+Maximum absolute error against unrounded independent probabilities 4.9994920492957284e-06
+Verified all 9504 rain classifications and probabilities. Corrected 53 lost 10 changed pick 89
+Month, lead and site pairs 864
+All 9504 (np.int64(4275), np.int64(1271), np.int64(2310)) (np.int64(4318), np.int64(1281), np.int64(2297))
+Monsoon 3168 (np.int64(1287), np.int64(448), np.int64(900)) (np.int64(1287), np.int64(448), np.int64(900))
+Lahore 528 (np.int64(209), np.int64(57), np.int64(149)) (np.int64(209), np.int64(57), np.int64(149))
+Sindh 2112 (np.int64(1106), np.int64(357), np.int64(534)) (np.int64(1106), np.int64(357), np.int64(534))
+Punjab 2112 (np.int64(813), np.int64(376), np.int64(426)) (np.int64(813), np.int64(376), np.int64(426))
+Khyber Pakhtunkhwa 2640 (np.int64(1120), np.int64(236), np.int64(547)) (np.int64(1120), np.int64(236), np.int64(547))
+Balochistan 2640 (np.int64(1236), np.int64(302), np.int64(803)) (np.int64(1279), np.int64(312), np.int64(790))

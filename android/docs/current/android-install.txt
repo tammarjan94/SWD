@@ -1,0 +1,35 @@
+List of devices attached
+emulator-5554	device
+
+Current WebView Update Service state
+  Fallback logic enabled: true
+  Multiprocess enabled: true
+  Current WebView package (name, version): (com.android.webview, 66.0.3359.158)
+  Minimum WebView version code: 336015815
+  Number of relros started: 1
+  Number of relros finished: 1
+  WebView package dirty: false
+  Any WebView package installed: true
+  Preferred WebView package (name, version): (com.android.webview, 66.0.3359.158)
+Performing Streamed Install
+Success
+Starting: Intent { cmp=pk.tmd.weather/.Main }
+    userId=10067
+    versionCode=8 minSdk=26 targetSdk=34
+    firstInstallTime=2026-12-26 10:46:29
+ready
+Performing Streamed Install
+Success
+    userId=10067
+    versionCode=9 minSdk=26 targetSdk=34
+    firstInstallTime=2026-12-26 10:46:29
+Starting: Intent { cmp=pk.tmd.weather/.Main }
+12-26 11:02:59.741  3382  3382 I chromium: [INFO:CONSOLE(194)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/rainfall.js (194)
+12-26 11:02:59.741  3382  3382 I chromium: [INFO:CONSOLE(28)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/seasondata.js (28)
+12-26 11:03:00.033  3382  3382 I chromium: [INFO:CONSOLE(107)] "Uncaught TypeError: Object.entries(...).flatMap is not a function", source: https://tmd.invalid/analyst.js (107)
+12-26 11:03:00.243  3382  3382 I chromium: [INFO:CONSOLE(227)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/season.js (227)
+12-26 11:03:00.266  3382  3382 I chromium: [INFO:CONSOLE(29)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/paths.js (29)
+12-26 11:03:00.292  3382  3382 I chromium: [INFO:CONSOLE(126)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/trackmap.js (126)
+12-26 11:03:00.293  3382  3382 I chromium: [INFO:CONSOLE(96)] "Uncaught SyntaxError: Unexpected token .", source: https://tmd.invalid/tracker.js (96)
+12-26 11:03:00.457  3382  3382 I chromium: [INFO:CONSOLE(4)] "Uncaught SyntaxError: Unexpected token ?", source: https://tmd.invalid/main.js (4)
+OK: killing emulator, bye bye

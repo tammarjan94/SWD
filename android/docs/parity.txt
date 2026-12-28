@@ -1,0 +1,3 @@
+18 verbatim sections checked.
+89 live input comparisons passed. 712 three-hour windows. No output differences.
+PASS. Location input, local clocks and DST, ring geography, cycles, map bounds and missing inputs.

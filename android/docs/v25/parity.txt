@@ -1,0 +1,2 @@
+18 verbatim sections checked.
+85 live input comparisons passed. 680 three-hour windows. No output differences.

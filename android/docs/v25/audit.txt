@@ -1,0 +1,31 @@
+Rows of within-month rank comparisons (includes missing) 49248
+2 months ahead, |development rho| >= .3
+eligible, reversed in later years, full-period GPCP opposes ERA5 1213 633 166
+Same-calendar-month median rank correlation era5_gpcp_rank      0.742736
+era5_chirps_rank    0.434297
+dtype: float64
+2021–24 same sign departures 683 of 864
+CFSv2 opposite categories 671 out of 6912
+NMME opposite categories 942 out of 6912
+TMD opposite categories 684 out of 6912
+CFSv2 reversals where TMD amount class correct 79 reverse 86
+NMME reversals where TMD amount class correct 31 reverse 22
+Largest errors by CFSv2 with opposite rainfall category
+ site  target  lead  actual    normal  estimate  cfs_mm_delta  nmme_mm_delta
+   12 2023-03     1    45.1 205.81333 198.03637        34.195         -1.284
+   11 2022-04     3    21.3 160.20000 146.42534        42.984         18.758
+   14 2022-04     5    39.5 151.98667 145.92912        29.094          0.372
+    7 2023-08     2     6.1 126.48333 119.55891        -0.313         -1.606
+   15 2024-04     3   125.5  22.20333  26.70819       -13.074         -1.113
+Site/month 0 1 wet day rate (system nearby / absent) 0.024 0.015 n nearby 211
+Site/month 0 7 wet day rate (system nearby / absent) 0.59 0.121 n nearby 105
+Site/month 0 8 wet day rate (system nearby / absent) 0.652 0.117 n nearby 138
+Site/month 5 1 wet day rate (system nearby / absent) 0.251 0.155 n nearby 446
+Site/month 5 7 wet day rate (system nearby / absent) 0.909 0.58 n nearby 11
+Site/month 5 8 wet day rate (system nearby / absent) 0.867 0.6 n nearby 15
+Site/month 10 1 wet day rate (system nearby / absent) 0.206 0.116 n nearby 457
+Site/month 10 7 wet day rate (system nearby / absent) 0.5 0.532 n nearby 8
+Site/month 10 8 wet day rate (system nearby / absent) 0.636 0.61 n nearby 11
+Site/month 15 1 wet day rate (system nearby / absent) 0.239 0.191 n nearby 439
+Site/month 15 7 wet day rate (system nearby / absent) 0.833 0.214 n nearby 6
+Site/month 15 8 wet day rate (system nearby / absent) 0.875 0.165 n nearby 16

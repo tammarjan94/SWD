@@ -1,0 +1,5 @@
+PASS H63 automatic batch, metadata and eight chronological slots
+PASS 8 actual H63 PNGs match independent Python masks in every grid cell
+PASS Recheck reuses identical frames
+PASS New provider time fetches one new frame
+PASS Wrong server timestamps rejected and caches isolated by location

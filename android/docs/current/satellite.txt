@@ -1,0 +1,11 @@
+Frames        size  <lambda_0>  <lambda_1>
+layer                              
+h63     284         281         282
+im      488         488         488
+ir108   284         281         282
+      file_ok       visible       ir_gray
+         size   sum     sum count   count
+layer                                    
+h63       536   532   134.0   532       0
+im       8784  8784  1433.0  8784       0
+ir108     536   532     0.0     0     532

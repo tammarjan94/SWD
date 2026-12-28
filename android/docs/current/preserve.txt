@@ -1,0 +1,3 @@
+Original records [('2.6', 1798203600000)]
+After upgrade [('2.6', 1798203600000), ('2.7', 1798290000000)]
+PASS signed 2.6 to signed 2.7 same-origin storage simulation. An existing 12-month IndexedDB run survived byte-for-byte as JSON, a 2.7 run was added and local storage survived. Chromium simulation only.

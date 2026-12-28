@@ -1,0 +1,3 @@
+PASS 3960 point / issue / lead / variable projections, probability sums and input cutoffs
+PASS future input mutation, withheld signals, missing indices, malformed grids, MJO tables and distant location
+PASS four December 2026 NOAA CPC grids against independent netCDF4 samples and NOAA/BoM index readers

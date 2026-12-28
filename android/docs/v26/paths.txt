@@ -1,0 +1,3 @@
+PASS Lahore tehsils, district and pin are distinct, distant site gets its own pin
+PASS hit, bypass, receding, old scan, age-adjusted ETA, rapid decay, incomplete and out-of-range estimates
+PASS regional eastward 40 km/h, missing interval, transparent field, stationary field and malformed raster

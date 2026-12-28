@@ -1,0 +1,1 @@
+PASS offline HTML. 288 case views and 8,784 daily comparisons, 168 misses, 120 correct, 19 regressions and 28 recoveries. Shadi Palli date selection and factor table. Widths 320, 393, 763 and 1040 px.

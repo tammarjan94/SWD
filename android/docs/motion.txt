@@ -1,0 +1,26 @@
+PASS  Approaching east at 40 km/h
+PASS  Projected entry and exit use the footprint
+PASS  Scan age advances the track
+PASS  Age limits suppress precise times
+PASS  Old data rejected
+PASS  Future data rejected
+PASS  Lateral pass
+PASS  Outbound motion
+PASS  Stationary echo
+PASS  North-south axis
+PASS  Overhead
+PASS  Beyond the two-hour horizon
+PASS  No end beyond the horizon
+PASS  Growing signal
+PASS  Weakening signal
+PASS  Rapid decay suppresses timing
+PASS  Weaker then vanished
+PASS  Sudden turn
+PASS  Ambiguous merge
+PASS  Missing middle frame
+PASS  Missing last frame
+PASS  Repeated time
+PASS  Broad area
+PASS  Isolated noise
+PASS  Blank is not a dry report
+25 motion checks passed.

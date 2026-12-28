@@ -1,0 +1,11 @@
+{"modes":{"Moving away":42,"Unresolved":35,"Broad rain area":58,"Regional flow":117,"Likely bypass":8,"Passing nearby":8,"No trackable echo":120,"Unstable track":7,"Approaching":1,"Possible dissipation":3},"stats":{"pin":{"all":399,"issued":166,"hits":60,"false":9,"correctNegative":66,"miss":31,"eta":69,"inWindow":56,"baselineOK":138,"anySignal":132},"city":{"all":399,"issued":166,"hits":62,"false":11,"correctNegative":67,"miss":26,"eta":75,"inWindow":59,"baselineOK":139,"anySignal":136},"cantt":{"all":399,"issued":166,"hits":68,"false":8,"correctNegative":53,"miss":37,"eta":76,"inWindow":64,"baselineOK":134,"anySignal":161},"district":{"all":399,"issued":166,"hits":72,"false":10,"correctNegative":41,"miss":43,"eta":88,"inWindow":73,"baselineOK":130,"anySignal":183}}}
+target     sample  method  all_issues  positives  issued  correct  persistence_correct  tp  fp  fn  tn  eta_given  eta_in_window  future_eta  future_in_window
+  city    initial   field         204        108      76       70                   62  49   6   0  21         58             47           4                 1
+  city    initial    echo         204        108      38       17                   30   1   1  20  16          2              0           2                 0
+  city    initial default         204        108     114       87                   92  50   7  20  37         60             47           6                 1
+  city additional   field         195         28      31       27                   28  12   4   0  15         15             12           0                 0
+  city additional    echo         195         28      21       15                   19   0   0   6  15          0              0           0                 0
+  city additional default         195         28      52       42                   47  12   4   6  30         15             12           0                 0
+  city       both   field         399        136     107       97                   90  61  10   0  36         73             59           4                 1
+  city       both    echo         399        136      59       32                   49   1   1  26  31          2              0           2                 0
+  city       both default         399        136     166      129                  139  62  11  26  67         75             59           6                 1

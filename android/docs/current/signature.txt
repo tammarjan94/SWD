@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=TMD Android Release, O=TMD
+Signer #1 certificate SHA-256 digest: f1280960e7c9f0c27beebb91fe2ce7eb91364e65668eb9461a382e760aaae856
+Signer #1 certificate SHA-1 digest: 3b3255c62272142eeed6b8546c8c11b355ecd0ef
+Signer #1 certificate MD5 digest: 05c978ae8416e85ea262e2a452e878bd
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: eb041fde51a11e053c33b81d3063048afaef91a3db1bc469a685602d2b327c04
+Signer #1 public key SHA-1 digest: 92f6706845f719a0dd7e388485546ae14766619f
+Signer #1 public key MD5 digest: 050f9b505caa6d7310aaa9d65d174a7b
