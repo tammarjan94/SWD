@@ -1,0 +1,128 @@
+app/assets/engine.js: OK
+app/assets/weather.js: OK
+app/assets/frozen.js: OK
+app/assets/frozen.json: OK
+app/assets/frozen.json: OK
+app/assets/verification.json: OK
+app/assets/annual.json: OK
+app/assets/zones.json: OK
+app/assets/season.js: OK
+app/assets/seasondata.js: OK
+app/assets/rainfall.js: OK
+app/assets/outlook.js: OK
+region/provenance/Sindh-R5.3-Handover.zip: OK
+PASS 96 synthetic TJ Rain 5.6 packets against supplied baseline, 768 three-hour windows, 5 output types. Zero differences.
+PASS • 435 seasonal and 1,740 monthly forecasts in each of two modes. Maximum deviation (mm) 4.999947122996673e-10
+PASS • All 84 previously correct R4 ERA5 seasonal classifications preserved. No unissued year.
+Reference, seasonal hits, available, monthly hits, available
+chirp 78 90 151 360
+chirps 82 90 184 360
+climat 62 74 158 299
+era 87 90 174 360
+gpcc 83 90 188 360
+PASS 425 visible period records and 17 original combined-area records. Separate district groups, 26 verified January model fields, independent revisions, valid weights and model coverage.
+PASS wrong issue, truncated field, empty field and corrupt latitude rejected.
+PASS. Location input, local clocks and DST, ring geography, cycles, map bounds and missing inputs.
+PASS Selected point at grid centre
+PASS Short distance across the date line
+PASS Valid polar and date-line coordinates
+PASS Meteorological wind convention
+PASS Missing wind
+PASS Closed surface minimum with cyclonic support
+PASS Anticyclonic winds do not confirm low
+PASS Suppress terrain artefact
+PASS UAC can occur without a surface low
+PASS Straight wind shear rejected
+PASS Westerly trough signal
+PASS Opposite Southern Hemisphere rotation
+PASS Gap adjacent to pressure minimum
+PASS Eastward candidate in WD corridor
+PASS Westward feature is not a WD
+PASS Tropical trough stays separate
+PASS Insufficient WD duration
+PASS No jump across a missing forecast step
+PASS Excessive speed breaks track
+PASS Ambiguous identity does not force a link
+PASS Model pairing
+PASS Ambiguous model alternatives
+PASS Low deepens with greater contrast and falling pressure
+PASS Conflicting intensity clues
+PASS Do not compare different sampling radii
+PASS No extrapolation past track end
+PASS Agency categories preserved at each lead
+PASS Agency wind trend
+PASS Stale advisory rejected
+PASS Future advisory rejected
+PASS Missing analysis point rejected
+PASS Conflicting issue and valid times rejected
+PASS Well-marked low and missing class
+PASS Map symbols follow bulletin category
+PASS No invented future agency fix
+PASS JTWC coordinates and final flag
+PASS Forecast winds weakening
+PASS Stale JTWC product rejected
+PASS Impact filters cover missing data, distance and time
+PASS Six-hour total at +72 h
+PASS Incomplete rain window stays unknown
+PASS Repeated hourly timestamp rejected
+PASS Offset upper centre · 31° / 66° at 340 km
+PASS Reject opposite spin at 31°
+PASS Offset upper centre · 39° / 78° at 145 km
+PASS Reject opposite spin at 39°
+PASS Offset low centre · -27° / 179.9° at 145 km
+PASS Reject opposite spin at -27°
+PASS Offset uac centre · 18° / 89° at 340 km
+PASS Reject opposite spin at 18°
+PASS Offset uac centre · -15° / 52° at 145 km
+PASS Reject opposite spin at -15°
+PASS Offset low centre · 21° / 65° at 340 km
+PASS Reject opposite spin at 21°
+PASS Do not anchor a UAC without heights
+PASS Wind curvature without a mass-field minimum
+PASS No closed UAC from an advected bend
+PASS Distinguish an open wave from a closed centre
+PASS No duplicate UAC for one deep upper system
+PASS Slow weak WD keeps its WD label
+PASS No WD without nearby westerlies
+PASS Eastward trough away from South Asia
+PASS Model rotation grades independent of WD label
+PASS No model pairing across WD classification
+PASS Protect dated official coordinates
+PASS 49 samples resolve an off-grid UAC minimum
+PASS Closer view uses a smaller mesh
+PASS No reuse of a position at a different time
+PASS No reuse on a different pressure level
+PASS No partial mesh shifts a position
+PASS Reject displaced provider grid
+PASS Ignore below-ground level in refinement
+PASS No double timestamp in a finer sample
+PASS Request height for the selected layer
+PASS Use earlier motion for the opening map
+PASS Original agency pin takes priority with separate model difference
+PASS No pairing with older nearby fix
+PASS No merge across two nearby model lows
+PASS Remote lows stay separate
+PASS An upper-level circulation is not a cyclone fix
+80 regional system checks passed.
+PASS gfs_seamless 2026-12-25T12:00:00.000Z  WD 35.08 / 63.54 -> local grid 35.40 / 64.16
+PASS ecmwf_ifs025 2026-12-25T12:00:00.000Z  WD 35.18 / 64.32 -> local grid 35.61 / 64.38
+PASS neargfs_seamless 2026-12-25T12:00:00.000Z  WD 35.29 / 64.06 -> local grid 35.56 / 64.19
+PASS winter 2024-02-29T12:00:00.000Z  WD 38.59 / 54.78 -> local grid 38.49 / 54.12
+PASS tropgfs_seamless 2026-12-25T06:00:00.000Z  low -15.46 / -148.77 (22 km) -> broad low -15.43 / -148.79 (18 km)
+PASS remal 2024-05-26T03:00:00.000Z  low 20.34 / 88.88 (74 km) -> broad low 20.30 / 88.97 (66 km)
+PASS dana 2024-10-24T12:00:00.000Z  low 20.30 / 87.85 (67 km) -> broad low 20.30 / 88.00 (77 km)
+PASS bipar 2023-06-14T12:00:00.000Z  low 22.01 / 66.54 (16 km) -> local grid 21.80 / 66.94 (33 km)
+8 model replays passed. Distances, where shown, are model offsets from dated agency positions.
+PASS Earth deep links, height preservation and unsupported projection handling
+PASS browser reference 781 468 offset 0.031 CSS pixels
+PASS browser reference 781 538 offset 0.120 CSS pixels
+PASS country, province and disputed lines 7674 / 42410 / 532 chunks, 7349 place label candidates
+PASS 3200 projection round trips including poles and date line, visible bounds and hidden hemisphere
+18 of 18 handwritten routing probes. This does not score forecast accuracy.
+PASS simulated ERA5 leap month, missing input stays unscored, no current-month or future verification
+PASS 3960 point / issue / lead / variable projections, probability sums and input cutoffs
+PASS future input mutation, withheld signals, missing indices, malformed grids, MJO tables and distant location
+PASS Lahore tehsils, district and pin are distinct, distant site gets its own pin
+PASS hit, bypass, receding, old scan, age-adjusted ETA, rapid decay, incomplete and out-of-range estimates
+PASS regional eastward 40 km/h, missing interval, transparent field, stationary field and malformed raster
+25 motion checks passed

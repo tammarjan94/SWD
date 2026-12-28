@@ -1,6 +1,7 @@
 // Vendored from @openai/sites-vite-plugin 0.2.0 (openai/sites#9).
 // See sites-vite-plugin.LICENSE for the upstream MIT license.
 import { cp, mkdir, rm } from "node:fs/promises";
+import { existsSync } from "node:fs";
 import type { IncomingMessage } from "node:http";
 import { resolve } from "node:path";
 import type { Plugin } from "vite";
@@ -34,6 +35,8 @@ export function sites({ portable }: { portable: boolean }): Plugin {
       const hostingConfig = resolve(root, ".openai", "hosting.json");
 
       await rm(outputDirectory, { recursive: true, force: true });
+      // Local source exports intentionally omit the account-specific binding.
+      if (portable && !existsSync(hostingConfig)) return;
       await mkdir(outputDirectory, { recursive: true });
 
       await cp(hostingConfig, resolve(outputDirectory, "hosting.json"));

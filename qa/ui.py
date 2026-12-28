@@ -1,0 +1,102 @@
+"""Chromium integration against the APK asset graph or the production web worker."""
+import os,sys,base64,zipfile,io,json
+from pathlib import Path
+from urllib.parse import urlparse
+from playwright.sync_api import sync_playwright
+root=Path(__file__).resolve().parents[1]
+snap=Path(os.getenv('SNAP_DIR','/tmp/swd-checks'));snap.mkdir(exist_ok=True,parents=True)
+mode=sys.argv[1]
+web=mode=='web'
+url=os.getenv('BASE_URL','http://127.0.0.1:8787/') if web else 'https://tmd.invalid/index.html'
+grid=(root/'android/region/checks/NMME.prate.202612.ENSMEAN.anom.nc').read_bytes()
+apk=zipfile.ZipFile(root/'android/out/SWD-2.9.7-Preview.apk')
+labels=['Overall Sindh','Eastern Sindh','Southeastern Sindh','Lower Sindh','Upper Sindh','Coastal Sindh','Western Sindh','Central Sindh']
+def serve(route):
+ u=urlparse(route.request.url)
+ if u.path=='/net/nmme' and 'issue=202612' in u.query:return route.fulfill(body=grid,content_type='application/octet-stream')
+ if u.path=='/net/bulletin':return route.fulfill(body=(root/'web/public/bulletin.json').read_bytes(),content_type='application/json')
+ if u.path.startswith('/net/') or u.hostname!=urlparse(url).hostname:return route.fulfill(status=503,body='Offline')
+ if web:return route.continue_()
+ name='assets/'+u.path[1:]
+ if name not in apk.namelist():return route.fulfill(status=404,body='Missing')
+ kinds=dict(js='application/javascript',css='text/css',html='text/html',json='application/json',svg='image/svg+xml',png='image/png')
+ return route.fulfill(body=apk.read(name),content_type=kinds.get(name.rsplit('.',1)[-1],'text/plain'))
+with sync_playwright()as driver:
+ b=driver.chromium.launch(executable_path=os.getenv('CHROMIUM','/usr/bin/chromium'),args=['--no-sandbox','--disable-gpu'])
+ for width,height,theme in [(393,835,'light'),(320,640,'dark'),(360,720,'light'),(412,875,'dark'),(680,850,'light')]:
+  page=b.new_page(viewport={'width':width,'height':height},is_mobile=True,has_touch=True,service_workers='block')
+  page.set_default_timeout(4500)
+  errors=[]
+  page.on('pageerror',lambda e:errors.append(str(e)))
+  page.on('console',lambda msg:print(msg.text[:180],flush=True)if msg.type=='error' and '503' not in msg.text and 'ERR_' not in msg.text else None)
+  page.route('**/*',serve)
+  page.add_init_script("localStorage.setItem('tmd.theme',JSON.stringify('"+theme+"'));")
+  if not web:page.add_init_script("""window.Device={page(){return 'now'},theme(){},status(){return 0},select(){},snapshot(){},
+    copySeason(v){window.copied=v},exportSeason(v,pdf,name){window.exported={v,pdf,name}},shareLink(){window.shared=true},regional(){throw Error('Unwanted navigation')}};""")
+  def cap(n):page.screenshot(path=snap/(mode+str(width)+'-'+n+'.png'))
+  def click(v):page.locator(v if v.startswith(('#','[','.'))else '[data-r="'+v+'"]').first.click()
+  def tab(v):click('[data-tab="'+v+'"]')
+  def modal(v):click('#sheetbody [data-r="'+v+'"]')
+  def body():return page.locator('#seasons').inner_text()
+  def fit():
+   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(width,'overflow')
+   assert page.locator('#choose span').evaluate('e=>e.scrollWidth<=e.clientWidth+1'),(width,'truncated',page.locator('#choose').inner_text())
+   assert not errors,errors
+  try:
+   page.goto(url,wait_until='domcontentloaded')
+   page.wait_for_selector('[data-tab=now][aria-current=page]')
+   assert 'SWD' in page.locator('#brand').text_content()
+   city=page.locator('#choose').inner_text()
+   tab('seasons');page.wait_for_selector('.rg-hero')
+   assert '190.2' in body() and 'Overall Sindh' in body() and 'Local forecast tools' not in body()
+   fit();cap('outlook')
+   click('#choose');cap('regions')
+   assert page.locator('#sheetbody .rg-list button').all_text_contents()==labels
+   modal('area1');assert '293.6' in body();fit()
+   click('#choose');modal('area26');fit();assert '140.4' in body() and 'No sample' in body()
+   click('.rg-more summary');assert '4/8' in body() and 'Naushahro Feroze' in body()
+   click('#choose');modal('area2');fit();assert '215.2' in body()
+   click('year');modal('2026');fit()
+   click('src');modal('src-chirps');assert 'CHIRPS' in body()
+   click('basis');modal('common');assert 'Shared forecast' in body()
+   click('7');assert 'July' in body();fit()
+   click('#choose');modal('area0');click('15');click('#rgSkill summary');assert '12/15' in body()
+   click('basis');modal('own');click('#rgSkill summary');assert '13/15' in body();fit()
+   click('current');click('seasons');modal('13');assert 'Winter' in body()
+   click('months');modal('12');assert 'December' in body()
+   if width==393:
+    for k in range(1,13):
+     click('months');modal(str(k));fit()
+    for k in [0,2,1,24,4,25,5,26]:
+     click('#choose');modal('area'+str(k));fit()
+    click('months');modal('1');assert 'January rainfall update' in body()
+    click('versions');modal('initial');assert 'Regional outlook' in body()
+    click('#refresh');assert page.locator('#sheetbody [data-r="4"]').is_disabled()
+    modal('1');page.wait_for_selector('#overlay',state='hidden')
+    assert 'January rainfall update' in body()
+    click('seasons');modal('15');cap('central')
+    if not web:
+     click('copy');assert 'Central Sindh' in page.evaluate('copied') and '140.4' in page.evaluate('copied')
+     click('pdf');assert page.evaluate('exported.pdf && exported.name==="2027-06"')
+     (snap/'export.png').write_bytes(base64.b64decode(page.evaluate('exported.v')))
+     click('png');assert page.evaluate('!exported.pdf')
+    else:
+     for ext in ['png','pdf']:
+      with page.expect_download()as item:click(ext)
+      assert item.value.suggested_filename.endswith('.'+ext)
+      item.value.save_as(snap/('download.'+ext))
+    click('#choose');modal('area1');click('#rgSkill summary');page.wait_for_selector('.rg-skill')
+    for pct in ('96.67%','91.11%','92.22%','86.67%','83.78%'):assert pct in body()
+   tab('now');assert page.locator('#choose').inner_text()==city
+   tab('more');cap('more')
+   if web:
+    assert 'tmd-rain-pk' in page.locator('a[href*="wa.me"]').get_attribute('href')
+    assert page.locator('.getandroid').get_attribute('href')=='/TMD-2.9.6.apk'
+   else:click('[data-whatsapp]');assert page.evaluate('shared')
+   click('[data-tmd-qr]');assert page.locator('.tmd-qr-sheet img').evaluate('async img=>{await img.decode();return img.naturalWidth>0}');click('#close')
+   tab('seasons');page.wait_for_selector('.rg-hero');fit()
+   print('PASS',mode,width,theme,'Today, Seasonal, districts, historical comparisons, preferences, sharing',flush=True)
+   page.close()
+  except:
+   cap('failure');print('FAIL',width,errors,page.locator('body').inner_text()[:480],flush=True);raise
+ b.close()
