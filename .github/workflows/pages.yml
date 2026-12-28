@@ -1,0 +1,127 @@
+name: SWD Weather on GitHub Pages
+on:
+  push:
+    branches: [main]
+  public:
+  workflow_dispatch:
+  schedule:
+    # 07:00 Pakistan time. Later runs retry delayed products and refresh public agency data.
+    - cron: '0 2 * * *'
+    - cron: '17 8,14,20 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: swd-pages-production
+  cancel-in-progress: false
+env:
+  SWD_URL: https://tammarjan94.github.io/SWD/
+jobs:
+  build:
+    if: github.repository == 'tammarjan94/SWD' && github.ref == 'refs/heads/main' && (github.event.schedule != '17 8,14,20 * * *' || !github.event.repository.private)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      publish: ${{ steps.destination.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Build the site and test the web app and archive
+        run: |
+          npm ci --ignore-scripts --no-fund --no-audit
+          npm run verify
+          node --test qa/collector.cjs qa/rollover.cjs
+          node ops/replay.cjs
+      - name: Open the independent archive
+        run: bash deploy/archive-branch.sh open
+      - name: Validate NOAA updates and preserve existing issues
+        run: |
+          npm run collect
+          bash deploy/archive-branch.sh save
+      - name: Check GitHub Pages publishing source
+        id: destination
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ready=false
+          attempts=1
+          if [[ "$GITHUB_EVENT_NAME" == public ]]; then attempts=12; fi
+          for ((i=1; i<=attempts; i++)); do
+            if config=$(gh api "repos/$GITHUB_REPOSITORY/pages" 2>/dev/null); then
+              type=$(jq -r .build_type <<<"$config")
+              echo "SWD-PAGES publishing source $type"
+              if [[ "$type" == workflow ]]; then ready=true; break; fi
+            fi
+            if (( i < attempts )); then sleep 10; fi
+          done
+          echo "ready=$ready" >> "$GITHUB_OUTPUT"
+          if [[ "$ready" != true ]]; then
+            echo "::notice::Build and data checks only. Set Settings > Pages > Source to GitHub Actions, then run this workflow."
+          fi
+      - name: Assemble public weather products
+        if: steps.destination.outputs.ready == 'true' || github.event_name != 'schedule'
+        run: npm run snapshots
+      - name: Check the mobile layout and downloads at five screen widths
+        if: github.event_name != 'schedule'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/swd-qa"
+          source "$RUNNER_TEMP/swd-qa/bin/activate"
+          python -m pip install --quiet playwright==1.55.0
+          bash qa/pages.sh
+      - name: Upload only public files
+        if: steps.destination.outputs.ready == 'true'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .swd-build/site
+      - name: Report missing forecast inputs
+        run: |
+          node --input-type=module <<'JS'
+          import { readFileSync } from 'node:fs';
+          const status=JSON.parse(readFileSync('.swd-build/site/bulletin-status.json'));
+          for(const note of status.notices){
+            if(note.endsWith('NOAA pending') && Number(status.lastCheckPKT.slice(8,10))<6)continue;
+            console.log('::warning::Check forecast inputs. '+note);
+          }
+          JS
+  publish:
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy SWD
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            deploy
+            ops/hosted/web/worker
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Verify the public release
+        env:
+          LIVE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for i in 1 2 3 4 5; do
+            if node deploy/check-live.mjs "$LIVE_URL"; then exit 0; fi
+            sleep 15
+          done
+          exit 1

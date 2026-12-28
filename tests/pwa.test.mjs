@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 
 const src=n=>readFileSync('.swd-build/site/'+n,'utf8');
+const base=JSON.parse(src('manifest.webmanifest')).scope;
 test('Opening online uses the latest build. A network failure restores the stored shell.',async()=>{
   const handlers={}, cache=new Map(), root='https://swd.example',state={version:'one',online:true};
   const key=x=>new URL(x.url||x,root).pathname;
@@ -19,12 +20,12 @@ test('Opening online uses the latest build. A network failure restores the store
     handlers.fetch({request:new Request(root+url),respondWith:r=>{response=r}});
     return response?(await response).text():undefined;
   };
-  assert.equal(await request('/'),'one');
-  state.version='two';assert.equal(await request('/'),'two');
-  state.online=false;assert.equal(await request('/'),'two');
-  assert.ok(cache.has('/verification.json'));
+  assert.equal(await request(base),'one');
+  state.version='two';assert.equal(await request(base),'two');
+  state.online=false;assert.equal(await request(base),'two');
+  assert.ok(cache.has(base+'verification.json'));
   for(const route of ['/bulletin.json','/bulletin-status.json','/net/wx?latitude=25','/TMD-2.9.6.apk','/swd-release.json']) {
-    assert.equal(await request(route),undefined,route);
+    assert.equal(await request(base+route.slice(1)),undefined,route);
   }
 });
 test('An installed app refreshes after a published change, without disrupting a form or repeating a reload',async()=>{

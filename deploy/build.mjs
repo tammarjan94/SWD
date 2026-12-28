@@ -12,11 +12,14 @@ const out = '.swd-build', site = out+'/site', work = out+'/private';
 const txt=p=>read(p,'utf8');
 const json=p=>JSON.parse(txt(p));
 const hash=b=>createHash('sha256').update(b).digest('hex');
-const production=process.env.CONTEXT==='production';
-const rootURL=new URL(process.env.URL||process.env.SWD_ORIGIN||'http://localhost:8888');
-if (production) assert.equal(rootURL.protocol,'https:','Netlify must supply an HTTPS production URL');
-assert.ok(!rootURL.username && !rootURL.password && rootURL.pathname==='/' && !rootURL.search && !rootURL.hash);
-const origin=rootURL.origin;
+const rootURL=new URL(process.env.SWD_URL||'https://tammarjan94.github.io/SWD/');
+assert.ok(rootURL.protocol==='https:' || ['localhost','127.0.0.1'].includes(rootURL.hostname));
+assert.ok(!rootURL.username && !rootURL.password && /^\/(?:[a-zA-Z0-9_-]+\/)?$/.test(rootURL.pathname) && !rootURL.search && !rootURL.hash);
+const origin=rootURL.href, base=rootURL.pathname;
+const relay=stripTypeScriptTypes(txt('web/app/net/[endpoint]/route.ts'));
+const selector=relay.slice(0,relay.indexOf('const fail=')).replace('export function target','function target');
+assert.ok(selector.includes('function target(')&&!selector.includes('async function GET'));
+const scoped=s=>s.replace(/(["'])\/(?=TMD-2\.9\.6\.apk|favicon\.svg|swd-192\.png|manifest\.webmanifest|TMD-QR\.png|annual\.(csv|html)|swd-release\.json|tmdsw\.js)/g,'$1'+base);
 const overlay='ops/hosted/web';
 rmSync(out,{recursive:true,force:true});
 for(const p of [site,work+'/scripts',work+'/worker/reviewed',work+'/public']) mkdirSync(p,{recursive:true});
@@ -27,12 +30,13 @@ for(const file of readdirSync('web/public',{withFileTypes:true})){
 }
 assert.equal(hash(read(site+'/TMD-2.9.6.apk')),'27d9d67ba2d8a0f09b287ffdf75cce20f80b599f5b36467f7567a0a12dc74f8b');
 const manifest=json(site+'/manifest.webmanifest');
-manifest.id='/';
+manifest.id=manifest.scope=manifest.start_url=base;
+for(const shortcut of manifest.shortcuts)shortcut.url=base+shortcut.url.slice(1);
 const icon=txt(site+'/favicon.svg').replace(/<svg[^>]*>/,'<svg width="512" height="512" viewBox="-2 -2 98 98" xmlns="http://www.w3.org/2000/svg"><rect x="-2" y="-2" width="98" height="98" fill="#f4f8fb"/>');
 manifest.icons=[192,512].map(n=>{
   const name='/swd-'+n+'.png';
   write(site+name,new Resvg(icon,{fitTo:{mode:'width',value:n}}).render().asPng());
-  return {src:name,sizes:n+'x'+n,type:'image/png',purpose:'any'};
+  return {src:base+name.slice(1),sizes:n+'x'+n,type:'image/png',purpose:'any'};
 });
 write(site+'/manifest.webmanifest',JSON.stringify(manifest)+'\n');
 await QRCode.toFile(site+'/TMD-QR.png',origin,{errorCorrectionLevel:'M',margin:4,scale:12,color:{dark:'#103445',light:'#ffffff'}});
@@ -42,22 +46,27 @@ function replace(text,from,to){
  return replaced;
 }
 let js=replace(txt(site+'/web.js'),/const appUrl='https:\/\/[^']+';/,'const appUrl='+JSON.stringify(origin)+';');
-write(site+'/web.js',js.replace("register('/tmdsw.js')","register('/tmdsw.js',{updateViaCache:'none'})"));
+js=replace(js,/ const direct=\{[\s\S]*?(?= \/\/ Share only)/,()=>selector+'\n'+txt('deploy/pages-client.js').replace('__SWD_PATH__',JSON.stringify(base)));
+js=replace(js,"x==='now'?'/':'/#'+x","x==='now'?here:here+'#'+x");
+js=replace(js,"register('/tmdsw.js')","register('/tmdsw.js',{updateViaCache:'none'})");
+write(site+'/web.js',scoped(js));
+write(site+'/records.js',scoped(txt(site+'/records.js')));
 let panels=txt(site+'/panels.js');
 const install='<button type="button" data-install-swd class="getandroid install-swd"><span>Install SWD Weather<small>Home screen app · Automatic updates</small></span></button>';
-write(site+'/panels.js',replace(panels,'<a class="getandroid" href="/TMD-2.9.6.apk"',install+'<a class="getandroid" href="/TMD-2.9.6.apk"'));
+write(site+'/panels.js',scoped(replace(panels,'<a class="getandroid" href="/TMD-2.9.6.apk"',install+'<a class="getandroid" href="/TMD-2.9.6.apk"')));
 write(site+'/web.css',txt(site+'/web.css')+'\n.install-swd{width:100%;border:0;text-align:left;cursor:pointer}.install-swd small{display:block}.installed-swd [data-install-swd]{display:none}\n');
-copy('deploy/install.js',site+'/install.js');
+write(site+'/install.js',scoped(txt('deploy/install.js')));
 let html=replace(txt('web/shell.html'),'<script defer src="web.js">','<script defer src="install.js"></script>\n<script defer src="web.js">');
 html=replace(html,'<meta name="theme-color"','<meta name="swd-release" content="__SWD_BUILD__">\n<link rel="apple-touch-icon" href="/swd-192.png">\n<meta name="theme-color"');
 html=replace(html,/<a href="\/TMD-2\.9\.6\.apk"[^>]*class="apk">([\s\S]*?)<\/a>/,'<button class="apk" type="button" data-install-swd aria-label="Install SWD Weather" title="Install SWD Weather">$1</button>');
 html=html.replace("<span>APK</span>","<span>Install</span>");
-const sw=txt('deploy/sw.js');
+html=scoped(html).replace('https://tilecache.rainviewer.com;', 'https://tilecache.rainviewer.com https://www.ncei.noaa.gov https://www.metoc.navy.mil https://dss.imd.gov.in;');
+const sw=txt('deploy/sw.js').replace('__SWD_PATH__',JSON.stringify(base));
 const names=readdirSync(site).sort();
 const version=hash([html,sw,...names.map(n=>n+':'+hash(read(site+'/'+n)))].join('\n')).slice(0,24);
-const offline=['/',...names.filter(n=>/\.(js|css|svg|webmanifest)$/.test(n)||/^swd-\d+.png$/.test(n)||['issued.json','sindh.json','zones.json','annual.json','frozen.json','verification.json'].includes(n)).map(n=>'/'+n)];
+const offline=[base,...names.filter(n=>/\.(js|css|svg|webmanifest)$/.test(n)||/^swd-\d+.png$/.test(n)||['issued.json','sindh.json','zones.json','annual.json','frozen.json','verification.json'].includes(n)).map(n=>base+n)];
 write(site+'/index.html',html.replace('__SWD_BUILD__',version));
-write(site+'/swd-release.json',JSON.stringify({version})+'\n');
+write(site+'/swd-release.json',JSON.stringify({version,commit:process.env.GITHUB_SHA||null})+'\n');
 write(site+'/tmdsw.js',sw.replace('__SWD_BUILD__',version).replace('__SWD_FILES__',JSON.stringify(offline)));
 
 // Server-only output. Import the same region, geometry, validation and model functions as the live release.
@@ -68,6 +77,10 @@ for(const f of readdirSync(overlay+'/worker/reviewed')) {
  if(/^20\d\d-(december|may)\.json$/.test(f))copy(overlay+'/worker/reviewed/'+f,work+'/worker/reviewed/'+f);
 }
 const {source}=await import('../'+work+'/scripts/swd-core.mjs');
-write(work+'/model.mjs',source()+'\nexport const production='+String(production)+';\n');
-write(work+'/relay.mjs',stripTypeScriptTypes(txt('web/app/net/[endpoint]/route.ts')));
-console.log('SWD Weather',version,'for',origin,'|',names.length,'public assets |',production?'production':'isolated preview');
+write(work+'/model.mjs',source()+'\n');
+write(work+'/relay.mjs',relay);
+// A preview starts with the published seed. The collector emits the full archive before deployment.
+copy(work+'/worker/seed.json',site+'/bulletin.json');
+mkdirSync(site+'/data');
+copy('android/region/checks/NMME.prate.202612.ENSMEAN.anom.nc',site+'/data/NMME.prate.202612.nc');
+console.log('SWD Weather',version,'for',origin,'|',names.length,'public assets');

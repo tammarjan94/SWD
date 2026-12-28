@@ -1,18 +1,21 @@
 """Chromium integration against the APK asset graph or the production web worker."""
 import os,sys,base64,zipfile,io,json
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse,parse_qs
 from playwright.sync_api import sync_playwright
 root=Path(__file__).resolve().parents[1]
 snap=Path(os.getenv('SNAP_DIR','/tmp/swd-checks'));snap.mkdir(exist_ok=True,parents=True)
 mode=sys.argv[1]
-web=mode=='web'
+web=mode in ('web','pages')
 url=os.getenv('BASE_URL','http://127.0.0.1:8787/') if web else 'https://tmd.invalid/index.html'
 grid=(root/'android/region/checks/NMME.prate.202612.ENSMEAN.anom.nc').read_bytes()
-apk=zipfile.ZipFile(root/'android/out/SWD-2.9.7-Preview.apk')
+apk=None if web else zipfile.ZipFile(root/'android/out/SWD-2.9.7-Preview.apk')
 labels=['Overall Sindh','Eastern Sindh','Southeastern Sindh','Lower Sindh','Upper Sindh','Coastal Sindh','Western Sindh','Central Sindh']
 def serve(route):
  u=urlparse(route.request.url)
+ if mode=='pages' and u.hostname==urlparse(url).hostname:
+  if not u.path.startswith(urlparse(url).path):errors.append('Escaped Pages scope '+u.path)
+  return route.continue_()
  if u.path=='/net/nmme' and 'issue=202612' in u.query:return route.fulfill(body=grid,content_type='application/octet-stream')
  if u.path=='/net/bulletin':return route.fulfill(body=(root/'web/public/bulletin.json').read_bytes(),content_type='application/json')
  if u.path.startswith('/net/') or u.hostname!=urlparse(url).hostname:return route.fulfill(status=503,body='Offline')
@@ -25,7 +28,8 @@ with sync_playwright()as driver:
  b=driver.chromium.launch(executable_path=os.getenv('CHROMIUM','/usr/bin/chromium'),args=['--no-sandbox','--disable-gpu'])
  for width,height,theme in [(393,835,'light'),(320,640,'dark'),(360,720,'light'),(412,875,'dark'),(680,850,'light')]:
   page=b.new_page(viewport={'width':width,'height':height},is_mobile=True,has_touch=True,service_workers='block')
-  page.set_default_timeout(4500)
+  if mode=='pages':page.clock.set_fixed_time('2026-12-29T07:00:00+05:00')
+  page.set_default_timeout(7000)
   errors=[]
   page.on('pageerror',lambda e:errors.append(str(e)))
   page.on('console',lambda msg:print(msg.text[:180],flush=True)if msg.type=='error' and '503' not in msg.text and 'ERR_' not in msg.text else None)
@@ -89,7 +93,13 @@ with sync_playwright()as driver:
     for pct in ('96.67%','91.11%','92.22%','86.67%','83.78%'):assert pct in body()
    tab('now');assert page.locator('#choose').inner_text()==city
    tab('more');cap('more')
-   if web:
+   if mode=='pages':
+    assert urlparse(page.url).path==urlparse(url).path
+    shared=page.locator('a[href*="wa.me"]').get_attribute('href')
+    assert parse_qs(urlparse(shared).query)['text']==[os.getenv('SWD_URL','https://tammarjan94.github.io/SWD/')]
+    assert page.locator('a.getandroid').get_attribute('href')==urlparse(url).path+'TMD-2.9.6.apk'
+    click('.install-swd');assert 'Install SWD Weather' in page.locator('#sheettitle').inner_text();click('#close')
+   elif web:
     assert 'tmd-rain-pk' in page.locator('a[href*="wa.me"]').get_attribute('href')
     assert page.locator('.getandroid').get_attribute('href')=='/TMD-2.9.6.apk'
    else:click('[data-whatsapp]');assert page.evaluate('shared')

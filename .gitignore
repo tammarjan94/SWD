@@ -10,3 +10,4 @@ android/out/
 /.netlify/
 /node_modules/
 .env*
+/.swd-archive/

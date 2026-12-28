@@ -1,5 +1,7 @@
 'use strict';
-const cacheName = 'swd-web-__SWD_BUILD__';
+const base = __SWD_PATH__;
+const prefix = 'swd-web-'+base+'-';
+const cacheName = prefix+'__SWD_BUILD__';
 const precache = __SWD_FILES__;
 const eligible = new Set(precache);
 self.addEventListener('install', event => event.waitUntil((async()=>{
@@ -13,7 +15,7 @@ self.addEventListener('install', event => event.waitUntil((async()=>{
 })()));
 self.addEventListener('activate', event => event.waitUntil((async()=>{
   for (const name of await caches.keys()) {
-    if ((name.startsWith('swd-web-') || name.startsWith('tmd-weather-')) && name!==cacheName) await caches.delete(name);
+    if (name.startsWith(prefix) && name!==cacheName) await caches.delete(name);
   }
   await self.clients.claim();
 })()));
@@ -35,5 +37,5 @@ self.addEventListener('fetch', event => {
 });
 self.addEventListener('notificationclick', e => {
   e.notification.close();
-  e.waitUntil(self.clients.openWindow('/#'+(e.notification.data?.tab || 'now')));
+  e.waitUntil(self.clients.openWindow(base+'#'+(e.notification.data?.tab || 'now')));
 });
