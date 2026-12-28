@@ -20,8 +20,10 @@ async function index(key){
   try{ text=await (await fetchProduct(key)).text(); }
   catch(e){
     if(!rmm)throw e;
+    console.log('SWD-RMM primary unavailable. Checking the BOM historical file.');
     const r=await fetch('https://www.bom.gov.au/climate/mjo/graphics/rmm.74toRealtime.txt',{
       redirect:'error',signal:AbortSignal.timeout(18000)});
+    console.log('SWD-RMM BOM response',r.status);
     assert.ok(r.ok&&Number(r.headers.get('content-length')||0)<4000000);
     const parts=[];let size=0;
     for await(const chunk of r.body){size+=chunk.length;assert.ok(size<4000000);parts.push(chunk)}
@@ -33,6 +35,7 @@ async function index(key){
   if(rmm){
     const [y,m,d]=rows.at(-1).map(Number);
     const age=now-Date.UTC(y,m-1,d);
+    console.log('SWD-RMM latest row',y,m,d);
     assert.ok(age>=-86400000 && age<14*86400000);
   }
   save(out+key+'.txt',rows.map(row=>row.join(' ')).join('\n')+'\n');

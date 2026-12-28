@@ -12,8 +12,16 @@ with sync_playwright() as driver:
     page.on('pageerror',lambda error:errors.append(str(error)))
     page.goto(base,wait_until='domcontentloaded')
     page.wait_for_selector('[data-tab=now][aria-current=page]')
-    page.wait_for_function('!!navigator.serviceWorker.controller',timeout=40000)
-    assert page.evaluate('async()=> (await navigator.serviceWorker.ready).scope')==base
+    scope=page.evaluate('''async()=> {
+      const sw=navigator.serviceWorker;
+      async function active(){
+        const reg=await sw.ready;
+        if(!sw.controller)await new Promise(ok=>sw.addEventListener('controllerchange',ok,{once:true}));
+        return reg.scope;
+      }
+      return Promise.race([active(),new Promise(resolve=>setTimeout(()=>resolve('timeout'),40000))]);
+    }''')
+    assert scope==base,scope
     assert page.evaluate("""async()=> {
       const r=await fetch('/bulletin.json',{cache:'no-store'});
       const feed=await r.json();
