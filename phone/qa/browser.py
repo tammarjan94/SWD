@@ -78,7 +78,7 @@ with zipfile.ZipFile(zip_path) as bundle, sync_playwright() as driver:
         deck.locator('#brand').click()
         deck.locator('#query').fill('Karachi')
         deck.locator('button.match').first.click()
-        assert 'Karachi' in deck.locator('#cityName').inner_text()
+        deck.locator('#cityName',has_text='Karachi').wait_for()
         assert page.evaluate('window.goBack()')
         page.locator('[data-tab=more]').click()
         assert not deck.count()

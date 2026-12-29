@@ -82,7 +82,7 @@ jobs:
         run: |
           python3 -m venv "$RUNNER_TEMP/wind-data"
           source "$RUNNER_TEMP/wind-data/bin/activate"
-          python -m pip install --quiet --only-binary=:all: eccodes==2.44.0 numpy==2.2.6
+          python -m pip install --quiet --only-binary=:all: eccodes==2.44.0 numpy==2.3.5
           python deploy/wind.py
       - name: Check the mobile layout and downloads at five screen widths
         if: github.event_name != 'schedule'

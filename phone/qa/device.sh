@@ -16,7 +16,9 @@ launch(){
   adb shell am start -W -n "$pkg/.Home"
   wait_log 'Ready '
 }
-adb shell input keyevent 82\nadb shell wm dismiss-keyguard || true\nadb shell settings put global window_animation_scale 0
+adb shell input keyevent 82
+adb shell wm dismiss-keyguard || true
+adb shell settings put global window_animation_scale 0
 adb shell dumpsys webviewupdate | head -12 || true
 adb install "$RUNNER_TEMP/seed.apk"
 seed=$(node -p "require('./.swd-build/site/swd-android.json').sha256.slice(0,12)")
@@ -55,4 +57,38 @@ if [[ -f phone/release/SWD-3.0.0.apk ]];then
   launch
   wait_log "Ready $updated"
   echo 'PASS signed SWD APK'
+fi
+# Exercise the actual preview package on a clean offline device. The website
+# cannot supply a native activity to older installations.
+if [[ -f phone/out/SWD-Wind-1.3-Preview.apk ]];then
+  preview=pk.swd.weather.windpreview
+  adb shell svc wifi disable
+  adb shell svc data disable
+  sleep 2
+  adb install phone/out/SWD-Wind-1.3-Preview.apk
+  adb logcat -c
+  adb shell am start -W -n "$preview/pk.swd.weather.Home"
+  wait_log 'Ready '
+  sleep 2
+  adb shell uiautomator dump /sdcard/wind.xml
+  adb exec-out cat /sdcard/wind.xml > "$RUNNER_TEMP/wind.xml"
+  python3 - "$RUNNER_TEMP/wind.xml" <<'PY'
+import re, subprocess, sys, xml.etree.ElementTree as ET
+nodes=ET.parse(sys.argv[1]).iter("node")
+for n in nodes:
+    if "Earth" in [n.get("text"), n.get("content-desc")]:
+        x,y,x2,y2=map(int,re.findall(r'\d+',n.get("bounds")))
+        subprocess.run(["adb","shell","input","tap",str((x+x2)//2),str((y+y2)//2)],check=True)
+        break
+else:
+    raise SystemExit("Could not find Earth in the SWD navigation")
+PY
+  sleep 2
+  adb shell dumpsys activity activities > "$RUNNER_TEMP/wind-screen"
+  grep -E '(topResumedActivity|mResumedActivity).*WindActivity' "$RUNNER_TEMP/wind-screen"
+  adb shell input keyevent 4
+  sleep 2
+  adb shell dumpsys activity activities > "$RUNNER_TEMP/wind-return"
+  grep -E '(topResumedActivity|mResumedActivity).*windpreview/.*Home' "$RUNNER_TEMP/wind-return"
+  echo 'PASS SWD Wind preview, Earth opens WindActivity, Android Back returns to SWD'
 fi

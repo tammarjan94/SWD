@@ -29,7 +29,7 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
-      - name: Build SWD with a different starting release to exercise live updates
+      - name: Build SWD Wind preview with the production web release
         run: |
           npm ci --ignore-scripts --no-fund --no-audit
           npm run build
@@ -37,7 +37,7 @@ jobs:
           python3 phone/pack.py
           bash phone/preview.sh
       - name: Share the side-by-side preview for testing
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: SWD-Wind-1.3-Preview
           path: phone/out/SWD-Wind-1.3-Preview.apk
@@ -70,18 +70,6 @@ jobs:
           mkdir -p "$ANDROID_AVD_HOME"
           echo no | "$tools/avdmanager" create avd --force -n swd -k "$image" -d pixel_5 -p "$ANDROID_AVD_HOME/swd.avd"
           test -s "$ANDROID_AVD_HOME/swd.avd/config.ini"
-          python3 android/tools/setup-android.py
-          python3 phone/pack.py
-          bash phone/preview.sh
-      - name: Share the side-by-side preview for testing
-        uses: actions/upload-artifact@v4
-        with:
-          name: SWD-Wind-1.3-Preview
-          path: phone/out/SWD-Wind-1.3-Preview.apk
-          retention-days: 7
-      - name: Prepare the emulator test release
-        run: |
-          rm .swd-build/site/swd-*.zip
           printf 'avd.ini.encoding=UTF-8\npath=%s/swd.avd\ntarget=android-34\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/swd.ini"
           "$ANDROID_HOME/emulator/emulator" -list-avds
           export PATH="$ANDROID_HOME/platform-tools:$PATH"

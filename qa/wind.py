@@ -38,7 +38,7 @@ with sync_playwright() as driver:
         click('cross')
         click('height')
         deck.locator('#choices button',has_text='700 hPa').click()
-        assert deck.locator('#heightText').inner_text()=='700 hPa'
+        deck.locator('#heightText',has_text='700 hPa').wait_for()
         click('analysis')
         deck.locator('#wxStatus',has_text='700 hPa').wait_for()
         click('analysis')
