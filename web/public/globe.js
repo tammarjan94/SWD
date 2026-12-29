@@ -92,7 +92,7 @@ const Globe=(()=>{
    !busy.some(([a,b,r,d])=>x<=r&&right>=a&&y<=d&&bottom>=b);
   const pos=(lon,lat)=>{const v=point(lon,lat);return v?[v[0]/ui,v[1]/ui]:[-1000,-1000]};
   const dot=(x,y,r,col)=>{g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fillStyle=col;g.fill()};
-  const [x,y]=pos(place.lon,place.lat);
+  const [x,y]=place?pos(place.lon,place.lat):[-1000,-1000];
   g.textBaseline='middle';g.textAlign='center';
   if(x>=0&&x<=W&&y>=0&&y<=H&&fits(x-2,y-2,x+2,y+2)){
    g.font='bold 13px sans-serif';

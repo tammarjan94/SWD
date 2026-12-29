@@ -75,6 +75,15 @@ jobs:
       - name: Assemble public weather products
         if: steps.destination.outputs.ready == 'true' || github.event_name != 'schedule'
         run: npm run snapshots
+      - name: Add optional NOAA GFS grids for SWD Wind
+        if: steps.destination.outputs.ready == 'true' || github.event_name != 'schedule'
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          python3 -m venv "$RUNNER_TEMP/wind-data"
+          source "$RUNNER_TEMP/wind-data/bin/activate"
+          python -m pip install --quiet --only-binary=:all: eccodes==2.44.0 numpy==2.2.6
+          python deploy/wind.py
       - name: Check the mobile layout and downloads at five screen widths
         if: github.event_name != 'schedule'
         run: |

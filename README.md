@@ -10,6 +10,10 @@ On 29 December 2026 the [first public GitHub deployment](https://github.com/tamm
 
 The GitHub build creates the website and installable phone app together. The workflow checks new issues at 07:00 Pakistan time and records them separately from the code. Check both **build** and **publish** in Actions after a release. Only a successful publish changes the public files.
 
+## SWD Wind 1.3
+
+[Open Earth](https://tammarjan94.github.io/SWD/#earth) to search for a city, check wind at different heights or compare Analysis, Smart and Satellite. [Read the Wind guide](phone/WIND.md) for the map sources and limitations. Android builds with WindActivity open the original Earth Nullschool globe in a separate WebView. Web and signed SWD 3.0.0 installations use the shared SWD renderer.
+
 ## Phone and website
 
 **Android APK.** Install [SWD 3.0.0](https://tammarjan94.github.io/SWD/SWD-3.0.0.apk) once. It opens offline and loads published web and forecast changes from GitHub Pages when online. **More → Automatic updates** shows the status. The app uses its own package and storage and can run alongside TMD. Native Android changes still require an APK update. See the [Android guide](phone/README.md).

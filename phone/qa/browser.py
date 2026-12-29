@@ -72,6 +72,22 @@ with zipfile.ZipFile(zip_path) as bundle, sync_playwright() as driver:
                 wait("ext=>sent.some(m=>m.type==='save'&&m.name.endsWith('.'+ext))",arg=ext)
                 content=page.evaluate("ext=>sent.find(m=>m.type==='save'&&m.name.endsWith('.'+ext)).content",ext)
                 assert base64.b64decode(content).startswith(prefix)
+        # A 3.0.0 host has no WindActivity. Its packaged viewer is available offline.
+        page.locator('[data-tab=earth]').click()
+        deck=page.locator('#wind-deck')
+        deck.locator('#brand').click()
+        deck.locator('#query').fill('Karachi')
+        deck.locator('button.match').first.click()
+        assert 'Karachi' in deck.locator('#cityName').inner_text()
+        assert page.evaluate('window.goBack()')
+        page.locator('[data-tab=more]').click()
+        assert not deck.count()
+        # A native host advertises the isolated viewer. Back returns to the same tab.
+        page.evaluate('testPort.postMessage(JSON.stringify({wind:true}))')
+        wait('SWDPhone.hasWind')
+        page.locator('[data-tab=earth]').click()
+        wait("sent.some(m=>m.type==='wind')")
+        assert page.locator('[data-tab=more][aria-current=page]').count()
         assert not errors,errors
         print('PASS Android web content',width,theme,'offline, update status, dialog guard, Seasonal')
         page.close()

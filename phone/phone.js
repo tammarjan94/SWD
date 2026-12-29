@@ -1,7 +1,7 @@
 'use strict';
 // Only one port from the host is used. The page does not receive a Java object.
 (()=>{
-  let port,allowed=false,pending,latest='Checking GitHub…';
+  let port,hasWind=false,allowed=false,pending,latest='Checking GitHub…';
   const toast=s=>window.WebHost?.toast(s);
   const states={
     current:'Up to date · GitHub Pages',checking:'Checking GitHub…',downloading:'Downloading update…',
@@ -25,6 +25,7 @@
         latest=states[msg.state];render();
         if(msg.manual||msg.state==='applied')toast(latest);
       }
+      if(msg.wind===true)hasWind=true;
       if(typeof msg.permission==='boolean'){
         allowed=msg.permission;
         if(pending){pending(allowed);pending=null;}
@@ -59,6 +60,8 @@
   },true);
   new MutationObserver(render).observe(document.getElementById('more'),{childList:true,subtree:true});
   window.SWDPhone=Object.freeze({
+    get hasWind(){return hasWind},
+    wind:()=>hasWind && send('wind'),
     get permitted(){return allowed},ready,save,
     request(){return new Promise(resolve=>{
       pending=resolve;if(!send('request')){pending=null;resolve(false)}

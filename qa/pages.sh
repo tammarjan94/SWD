@@ -11,3 +11,4 @@ curl -sf --retry 5 --retry-connrefused "$BASE_URL" >/dev/null
 python3 qa/ui.py pages
 python3 qa/pages-pwa.py
 python3 phone/qa/browser.py
+python3 qa/wind.py

@@ -6,6 +6,9 @@ on:
     paths:
       - 'phone/app/**'
       - 'phone/build.sh'
+      - 'phone/preview.sh'
+      - 'web/public/wind.js'
+      - 'web/public/wind-atlas.json'
       - 'phone/qa/**'
       - 'phone/release/*.apk'
       - '.github/workflows/phone.yml'
@@ -30,9 +33,20 @@ jobs:
         run: |
           npm ci --ignore-scripts --no-fund --no-audit
           npm run build
+          python3 android/tools/setup-android.py
+          python3 phone/pack.py
+          bash phone/preview.sh
+      - name: Share the side-by-side preview for testing
+        uses: actions/upload-artifact@v4
+        with:
+          name: SWD-Wind-1.3-Preview
+          path: phone/out/SWD-Wind-1.3-Preview.apk
+          retention-days: 7
+      - name: Prepare the emulator test release
+        run: |
+          rm .swd-build/site/swd-*.zip
           printf '\n// QA only. Simulates a previous release.\n' >> phone/phone.js
           python3 phone/pack.py
-          python3 android/tools/setup-android.py
           bash phone/build.sh
           bt=android/.android/android-14
           sha256sum -c phone/release/SHA256SUMS
@@ -56,6 +70,18 @@ jobs:
           mkdir -p "$ANDROID_AVD_HOME"
           echo no | "$tools/avdmanager" create avd --force -n swd -k "$image" -d pixel_5 -p "$ANDROID_AVD_HOME/swd.avd"
           test -s "$ANDROID_AVD_HOME/swd.avd/config.ini"
+          python3 android/tools/setup-android.py
+          python3 phone/pack.py
+          bash phone/preview.sh
+      - name: Share the side-by-side preview for testing
+        uses: actions/upload-artifact@v4
+        with:
+          name: SWD-Wind-1.3-Preview
+          path: phone/out/SWD-Wind-1.3-Preview.apk
+          retention-days: 7
+      - name: Prepare the emulator test release
+        run: |
+          rm .swd-build/site/swd-*.zip
           printf 'avd.ini.encoding=UTF-8\npath=%s/swd.avd\ntarget=android-34\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/swd.ini"
           "$ANDROID_HOME/emulator/emulator" -list-avds
           export PATH="$ANDROID_HOME/platform-tools:$PATH"

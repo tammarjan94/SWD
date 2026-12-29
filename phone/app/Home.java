@@ -173,7 +173,7 @@ public final class Home extends Activity {
         try{post(new JSONObject().put("state",mode).put("manual",manual));}catch(Exception ignored){}
     }
     void permission(){
-        try{post(new JSONObject().put("permission",getSystemService(NotificationManager.class).areNotificationsEnabled()));}
+        try{post(new JSONObject().put("wind",true).put("permission",getSystemService(NotificationManager.class).areNotificationsEnabled()));}
         catch(Exception ignored){}
     }
     void receive(String text){
@@ -202,6 +202,9 @@ public final class Home extends Activity {
                     if(connected)startActivity(new Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE,getPackageName()));
                     break;
                 case "notify": if(connected&&foreground)notifyWeather(o);break;
+                case "wind":
+                    if(connected && foreground)startActivity(new Intent(this,WindActivity.class));
+                    break;
                 case "open": if(connected&&foreground)open(Uri.parse(o.getString("url")));break;
                 case "save": if(connected&&foreground)save(o);break;
             }
