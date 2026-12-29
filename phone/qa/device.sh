@@ -72,17 +72,20 @@ if [[ -f phone/out/SWD-Wind-1.3-Preview.apk ]];then
   sleep 2
   adb shell uiautomator dump /sdcard/wind.xml
   adb exec-out cat /sdcard/wind.xml > "$RUNNER_TEMP/wind.xml"
-  python3 - "$RUNNER_TEMP/wind.xml" <<'PY'
-import re, subprocess, sys, xml.etree.ElementTree as ET
+  earth_target=$(python3 - "$RUNNER_TEMP/wind.xml" <<'PY'
+import re, sys, xml.etree.ElementTree as ET
 nodes=ET.parse(sys.argv[1]).iter("node")
 for n in nodes:
     if "Earth" in [n.get("text"), n.get("content-desc")]:
         x,y,x2,y2=map(int,re.findall(r'\d+',n.get("bounds")))
-        subprocess.run(["adb","shell","input","tap",str((x+x2)//2),str((y+y2)//2)],check=True)
+        print((x+x2)//2, (y+y2)//2)
         break
 else:
     raise SystemExit("Could not find Earth in the SWD navigation")
 PY
+  )
+  read -r x y <<< "$earth_target"
+  adb shell input tap "$x" "$y"
   sleep 2
   adb shell dumpsys activity activities > "$RUNNER_TEMP/wind-screen"
   grep -E '(topResumedActivity|mResumedActivity).*WindActivity' "$RUNNER_TEMP/wind-screen"
@@ -91,4 +94,30 @@ PY
   adb shell dumpsys activity activities > "$RUNNER_TEMP/wind-return"
   grep -E '(topResumedActivity|mResumedActivity).*windpreview/.*Home' "$RUNNER_TEMP/wind-return"
   echo 'PASS SWD Wind preview, Earth opens WindActivity, Android Back returns to SWD'
+  # Run the same tap online. A provider outage is separate from the offline
+  # routing assertion above. Only capture the foreground map on this clean emulator.
+  adb shell svc data enable
+  adb shell svc wifi enable
+  sleep 6
+  adb shell input tap "$x" "$y"
+  controls=false
+  for i in {1..8}; do
+    sleep 3
+    if timeout 9 adb shell uiautomator dump /sdcard/online.xml >/dev/null; then
+      adb exec-out cat /sdcard/online.xml > "$RUNNER_TEMP/online.xml"
+      if grep -qF 'SWD city search' "$RUNNER_TEMP/online.xml" && grep -qF 'Smart Analysis' "$RUNNER_TEMP/online.xml";then
+        controls=true
+        break
+      fi
+    fi
+  done
+  sleep 6
+  adb shell dumpsys activity activities > "$RUNNER_TEMP/wind-online"
+  grep -E '(topResumedActivity|mResumedActivity).*windpreview/.*WindActivity' "$RUNNER_TEMP/wind-online"
+  adb exec-out screencap -p > "$RUNNER_TEMP/SWD-Wind-Android.png"
+  if [[ "$controls" == true ]];then
+    echo 'PASS live Android Earth viewer exposes SWD search and Smart Analysis'
+  else
+    echo '::warning::Could not confirm the hosted Earth controls online. Inspect the emulator capture.'
+  fi
 fi

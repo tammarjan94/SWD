@@ -83,3 +83,10 @@ jobs:
           timeout 100 adb wait-for-device
           timeout 210 bash -c 'until [[ $(adb shell getprop sys.boot_completed | tr -d "\r") == 1 ]]; do sleep 2; done'
           bash phone/qa/device.sh
+      - name: Save the map view from the clean Android emulator
+        uses: actions/upload-artifact@v6
+        with:
+          name: SWD-Wind-Android
+          path: ${{ runner.temp }}/SWD-Wind-Android.png
+          retention-days: 1
+          if-no-files-found: warn
