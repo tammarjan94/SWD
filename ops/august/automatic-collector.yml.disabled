@@ -1,0 +1,31 @@
+# Optional future persistent self-hosted runner. Disabled, permissions read-only.
+# The runner must have an isolated private POSIX store, trusted clock and reviewed runtime.
+name: SWD August experiment — private evidence scheduler
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2,14,18 * 3,4 *'
+    - cron: '7,37 19 30 4 *'
+    - cron: '17 1 1 5 *'
+    - cron: '20 8 1 5 *'
+permissions:
+  contents: read
+concurrency:
+  group: swd-august-private-collector
+  cancel-in-progress: false
+jobs:
+  capture-or-close:
+    runs-on: [self-hosted, linux, swd-august-private]
+    timeout-minutes: 120
+    steps:
+      - name: Run the owner-installed pinned private service
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=/opt/SWD/ops/august/bridge.py
+          python=/opt/swd-venv/bin/python
+          runtime=/opt/private/Recovery13
+          store=/var/lib/swd-august
+          # Both actions use the real clock; no simulation files or public uploads.
+          "$python" -B "$base" tick --runtime "$runtime" --store "$store"
+          "$python" -B "$base" monitor --runtime "$runtime" --store "$store"

@@ -1,0 +1,26 @@
+# Disabled draft; do not copy into .github/workflows without owner approval.
+name: SWD August experiment — private review only
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: swd-august-integration-review
+  cancel-in-progress: false
+jobs:
+  local-integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Build and test the integrated view (never publish)
+        run: |
+          npm ci --ignore-scripts --no-fund --no-audit
+          npm run verify
+          python3 phone/pack.py
+# No deployment or data publication in this ephemeral runner.

@@ -11,6 +11,18 @@ url=os.getenv('BASE_URL','http://127.0.0.1:8787/') if web else 'https://tmd.inva
 grid=(root/'android/region/checks/NMME.prate.202612.ENSMEAN.anom.nc').read_bytes()
 apk=None if web else zipfile.ZipFile(root/'android/out/SWD-2.9.7-Preview.apk')
 labels=['Overall Sindh','Eastern Sindh','Southeastern Sindh','Lower Sindh','Upper Sindh','Coastal Sindh','Western Sindh','Central Sindh']
+# The forecast model data is preserved. Test the new display policy and the explicit
+# provisional monthly sum, rather than looking for above-normal rainfall amounts.
+def saved_outlook(region,combined=False):
+ a=root/'web/public'
+ read=lambda k:json.loads((a/(k+'.json')).read_text())
+ d={r['id']:r for r in read('annual') if r}
+ d.update({r['id']:r for r in read('zones')['extra'] if r})
+ d.update({r['id']:r for r in read('sindh')['areas'] if r})
+ f=d[region]['periods'][15]
+ v=sum(d[region]['periods'][m]['mm'] for m in (6,7,8,9)) if combined else f['mm']
+ k=(0 if v<f['lo']-1e-7 else 2 if v>f['hi']+1e-7 else 1) if combined else f['k']
+ return (f'{abs(100*(v/f["normal"]-1)):.1f}%' if k==2 else f'{v:.1f}'),k,f'{v:.1f}'
 def serve(route):
  u=urlparse(route.request.url)
  if mode=='pages' and u.hostname==urlparse(url).hostname:
@@ -42,6 +54,11 @@ with sync_playwright()as driver:
   def tab(v):click('[data-tab="'+v+'"]')
   def modal(v):click('#sheetbody [data-r="'+v+'"]')
   def body():return page.locator('#seasons').inner_text()
+  def assert_outlook(region,combined=False):
+   value,k,old=saved_outlook(region,combined)
+   hero=page.locator('.rg-hero').inner_text()
+   assert value in hero,(region,value,hero)
+   if k==2:assert old+' mm' not in hero and 'Above normal' in hero
   def fit():
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(width,'overflow')
    assert page.locator('#choose span').evaluate('e=>e.scrollWidth<=e.clientWidth+1'),(width,'truncated',page.locator('#choose').inner_text())
@@ -52,14 +69,14 @@ with sync_playwright()as driver:
    assert 'SWD' in page.locator('#brand').text_content()
    city=page.locator('#choose').inner_text()
    tab('seasons');page.wait_for_selector('.rg-hero')
-   assert '190.2' in body() and 'Overall Sindh' in body() and 'Local forecast tools' not in body()
+   assert_outlook(0,True);assert 'Overall Sindh' in body() and 'Local forecast tools' not in body()
    fit();cap('outlook')
    click('#choose');cap('regions')
    assert page.locator('#sheetbody .rg-list button').all_text_contents()==labels
-   modal('area1');assert '293.6' in body();fit()
-   click('#choose');modal('area26');fit();assert '140.4' in body() and 'No sample' in body()
+   modal('area1');assert_outlook(1);fit()
+   click('#choose');modal('area26');fit();assert_outlook(26);assert 'No sample' in body()
    click('.rg-more summary');assert '4/8' in body() and 'Naushahro Feroze' in body()
-   click('#choose');modal('area2');fit();assert '215.2' in body()
+   click('#choose');modal('area2');fit();assert_outlook(2)
    click('year');modal('2026');fit()
    click('src');modal('src-chirps');assert 'CHIRPS' in body()
    click('basis');modal('common');assert 'Shared forecast' in body()
@@ -80,7 +97,7 @@ with sync_playwright()as driver:
     assert 'January rainfall update' in body()
     click('seasons');modal('15');cap('central')
     if not web:
-     click('copy');assert 'Central Sindh' in page.evaluate('copied') and '140.4' in page.evaluate('copied')
+     click('copy');assert 'Central Sindh' in page.evaluate('copied') and saved_outlook(26)[0] in page.evaluate('copied') and '140.4 mm' not in page.evaluate('copied')
      click('pdf');assert page.evaluate('exported.pdf && exported.name==="2027-06"')
      (snap/'export.png').write_bytes(base64.b64decode(page.evaluate('exported.v')))
      click('png');assert page.evaluate('!exported.pdf')

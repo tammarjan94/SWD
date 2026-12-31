@@ -32,17 +32,17 @@ with sync_playwright() as d:
  def click(q):p.locator(q).first.click()
  def has(t):assert t in body(),(t,body()[:800],errors)
  load()
- has('Revised Monsoon Outlook');has('Final issue unavailable')
+ has('Combined monsoon final');has('INCOMPLETE');has('Final issue unavailable')
  assert 'Final Monsoon Forecast' not in body()
  # Deliberate new fixture, distinct from the replay. No such issue goes in the production feed.
  may['packet']['regions']['1']['X'][0][0]+=.02
- load();has('Final Monsoon Forecast')
- click('.rg-versions');click('#sheetbody [data-r=initial]');has('190.2')
- packet=None;load();has('Final Monsoon Forecast');has('Update feed unavailable')
+ load();has('Combined monsoon final');has('INCOMPLETE');has('Missing: August')
+ click('.rg-versions');click('#sheetbody [data-r=row0]');has('Final Monsoon Forecast');click('.rg-versions');click('#sheetbody [data-r=initial]');has('21.6%')
+ packet=None;load();has('Combined monsoon final');has('INCOMPLETE');has('Missing: August');has('Update feed unavailable')
  click('#choose');click('[data-r=area26]');has('Revised Monsoon Outlook');has('No sample')
  assert 'Final Monsoon Forecast' not in body()
  assert p.evaluate("Object.keys(localStorage).filter(k=>k.startsWith('tmd.swdIssue.')).length")==2
  assert not errors,errors
- print('PASS Shared feed browser simulation. Reused historical inputs blocked. Missing final falls back to April. Dated initial restored. Saved May survives offline. Central segregated.')
+ print('PASS Shared feed browser simulation. Reused historical inputs blocked. Incomplete final refuses false total. Dated initial restored. Saved May survives offline. Central segregated.')
  p.unroute_all(behavior='wait');p.close()
  browser.close()

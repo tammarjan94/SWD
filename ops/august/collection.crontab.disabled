@@ -1,0 +1,9 @@
+# REVIEW ONLY — no scheduler is installed. Absolute paths must be supplied by the owner.
+# Persistent private POSIX disk required. Use pinned capture environment from Recovery13.
+# All times UTC, 1 May 00:00 PKT = 30 April 19:00 UTC.
+SHELL=/bin/sh
+CRON_TZ=UTC
+17 2,14,18 * 3,4 * /opt/swd-venv/bin/python -B /opt/SWD/ops/august/bridge.py tick --runtime /opt/private/Recovery13 --store /var/lib/swd-august
+7,37 19 30 4 * /opt/swd-venv/bin/python -B /opt/SWD/ops/august/bridge.py tick --runtime /opt/private/Recovery13 --store /var/lib/swd-august
+17 1 1 5 * /opt/swd-venv/bin/python -B /opt/SWD/ops/august/bridge.py tick --runtime /opt/private/Recovery13 --store /var/lib/swd-august
+20 8 1 5 * /opt/swd-venv/bin/python -B /opt/SWD/ops/august/bridge.py monitor --runtime /opt/private/Recovery13 --store /var/lib/swd-august

@@ -69,7 +69,7 @@ html=scoped(html).replace('https://tilecache.rainviewer.com;', 'https://tilecach
 const sw=txt('deploy/sw.js').replace('__SWD_PATH__',JSON.stringify(base));
 const names=readdirSync(site).sort();
 const version=hash([html,sw,...names.map(n=>n+':'+hash(read(site+'/'+n)))].join('\n')).slice(0,24);
-const offline=[base,...names.filter(n=>/\.(js|css|svg|webmanifest)$/.test(n)||/^swd-\d+.png$/.test(n)||['wind-atlas.json','earth.json','issued.json','sindh.json','zones.json','annual.json','frozen.json','verification.json'].includes(n)).map(n=>base+n)];
+const offline=[base,...names.filter(n=>/\.(js|css|svg|webmanifest)$/.test(n)||/^swd-\d+.png$/.test(n)||['august-status.json','wind-atlas.json','earth.json','issued.json','sindh.json','zones.json','annual.json','frozen.json','verification.json'].includes(n)).map(n=>base+n)];
 // The native installer is independent of the web version and is never precached.
 const installer='SWD-3.0.0.apk';
 const apkPath='phone/release/'+installer;

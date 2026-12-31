@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "mode": "RESEARCH_LOCKED",
+  "qualified": false,
+  "engine": "Recovery11 W0",
+  "review_date": "2026-12-31",
+  "models": [
+    {
+      "key": "CFSv2",
+      "status": "Partially Verified",
+      "version": "CFSv2 pentad_samples",
+      "qualified": false
+    },
+    {
+      "key": "CCSM4",
+      "status": "Partially Verified",
+      "version": "CCSM4",
+      "qualified": false
+    },
+    {
+      "key": "CESM1",
+      "status": "Partially Verified",
+      "version": "CESM1",
+      "qualified": false
+    },
+    {
+      "key": "CanSIPS",
+      "status": "Partially Verified",
+      "version": "CanSIPS-IC4",
+      "qualified": false
+    },
+    {
+      "key": "GEOSS2S",
+      "status": "Replacement Required",
+      "version": "GEOSS2S generation not pinned",
+      "qualified": false
+    },
+    {
+      "key": "SPEAR",
+      "status": "Partially Verified",
+      "version": "SPEAR",
+      "qualified": false
+    },
+    {
+      "key": "SEAS5",
+      "status": "Partially Verified",
+      "version": "SEAS5 mirror snapshot",
+      "qualified": false
+    }
+  ],
+  "records": []
+}
